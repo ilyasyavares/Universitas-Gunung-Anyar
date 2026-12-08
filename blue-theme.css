@@ -1,0 +1,28 @@
+/* Biru institusional terinspirasi dari palet Universitas Negeri Malang. */
+:root{--ink:#1d2e49;--green:#174d91;--muted:#66758b;--paper:#f7f9fc;--line:#dfe6ef}
+body{background:var(--paper);color:var(--ink)}
+header{background:#fff;border-color:#dfe6ef}
+nav a{color:#4d5e77}nav a:hover,nav a.active{color:#174d91}
+.brand,.text-link,.quote>a,.feature a,.articles a,.cards>a,.home-news .text-link{color:#174d91}
+.cta,.button{background:#174d91;color:#fff}.cta:hover,.button:hover{background:#103d78}
+.eyebrow,.cards small,.articles small,.details small{color:#35699f}
+.hero h1 i,.pagehero h1 i{color:#376ca2}
+.art{background:linear-gradient(#dce8f4,#c2d5eb);color:#294b72}
+.campus{background:#f2f5f8;box-shadow:8px 8px #a8bdd5}.campus:before{background:#24558d}.campus:after{color:#7899be}.art:after{background:#557da9}
+.cards>a,.cards article{background:#eaf1f8}.cards>a:nth-child(2),.cards article:nth-child(2){background:#e5eff8}.cards>a:nth-child(3),.cards article:nth-child(3){background:#e8edf6}
+.quote,.pagehero,.banner,.steps{background:#e8eff8}
+.programs ul{border-color:#cedbea}.articles article{border-color:#9bb8d8}
+.facility{background:linear-gradient(145deg,#e0eaf4,#a8c0db)}.facility.mint{background:linear-gradient(145deg,#e6eef7,#b0c7df)}.facility.blue{background:linear-gradient(145deg,#e5ebf5,#a8bad8)}.facility.gold{background:linear-gradient(145deg,#eeeeda,#c8c9ab)}
+.about aside{border-color:#6d9ccc}.contact,.impact-section{background:#e6edf7}.contact-details small{color:#35699f}
+footer{background:#123d70;color:#edf4fb}footer .brand{color:#fff}footer .brand small{color:#dce8f5}footer>small{border-color:#3c6591;color:#d3e1ef}
+.home-hero{background:linear-gradient(110deg,#f7f9fc 48%,#eaf1f8 48%)}
+.home-copy h1{color:#183b67}.home-motto{color:#376ca2!important}
+.home-art{background:linear-gradient(160deg,#dce8f4 0%,#cfdeef 60%,#a9c0d9 100%);color:#345579}
+.art-sun{background:#eed99e}.art-building{background:#f4f5ef;box-shadow:10px 10px 0 #a9bbce}.art-building:before{background:#24558d}.art-building i{background:#9bb5d1;border-color:#e3ebf3}.art-ground{background:#557da9}
+.quality-grid>a:hover{background:#edf3fa}.quality-grid>a>span,.impact-list>a>span{color:#35699f}.quality-grid>a>b,.impact-list>a>b{color:#174d91}
+.impact-section{background:#e6edf7}.impact-list,.impact-list>a{border-color:#cbd9e9}
+.numbers-section{background:#173f70;color:#f3f7fb}.numbers-section>.eyebrow{color:#c8d9ee}.numbers-grid div{border-color:#6484aa}.numbers-grid span,.data-note{color:#d0ddec}
+.news-art{background:linear-gradient(145deg,#dce8f4,#9bb6d4)}.news-art:after{background:#557da9}.news-art-two{background:linear-gradient(145deg,#e2eaf3,#b0c4dc)}.news-art-two:after{background:#708eae}.news-art-three{background:linear-gradient(145deg,#e4e9f1,#aabbd2)}.news-art-three:after{background:#7189a8}
+.news-cards article>a,.partners-section>a{color:#174d91}.partners-section{background:#eef3f9}.partner-tags span{border-color:#d2deeb;color:#405b7b}
+.outline-button{border-color:#9ab2cc;color:#174d91}
+@media(max-width:650px){nav{background:#fff}}
