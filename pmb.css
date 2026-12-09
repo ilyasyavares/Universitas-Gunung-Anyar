@@ -1,0 +1,54 @@
+/* Gaya khusus halaman Penerimaan Mahasiswa Baru. Warna mengikuti palet blue-theme.css. */
+
+#formulir,
+#alur{scroll-margin-top:96px}
+
+.pmb-hero p{max-width:560px}
+.pmb-hero .hero-facts{max-width:720px}
+
+.pmb-paths-section{padding-top:0}
+.pmb-paths article{display:flex;flex-direction:column}
+.pmb-paths article a{margin-top:auto;padding-top:16px;color:#174d91;font-weight:600;text-decoration:underline;text-underline-offset:2px}
+.pmb-paths article a:hover{color:#103d78}
+
+.pmb-steps-section{padding-top:0}
+.pmb-steps{margin-top:0}
+.pmb-steps h2{font-size:32px;margin-bottom:18px}
+
+/* Formulir pendaftaran */
+.pmb-form{background:#fff;border:1px solid var(--line);border-top:3px solid #6d9ccc;padding:30px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.pmb-form[hidden]{display:none}
+.pmb-form label{display:grid;gap:7px;font-size:11px;font-weight:700;letter-spacing:.02em;color:var(--ink)}
+.pmb-form input,
+.pmb-form select,
+.pmb-form textarea{font:inherit;font-size:13px;font-weight:400;color:var(--ink);background:#fbfdff;border:1px solid #c9d6e6;border-radius:3px;padding:11px 12px;width:100%}
+.pmb-form input:focus,
+.pmb-form select:focus,
+.pmb-form textarea:focus{outline:none;border-color:#35699f;box-shadow:0 0 0 3px rgba(53,105,159,.18)}
+.pmb-form input:disabled,
+.pmb-form select:disabled{background:#eef2f7;color:var(--muted)}
+.pmb-form textarea{resize:vertical}
+.pmb-wide{grid-column:1/-1}
+
+.pmb-form label.pmb-check{display:flex;align-items:flex-start;gap:10px;grid-column:1/-1;font-weight:500;font-size:12px;line-height:1.6;cursor:pointer}
+.pmb-check input{width:auto;flex:none;margin-top:2px;accent-color:#174d91}
+
+.pmb-submit-row{grid-column:1/-1}
+
+.pmb-success{background:#eef3f9;border:1px solid var(--line);border-top:3px solid #6d9ccc;padding:30px;scroll-margin-top:96px}
+.pmb-success[hidden]{display:none}
+.pmb-success h3{font:500 26px/1.25 'Playfair Display',Georgia,serif;margin:10px 0 8px}
+.pmb-success>p{font-size:13px;line-height:1.8;color:var(--muted);max-width:720px;margin:0 0 6px}
+.pmb-success .feature-list{margin:16px 0 20px}
+.pmb-success .outline-button{margin-top:6px}
+
+.pmb-faq{padding-top:0}
+.banner.pmb-cta{margin-top:56px;display:flex;align-items:center;justify-content:space-between;gap:30px;padding:34px}
+.banner.pmb-cta h2{font-size:26px;line-height:1.2;margin:8px 0 6px}
+.banner.pmb-cta p{margin:0;font-size:12px;line-height:1.7;color:var(--muted);max-width:540px}
+.banner.pmb-cta .button{flex:none}
+
+@media(max-width:650px){
+  .pmb-form{grid-template-columns:1fr;padding:24px}
+  .banner.pmb-cta{flex-direction:column;align-items:flex-start;padding:28px}
+}
