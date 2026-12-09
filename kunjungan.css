@@ -1,0 +1,58 @@
+/* Gaya khusus halaman Kunjungan Kampus. Warna mengikuti palet blue-theme.css. */
+
+#formulir{scroll-margin-top:96px}
+
+.visit-hero p{max-width:560px}
+.visit-hero .hero-facts{max-width:720px}
+
+.visit-reasons article a{color:#174d91;font-weight:600;text-decoration:underline;text-underline-offset:2px}
+.visit-reasons article a:hover{color:#103d78}
+
+.visit-highlights-section{padding-top:0}
+.visit-highlights .facility{height:200px}
+
+.visit-steps-section{padding-top:0}
+.visit-steps{margin-top:0}
+.visit-steps h2{font-size:32px;margin-bottom:18px}
+
+/* Formulir pengajuan */
+.visit-form{background:#fff;border:1px solid var(--line);border-top:3px solid #6d9ccc;padding:30px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.visit-form[hidden]{display:none}
+.visit-form label{display:grid;gap:7px;font-size:11px;font-weight:700;letter-spacing:.02em;color:var(--ink)}
+.visit-form input,
+.visit-form select,
+.visit-form textarea{font:inherit;font-size:13px;font-weight:400;color:var(--ink);background:#fbfdff;border:1px solid #c9d6e6;border-radius:3px;padding:11px 12px;width:100%}
+.visit-form input:focus,
+.visit-form select:focus,
+.visit-form textarea:focus{outline:none;border-color:#35699f;box-shadow:0 0 0 3px rgba(53,105,159,.18)}
+.visit-form textarea{resize:vertical}
+.visit-wide{grid-column:1/-1}
+
+.visit-facility-field{grid-column:1/-1;border:1px solid #d4e0ee;border-radius:3px;padding:16px;margin:0;min-width:0}
+.visit-facility-field legend{font-size:11px;font-weight:700;letter-spacing:.02em;padding:0 6px}
+.visit-facility-hint{font-size:11px;line-height:1.6;color:var(--muted);margin:0 0 12px}
+.visit-facility-hint a{color:var(--green);font-weight:600;text-decoration:underline;text-underline-offset:2px}
+.visit-facility-options{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.visit-form label.visit-check{display:flex;align-items:center;gap:9px;font-size:12px;font-weight:500;background:#f4f8fc;border:1px solid #dfe8f2;border-radius:2px;padding:10px 12px;cursor:pointer}
+.visit-check input{width:auto;flex:none;accent-color:#174d91}
+.visit-check:hover{border-color:#9ab2cc}
+
+.visit-submit-row{grid-column:1/-1;display:grid;gap:12px}
+.visit-success{background:#eef3f9;border:1px solid var(--line);border-top:3px solid #6d9ccc;padding:30px;scroll-margin-top:96px}
+.visit-success[hidden]{display:none}
+.visit-success h3{font:500 26px/1.25 'Playfair Display',Georgia,serif;margin:10px 0 8px}
+.visit-success>p{font-size:13px;line-height:1.8;color:var(--muted);max-width:720px;margin:0 0 6px}
+.visit-success .feature-list{margin:16px 0 20px}
+.visit-success .outline-button{margin-top:6px}
+
+.visit-faq{padding-top:0}
+
+@media(max-width:850px){
+  .visit-facility-options{grid-template-columns:1fr 1fr}
+}
+
+@media(max-width:650px){
+  .visit-form{grid-template-columns:1fr;padding:24px}
+  .visit-facility-options{grid-template-columns:1fr}
+  .visit-highlights .facility{height:180px}
+}

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Detail fasilitas Universitas Gunung Anyar: penjelasan perpustakaan, laboratorium, student commons, pusat olahraga, taman kampus, klinik, masjid, auditorium, kantin, asrama, innovation hub, dan studio seni.">
+  <title>Detail Fasilitas — UGA</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="blue-theme.css">
+  <link rel="stylesheet" href="fasilitas.css">
+  <link rel="stylesheet" href="detail-fasilitas.css">
+  <script defer src="script.js"></script>
+  <script defer src="detail-fasilitas.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html"><img src="logo-uga.png" alt="Logo Universitas Gunung Anyar"></a>
+    <button class="menu" aria-label="Buka menu" aria-expanded="false">Menu</button>
+    <nav aria-label="Navigasi utama">
+      <a href="index.html">Beranda</a>
+      <a href="fakultas.html">Fakultas dan Program Studi</a>
+      <a href="fasilitas.html" class="active" aria-current="page">Fasilitas</a>
+      <a href="berita.html">Berita</a>
+      <a href="pmb.html">PMB</a>
+      <a href="profil.html">Profil dan Kontak</a>
+    </nav>
+    <a class="cta" href="pmb.html">Daftar sekarang</a>
+  </header>
+
+  <main>
+    <p class="detail-breadcrumb">
+      <a href="index.html">Beranda</a> <span aria-hidden="true">/</span>
+      <a href="fasilitas.html">Fasilitas</a> <span aria-hidden="true">/</span>
+      <span id="detail-crumb">Detail</span>
+    </p>
+
+    <section id="detail-content" class="section detail-section" hidden>
+      <div class="detail-media">
+        <img id="detail-image" src="" alt="" decoding="async">
+        <span class="detail-no" id="detail-no"></span>
+        <div class="detail-media-caption">
+          <small id="detail-label-media"></small>
+          <b id="detail-tagline"></b>
+        </div>
+        <a class="image-credit" id="detail-credit" href="https://www.pexels.com" target="_blank" rel="noreferrer">Foto: Pexels</a>
+      </div>
+
+      <div class="detail-body">
+        <small class="eyebrow" id="detail-label"></small>
+        <h1 id="detail-name"></h1>
+        <div id="detail-desc"></div>
+        <ul class="detail-tags" id="detail-tags"></ul>
+
+        <div class="detail-cols">
+          <div>
+            <h2>Fasilitas dan layanan</h2>
+            <ul class="feature-list" id="detail-features"></ul>
+          </div>
+          <aside class="detail-note">
+            <small class="eyebrow">PERLU DIKETAHUI</small>
+            <p id="detail-note"></p>
+            <p>Tunjukkan KTM untuk akses utama, pesan ruang lebih dulu, dan jaga bersama kebersihan fasilitas.</p>
+            <a class="button" href="fasilitas.html#panduan">Lihat panduan penggunaan</a>
+          </aside>
+        </div>
+
+        <nav class="detail-pager" aria-label="Fasilitas lain">
+          <a id="detail-prev" href="fasilitas.html">
+            <small>Sebelumnya</small>
+            <b id="detail-prev-name"></b>
+          </a>
+          <a id="detail-next" href="fasilitas.html">
+            <small>Berikutnya</small>
+            <b id="detail-next-name"></b>
+          </a>
+        </nav>
+
+        <h2 class="detail-others-title">Jelajahi fasilitas lain</h2>
+        <ul class="detail-others" id="detail-others"></ul>
+      </div>
+    </section>
+
+    <section id="detail-notfound" class="section detail-section" hidden>
+      <small class="eyebrow">FASILITAS TIDAK DITEMUKAN</small>
+      <h1 class="detail-notfound-title">Halaman ini tidak tersedia.</h1>
+      <p class="detail-notfound-text">Fasilitas yang Anda cari mungkin sudah berubah nama atau tautannya tidak lengkap. Silakan kembali ke daftar fasilitas utama.</p>
+      <a class="button" href="fasilitas.html">Kembali ke semua fasilitas</a>
+    </section>
+
+    <noscript>
+      <section class="section detail-section">
+        <h1 class="detail-notfound-title">Detail fasilitas membutuhkan JavaScript.</h1>
+        <p class="detail-notfound-text">Aktifkan JavaScript untuk melihat penjelasan tiap fasilitas, atau kembali ke halaman daftar fasilitas.</p>
+        <a class="button" href="fasilitas.html">Kembali ke semua fasilitas</a>
+      </section>
+    </noscript>
+  </main>
+
+  <footer>
+    <a class="brand" href="index.html"><img src="logo-uga.png" alt="Logo Universitas Gunung Anyar"></a>
+    <span>Belajar. Bertumbuh. Berdampak.</span>
+    <a href="profil.html#kontak">Kontak</a>
+    <a href="berita.html">Berita</a>
+    <small>© 2026 Universitas Gunung Anyar</small>
+  </footer>
+</body>
+</html>

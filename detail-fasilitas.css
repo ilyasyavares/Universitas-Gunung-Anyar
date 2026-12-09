@@ -1,0 +1,64 @@
+/* Gaya khusus halaman detail fasilitas. Warna mengikuti palet blue-theme.css. */
+
+.detail-breadcrumb{padding:24px 8% 0;margin:0;font-size:11px;color:var(--muted)}
+.detail-breadcrumb a{color:var(--green);font-weight:600}
+.detail-breadcrumb a:hover{text-decoration:underline;text-underline-offset:2px}
+
+.detail-section{padding-top:28px}
+.detail-section[hidden]{display:none}
+
+/* Media utama */
+.detail-media{position:relative;overflow:hidden;isolation:isolate;height:380px;background:#3f5f86;color:#fff;display:flex;flex-direction:column;justify-content:space-between;padding:26px;margin-bottom:40px}
+.detail-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.detail-media:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,30,55,.06) 30%,rgba(10,30,55,.8) 100%);z-index:1}
+.detail-media>*{position:relative;z-index:2}
+.detail-media .image-credit{position:absolute;right:14px;bottom:12px;z-index:3}
+.detail-no{font-size:11px;letter-spacing:.14em;font-weight:700;color:#fff;text-shadow:0 2px 10px rgba(9,28,50,.4)}
+.detail-media-caption{display:grid;gap:6px}
+.detail-media-caption small{font-size:10px;letter-spacing:.14em;font-weight:700;color:#fff;text-shadow:0 2px 10px rgba(9,28,50,.4)}
+.detail-media-caption b{font:italic 500 34px/1.2 'Playfair Display',Georgia,serif;color:#fff;text-shadow:0 2px 12px rgba(9,28,50,.45)}
+
+/* Isi */
+.detail-body{max-width:900px}
+.detail-body h1{font:500 clamp(34px,4.5vw,48px)/1.12 'Playfair Display',Georgia,serif;letter-spacing:-.025em;margin:12px 0 20px}
+.detail-body #detail-desc p{font-size:14px;line-height:1.85;color:var(--muted);margin:0 0 14px}
+.detail-tags{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:18px 0 0;padding:0}
+.detail-tags li{font-size:10px;line-height:1.4;letter-spacing:.04em;background:#fff;border:1px solid #d4e0ee;color:#48627f;padding:5px 9px;border-radius:2px}
+
+.detail-cols{display:grid;grid-template-columns:1.4fr 1fr;gap:44px;margin-top:38px}
+.detail-cols h2{font:500 24px/1.25 'Playfair Display',Georgia,serif;margin:0 0 6px}
+.detail-cols .feature-list{margin-top:12px}
+
+.detail-note{background:#eef3f9;border:1px solid var(--line);border-top:3px solid #6d9ccc;padding:24px;align-self:start}
+.detail-note p{font-size:12px;line-height:1.75;color:var(--muted);margin:10px 0 18px}
+.detail-note p:last-of-type{margin-bottom:20px}
+
+/* Navigasi antar-fasilitas */
+.detail-pager{display:grid;grid-template-columns:1fr 1fr;gap:17px;margin-top:48px}
+.detail-pager a{background:#fff;border:1px solid var(--line);padding:20px 22px;display:grid;gap:4px;transition:border-color .2s ease,transform .2s ease}
+.detail-pager a:hover{border-color:#6d9ccc;transform:translateY(-2px)}
+.detail-pager small{font-size:9px;letter-spacing:.14em;font-weight:700;color:#35699f}
+.detail-pager b{font:500 19px/1.3 'Playfair Display',Georgia,serif;color:var(--ink)}
+.detail-pager a:last-child{text-align:right}
+
+.detail-others-title{font:500 24px/1.25 'Playfair Display',Georgia,serif;margin:44px 0 16px}
+.detail-others{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0}
+.detail-others a{display:block;font-size:11px;font-weight:600;color:#174d91;background:#eaf1f8;border:1px solid #d4e0ee;padding:9px 13px;border-radius:2px;transition:background-color .2s ease}
+.detail-others a:hover{background:#dbe7f5}
+
+/* Halaman tidak ditemukan */
+.detail-notfound-title{font:500 clamp(32px,4vw,44px)/1.15 'Playfair Display',Georgia,serif;margin:12px 0 14px}
+.detail-notfound-text{color:var(--muted);font-size:14px;line-height:1.8;max-width:560px;margin:0 0 26px}
+
+@media(max-width:850px){
+  .detail-cols{grid-template-columns:1fr;gap:28px}
+  .detail-media{height:320px}
+}
+
+@media(max-width:650px){
+  .detail-section{padding-top:22px}
+  .detail-media{height:260px;padding:20px;margin-bottom:30px}
+  .detail-media-caption b{font-size:26px}
+  .detail-pager{grid-template-columns:1fr}
+  .detail-pager a:last-child{text-align:left}
+}

@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Formulir pengajuan kunjungan kampus Universitas Gunung Anyar.">
+  <title>Formulir Kunjungan Kampus — UGA</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="fasilitas.css">
+  <link rel="stylesheet" href="kunjungan.css">
+  <script defer src="script.js"></script>
+  <script defer src="kunjungan.js"></script>
+  <link rel="stylesheet" href="blue-theme.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html"><img src="logo-uga.png" alt="Logo Universitas Gunung Anyar"></a>
+    <button class="menu" aria-label="Buka menu" aria-expanded="false">Menu</button>
+    <nav aria-label="Navigasi utama">
+      <a href="index.html">Beranda</a>
+      <a href="fakultas.html">Fakultas dan Program Studi</a>
+      <a href="fasilitas.html" class="active" aria-current="page">Fasilitas</a>
+      <a href="berita.html">Berita</a>
+      <a href="pmb.html">PMB</a>
+      <a href="profil.html">Profil dan Kontak</a>
+    </nav>
+    <a class="cta" href="pmb.html">Daftar sekarang</a>
+  </header>
+
+  <main>
+    <section class="section visit-form-section" id="formulir">
+      <form class="visit-form" id="visit-form">
+        <label>
+          Nama penanggung jawab *
+          <input type="text" id="visit-name" name="nama" autocomplete="name" placeholder="Nama lengkap penanggung jawab rombongan" required>
+        </label>
+        <label>
+          Email aktif *
+          <input type="email" id="visit-email" name="email" autocomplete="email" placeholder="nama@email.com" required>
+        </label>
+        <label>
+          Nomor telepon / WhatsApp *
+          <input type="tel" id="visit-phone" name="telepon" autocomplete="tel" placeholder="08xxxxxxxxxx" required>
+        </label>
+        <label>
+          Asal sekolah / institusi *
+          <input type="text" id="visit-origin" name="asal" autocomplete="organization" placeholder="Nama sekolah, komunitas, atau institusi" required>
+        </label>
+        <label>
+          Jenis kunjungan *
+          <select id="visit-type" name="jenis" required>
+            <option value="" disabled selected>Pilih jenis kunjungan</option>
+            <option>Kunjungan sekolah</option>
+            <option>Kunjungan komunitas</option>
+            <option>Keluarga / calon mahasiswa</option>
+            <option>Institusi mitra</option>
+            <option>Lainnya</option>
+          </select>
+        </label>
+        <label>
+          Perkiraan jumlah peserta *
+          <input type="number" id="visit-count" name="jumlah" min="1" max="300" placeholder="Contoh: 30" required>
+        </label>
+        <label>
+          Rencana tanggal kunjungan *
+          <input type="date" id="visit-date" name="tanggal" required>
+        </label>
+        <fieldset class="visit-facility-field">
+          <legend>Fasilitas yang ingin dilihat</legend>
+          <p class="visit-facility-hint">Boleh dikosongkan — rute umum akan disiapkan pemandu bila belum memilih.</p>
+          <div class="visit-facility-options" id="visit-facilities"></div>
+          <noscript><p class="visit-facility-hint">Aktifkan JavaScript untuk memilih fasilitas, atau lihat daftarnya di <a href="fasilitas.html">halaman Fasilitas</a>.</p></noscript>
+        </fieldset>
+        <label class="visit-wide">
+          Catatan tambahan
+          <textarea id="visit-notes" name="catatan" rows="4" placeholder="Contoh: rombongan datang dengan bus sekolah, membutuhkan ruang sambutan, atau ada kebutuhan khusus."></textarea>
+        </label>
+        <div class="visit-submit-row">
+          <button class="button" type="submit">Kirim pengajuan kunjungan</button>
+        </div>
+      </form>
+
+      <div class="visit-success" id="visit-success" role="status" hidden>
+        <small class="eyebrow">PENGAJUAN TERKIRIM</small>
+        <h3 id="visit-success-title">Terima kasih!</h3>
+        <p id="visit-success-text"></p>
+        <ul class="feature-list" id="visit-success-list"></ul>
+        <p>Tim humas akan menghubungi Anda untuk konfirmasi jadwal. Simpan juga kontak humas UGA di (031) 5955 5500 untuk keperluan mendesak.</p>
+        <button class="outline-button" type="button" id="visit-again">Buat pengajuan lain</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="index.html"><img src="logo-uga.png" alt="Logo Universitas Gunung Anyar"></a>
+    <span>Belajar. Bertumbuh. Berdampak.</span>
+    <a href="profil.html#kontak">Kontak</a>
+    <a href="berita.html">Berita</a>
+    <small>© 2026 Universitas Gunung Anyar</small>
+  </footer>
+</body>
+</html>
