@@ -1,11 +1,118 @@
-﻿<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Berita â€” UGA</title><link rel="stylesheet" href="style.css"><script defer src="script.js"></script>  <link rel="stylesheet" href="blue-theme.css">
-</head><body><header><a class="brand" href="index.html"><img src="logo-uga.png" alt="Logo Universitas Gunung Anyar"></a><button class="menu">Menu</button><nav><a href="index.html">Beranda</a><a href="fakultas.html">Fakultas dan Program Studi</a><a href="fasilitas.html">Fasilitas</a><a href="berita.html">Berita</a><a href="pmb.html">PMB</a><a href="profil.html">Profil dan Kontak</a></nav><a class="cta" href="pmb.html">Daftar sekarang </a></header><main><section class="pagehero"><small class="eyebrow">KABAR dan CERITA DARI KAMPUS</small><h1>Ide baik<br><i>layak dibagikan.</i></h1><p>Kabar terbaru, cerita komunitas, dan pencapaian keluarga besar UGA.</p></section><section class="section"><article class="feature"><div class="facility"><img src="riset-inovasi-unsplash.jpg" alt="Lini produksi otomatis di pabrik"><small>UGA / KOLABORASI</small><b>Pengetahuan<br>bertemu<br>kesempatan.</b><a class="image-credit" href="https://unsplash.com/photos/a-large-machine-in-a-large-building-pWUyHVJgLhg" target="_blank" rel="noreferrer">Foto: Homa Appliances / Unsplash</a></div><div><small class="eyebrow">RISET dan INOVASI | 12 NOVEMBER 2026</small><h2>UGA perkuat kolaborasi riset dan inovasi bersama mitra industri</h2><p>Kerja sama baru membuka kesempatan bagi mahasiswa dan dosen untuk mengembangkan solusi terapan di bidang teknologi, lingkungan, dan kewirausahaan.</p><a href="profil.html">Kenali kampus kami </a></div></article><div class="cards articles"><article><small>PRESTASI | 04 NOV 2026</small><h3>Mahasiswa UGA raih prestasi di kompetisi inovasi nasional</h3><p>Tim lintas fakultas mengembangkan solusi pengolahan sampah organik berbasis komunitas.</p><a href="fakultas.html">Akademik </a></article><article><small>KEHIDUPAN KAMPUS | 28 OKT 2026</small><h3>Pekan Kreasi Kampus merayakan karya dan kolaborasi</h3><p>Mahasiswa berbagi karya dan gagasan selama sepekan.</p><a href="fasilitas.html">Kehidupan kampus </a></article><article><small>PENERIMAAN | 15 OKT 2026</small><h3>Pendaftaran mahasiswa baru 2027/2028 segera dibuka</h3><p>Kenali jalur masuk, jadwal, dan pilihan program studi.</p><a href="pmb.html">Info PMB </a></article></div></section></main><footer><a class="brand" href="index.html"><img src="logo-uga.png" alt="Logo Universitas Gunung Anyar"></a><span>Belajar. Bertumbuh. Berdampak.</span><a href="profil.html">Kontak</a><small>© 2026 Universitas Gunung Anyar</small></footer></body></html>
+﻿<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Berita terbaru, prestasi, riset, dan kehidupan kampus Universitas Gunung Anyar.">
+  <title>Berita dan Cerita Kampus — UGA</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="blue-theme.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html"><img src="logo-uga.png" alt="Logo Universitas Gunung Anyar"></a>
+    <button class="menu" type="button">Menu</button>
+    <nav aria-label="Navigasi utama">
+      <a href="index.html">Beranda</a><a href="fakultas.html">Fakultas dan Program Studi</a><a href="fasilitas.html">Fasilitas</a><a href="berita.html">Berita</a><a href="pmb.html">PMB</a><a href="profil.html">Profil dan Kontak</a>
+    </nav>
+    <a class="cta" href="pmb.html">Daftar sekarang</a>
+  </header>
 
+  <main class="news-page">
+    <section class="news-masthead">
+      <div class="news-masthead-copy">
+        <small class="eyebrow">KABAR DAN CERITA DARI KAMPUS</small>
+        <h1>Ruang untuk<br><i>kabar baik.</i></h1>
+        <p>Ikuti perkembangan, gagasan, dan pencapaian sivitas Universitas Gunung Anyar.</p>
+      </div>
+      <aside class="news-masthead-note"><span>UGA HARI INI</span><b>Belajar.<br>Bertumbuh.<br>Berdampak.</b><small>Berita dan inspirasi dari lingkungan kampus.</small></aside>
+    </section>
 
+    <section class="section news-section" aria-labelledby="latest-title">
+      <div class="news-section-heading">
+        <div><small class="eyebrow">CERITA PILIHAN</small><h2 id="latest-title">Berita terbaru</h2></div>
+        <label class="news-search"><span class="visually-hidden">Cari berita</span><input type="search" id="news-search" placeholder="Cari berita..." aria-label="Cari berita"><span aria-hidden="true">⌕</span></label>
+      </div>
+      <div class="news-filters" role="group" aria-label="Filter kategori berita">
+        <button type="button" class="is-selected" data-filter="semua" aria-pressed="true">Semua berita</button>
+        <button type="button" data-filter="prestasi" aria-pressed="false">Prestasi</button>
+        <button type="button" data-filter="riset" aria-pressed="false">Riset dan inovasi</button>
+        <button type="button" data-filter="kampus" aria-pressed="false">Kehidupan kampus</button>
+        <button type="button" data-filter="penerimaan" aria-pressed="false">Penerimaan</button>
+      </div>
 
+      <article class="feature news-feature" data-category="riset" data-search="riset inovasi industri kolaborasi dosen mahasiswa teknologi lingkungan kewirausahaan">
+        <a class="news-feature-image" href="profil.html" aria-label="Baca berita kolaborasi riset dan inovasi">
+          <img src="riset-inovasi-unsplash.jpg" alt="Peralatan industri modern dalam kolaborasi riset terapan">
+          <span class="image-label">UGA / KOLABORASI</span><span class="image-headline">Pengetahuan<br>bertemu kesempatan.</span>
+          <span class="image-credit">Foto: Homa Appliances / Unsplash</span>
+        </a>
+        <div class="news-feature-copy"><small class="eyebrow">RISET DAN INOVASI <span>•</span> 12 NOVEMBER 2026</small><h3>UGA perkuat kolaborasi riset dan inovasi bersama mitra industri</h3><p>Kerja sama baru membuka kesempatan bagi mahasiswa dan dosen untuk mengembangkan solusi terapan di bidang teknologi, lingkungan, dan kewirausahaan.</p><a class="read-link" href="profil.html">Baca selengkapnya <span aria-hidden="true">↗</span></a></div>
+      </article>
 
+      <div class="news-grid" id="news-list">
+        <article class="news-card" data-category="prestasi" data-search="mahasiswa prestasi kompetisi inovasi nasional pengolahan sampah organik">
+          <a class="news-card-image news-art-two" href="fakultas.html" aria-label="Baca prestasi mahasiswa UGA"><span>PRESTASI</span><b>Ide lokal,<br>dampak luas.</b></a>
+          <div class="news-card-copy"><small>PRESTASI <span>•</span> 04 NOVEMBER 2026</small><h3>Mahasiswa UGA raih prestasi di kompetisi inovasi nasional</h3><p>Tim lintas fakultas mengembangkan solusi pengolahan sampah organik berbasis komunitas.</p><a href="fakultas.html">Baca berita <span aria-hidden="true">→</span></a></div>
+        </article>
+        <article class="news-card" data-category="kampus" data-search="pekan kreasi kampus mahasiswa karya kolaborasi seni komunitas">
+          <a class="news-card-image news-art-three" href="fasilitas.html" aria-label="Baca cerita Pekan Kreasi Kampus"><span>KEHIDUPAN KAMPUS</span><b>Karya tumbuh<br>bersama.</b></a>
+          <div class="news-card-copy"><small>KEHIDUPAN KAMPUS <span>•</span> 28 OKTOBER 2026</small><h3>Pekan Kreasi Kampus merayakan karya dan kolaborasi</h3><p>Mahasiswa berbagi karya, gagasan, dan pengalaman dalam rangkaian kegiatan selama sepekan.</p><a href="fasilitas.html">Baca berita <span aria-hidden="true">→</span></a></div>
+        </article>
+        <article class="news-card" data-category="penerimaan" data-search="penerimaan mahasiswa baru 2027 2028 jalur masuk jadwal program studi">
+          <a class="news-card-image news-art-four" href="pmb.html" aria-label="Lihat informasi penerimaan mahasiswa baru"><span>PENERIMAAN</span><b>Langkah baru<br>dimulai di sini.</b></a>
+          <div class="news-card-copy"><small>PENERIMAAN <span>•</span> 15 OKTOBER 2026</small><h3>Pendaftaran mahasiswa baru 2027/2028 segera dibuka</h3><p>Kenali jalur masuk, jadwal, dan pilihan program studi untuk merencanakan masa depanmu.</p><a href="pmb.html">Lihat info PMB <span aria-hidden="true">→</span></a></div>
+        </article>
+        <article class="news-card" data-category="riset" data-search="dosen riset lingkungan pesisir masyarakat pesisir penelitian">
+          <a class="news-card-image news-art-five" href="profil.html" aria-label="Baca riset lingkungan pesisir"><span>RISET</span><b>Ilmu untuk<br>lingkungan.</b></a>
+          <div class="news-card-copy"><small>RISET DAN INOVASI <span>•</span> 09 OKTOBER 2026</small><h3>Dosen UGA kembangkan riset lingkungan pesisir bersama warga</h3><p>Kolaborasi kampus dan masyarakat mendorong pemetaan potensi serta tantangan kawasan pesisir.</p><a href="profil.html">Baca berita <span aria-hidden="true">→</span></a></div>
+        </article>
+        <article class="news-card" data-category="kampus" data-search="mahasiswa orientasi pengabdian masyarakat kampus gunung anyar">
+          <a class="news-card-image news-art-six" href="fasilitas.html" aria-label="Baca kegiatan mahasiswa"><span>KEHIDUPAN KAMPUS</span><b>Belajar<br>berkontribusi.</b></a>
+          <div class="news-card-copy"><small>KEHIDUPAN KAMPUS <span>•</span> 01 OKTOBER 2026</small><h3>Mahasiswa baru mulai perjalanan dengan aksi untuk masyarakat</h3><p>Program pengenalan kampus mengajak mahasiswa mengenal lingkungan sekaligus berkontribusi.</p><a href="fasilitas.html">Baca berita <span aria-hidden="true">→</span></a></div>
+        </article>
+        <article class="news-card" data-category="prestasi" data-search="prestasi dosen pengajaran inovasi penghargaan pendidikan">
+          <a class="news-card-image news-art-seven" href="fakultas.html" aria-label="Baca apresiasi pengajar UGA"><span>PRESTASI</span><b>Mengajar<br>dengan dampak.</b></a>
+          <div class="news-card-copy"><small>PRESTASI <span>•</span> 24 SEPTEMBER 2026</small><h3>Pengajar UGA mendapat apresiasi atas inovasi pembelajaran</h3><p>Pendekatan belajar berbasis proyek memberi ruang bagi mahasiswa untuk mencoba dan berkarya.</p><a href="fakultas.html">Baca berita <span aria-hidden="true">→</span></a></div>
+        </article>
+      </div>
+      <p class="news-empty" id="news-empty" hidden>Belum ada berita yang cocok. Coba kata kunci atau kategori lain.</p>
+    </section>
 
+    <section class="news-callout"><div><small class="eyebrow">JELAJAHI UGA</small><h2>Temukan cerita di balik kehidupan kampus.</h2><p>Kenali program studi, fasilitas, dan kesempatan untuk menjadi bagian dari UGA.</p></div><a class="outline-button" href="profil.html">Jelajahi kampus <span aria-hidden="true">↗</span></a></section>
+  </main>
 
-
-
-
+  <footer><a class="brand" href="index.html"><img src="logo-uga.png" alt="Logo Universitas Gunung Anyar"></a><span>Belajar. Bertumbuh. Berdampak.</span><a href="profil.html">Kontak</a><small>© 2026 Universitas Gunung Anyar</small></footer>
+  <script>
+    (() => {
+      const cards = [...document.querySelectorAll('.news-card')];
+      const filterButtons = [...document.querySelectorAll('.news-filters button')];
+      const search = document.querySelector('#news-search');
+      const empty = document.querySelector('#news-empty');
+      let activeCategory = 'semua';
+      const updateNews = () => {
+        const term = search.value.trim().toLocaleLowerCase('id');
+        let visible = 0;
+        cards.forEach((card) => {
+          const matchesCategory = activeCategory === 'semua' || card.dataset.category === activeCategory;
+          const matchesTerm = !term || `${card.dataset.search} ${card.textContent}`.toLocaleLowerCase('id').includes(term);
+          card.hidden = !(matchesCategory && matchesTerm);
+          if (!card.hidden) visible += 1;
+        });
+        empty.hidden = visible > 0;
+      };
+      filterButtons.forEach((button) => button.addEventListener('click', () => {
+        activeCategory = button.dataset.filter;
+        filterButtons.forEach((item) => {
+          const selected = item === button;
+          item.classList.toggle('is-selected', selected);
+          item.setAttribute('aria-pressed', String(selected));
+        });
+        updateNews();
+      }));
+      search.addEventListener('input', updateNews);
+    })();
+  </script>
+</body>
+</html>
