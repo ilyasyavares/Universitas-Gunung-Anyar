@@ -1,0 +1,102 @@
+﻿<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Baca berita dan cerita terbaru dari Universitas Gunung Anyar.">
+  <title>Detail Berita — UGA</title>
+  <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="blue-theme.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html"><img src="logo-uga.png" alt="Logo Universitas Gunung Anyar"></a>
+    <button class="menu" type="button">Menu</button>
+    <nav aria-label="Navigasi utama"><a href="index.html">Beranda</a><a href="fakultas.html">Fakultas dan Program Studi</a><a href="fasilitas.html">Fasilitas</a><a href="berita.html">Berita</a><a href="pmb.html">PMB</a><a href="profil.html">Profil dan Kontak</a></nav>
+    <a class="cta" href="pmb.html">Daftar sekarang</a>
+  </header>
+  <main class="article-page">
+    <div class="article-topline"><a href="berita.html">← Kembali ke berita</a><span>UNIVERSITAS GUNUNG ANYAR</span></div>
+    <article id="article-content" aria-live="polite"></article>
+    <section class="article-related"><div><small class="eyebrow">CERITA LAINNYA</small><h2>Jelajahi kabar kampus</h2></div><a class="outline-button" href="berita.html">Lihat semua berita <span aria-hidden="true">↗</span></a></section>
+  </main>
+  <footer><a class="brand" href="index.html"><img src="logo-uga.png" alt="Logo Universitas Gunung Anyar"></a><span>Belajar. Bertumbuh. Berdampak.</span><a href="profil.html">Kontak</a><small>© 2026 Universitas Gunung Anyar</small></footer>
+  <script>
+    const articles = {
+      kolaborasi: {
+        category:'Riset dan Inovasi', date:'12 November 2026', title:'UGA perkuat kolaborasi riset dan inovasi bersama mitra industri',
+        lead:'Kerja sama baru membuka kesempatan bagi mahasiswa dan dosen untuk mengembangkan solusi terapan di bidang teknologi, lingkungan, dan kewirausahaan.',
+        hero:'news-industry.jpg', heroAlt:'Peralatan industri modern sebagai gambaran kolaborasi riset terapan',
+        paragraphs:[
+          'Universitas Gunung Anyar terus memperluas ruang kolaborasi antara kampus dan dunia industri. Kemitraan ini dirancang agar pengetahuan yang tumbuh di ruang kuliah dan laboratorium dapat menjawab kebutuhan nyata di masyarakat.',
+          'Melalui kegiatan bersama, mahasiswa berkesempatan terlibat dalam proyek terapan, mulai dari pemetaan masalah hingga pengujian gagasan. Dosen dan mitra industri turut berbagi pengalaman serta keahlian agar proses belajar terhubung dengan praktik kerja.',
+          'Fokus kerja sama mencakup pemanfaatan teknologi, kepedulian lingkungan, dan pengembangan kewirausahaan. UGA berharap kolaborasi ini melahirkan solusi yang bermanfaat sekaligus memperkuat budaya riset lintas disiplin.'
+        ], photos:[['news-compost.jpg','Fasilitas pengolahan kompos di lingkungan universitas'],['news-teamwork.jpg','Mahasiswa bekerja sama mengembangkan gagasan']]
+      },
+      'prestasi-mahasiswa': {
+        category:'Prestasi', date:'04 November 2026', title:'Mahasiswa UGA raih prestasi di kompetisi inovasi nasional',
+        lead:'Tim lintas fakultas mengembangkan solusi pengolahan sampah organik berbasis komunitas dan membawa pulang penghargaan dari kompetisi inovasi tingkat nasional.',
+        hero:'news-teamwork.jpg', heroAlt:'Mahasiswa bekerja bersama mengembangkan gagasan inovasi',
+        paragraphs:['Tim mahasiswa Universitas Gunung Anyar menyatukan keahlian dari beberapa bidang untuk menjawab persoalan sampah organik di lingkungan sekitar. Mereka merancang pendekatan yang melibatkan warga sejak tahap pengamatan hingga uji coba.', 'Gagasan tersebut mengolah sisa organik menjadi kompos melalui proses sederhana yang dapat diterapkan oleh komunitas. Tim juga menyusun panduan pendampingan agar praktik pengelolaan dapat dijalankan secara berkelanjutan.', 'Penghargaan ini menjadi dorongan bagi mahasiswa untuk terus mengembangkan ide yang berangkat dari kebutuhan masyarakat. UGA mendukung pengembangan karya melalui pendampingan dosen, ruang kolaborasi, dan akses fasilitas kampus.'],
+        photos:[['news-library.jpg','Mahasiswa berdiskusi dan belajar bersama'],['news-campus-event.jpg','Mahasiswa berinteraksi dalam kegiatan kampus di Indonesia']]
+      },
+      'pekan-kreasi': {
+        category:'Kehidupan Kampus', date:'28 Oktober 2026', title:'Pekan Kreasi Kampus merayakan karya dan kolaborasi',
+        lead:'Mahasiswa berbagi karya, gagasan, dan pengalaman dalam rangkaian kegiatan yang menghidupkan kreativitas serta kolaborasi lintas komunitas.',
+        hero:'news-campus-event.jpg', heroAlt:'Ruang kegiatan kampus untuk berbagi karya dan gagasan',
+        paragraphs:['Pekan Kreasi Kampus menjadi ruang temu bagi mahasiswa untuk menampilkan karya dari berbagai bidang. Pameran, diskusi, dan pertunjukan memberi kesempatan bagi komunitas untuk saling mengenal dan bertukar gagasan.', 'Kegiatan ini disiapkan bersama oleh mahasiswa dan unit kampus. Selain merayakan hasil karya, rangkaian acara juga mendorong peserta mencoba hal baru serta menemukan rekan untuk proyek berikutnya.', 'Semangat kolaborasi menjadi bagian penting dari pengalaman belajar di UGA. Karya yang lahir dari keberagaman ide menunjukkan bahwa kehidupan kampus dapat menjadi ruang bertumbuh bersama.'],
+        photos:[['news-teamwork.jpg','Mahasiswa bertukar ide dalam suasana kolaboratif'],['news-lecture.jpg','Kegiatan belajar bersama di ruang kelas']]
+      },
+      pmb: {
+        category:'Penerimaan', date:'15 Oktober 2026', title:'Pendaftaran mahasiswa baru 2027/2028 segera dibuka',
+        lead:'Calon mahasiswa dapat mulai mengenali jalur masuk, pilihan program studi, dan informasi penting untuk mempersiapkan pendaftaran ke Universitas Gunung Anyar.',
+        hero:'news-graduates.jpg', heroAlt:'Informasi penerimaan mahasiswa baru',
+        paragraphs:['Tahun akademik baru membuka kesempatan bagi calon mahasiswa untuk memilih bidang studi yang sesuai dengan minat dan rencana masa depan. Informasi penerimaan UGA disiapkan agar calon mahasiswa dan keluarga dapat memahami prosesnya sejak awal.', 'Sebelum mendaftar, calon mahasiswa disarankan meninjau pilihan program studi, persyaratan, dokumen, serta jadwal seleksi. Persiapan lebih awal membantu setiap tahapan berjalan lebih lancar.', 'Pembaruan mengenai jalur masuk dan jadwal akan diumumkan melalui halaman Penerimaan Mahasiswa Baru. Kunjungi halaman PMB UGA untuk melihat informasi dan panduan pendaftaran yang tersedia.'],
+        photos:[['news-campus-event.jpg','Suasana kegiatan mahasiswa di kampus Indonesia'],['news-library.jpg','Mahasiswa belajar di perpustakaan universitas']]
+      },
+      'riset-pesisir': {
+        category:'Riset dan Inovasi', date:'09 Oktober 2026', title:'Dosen UGA kembangkan riset lingkungan pesisir bersama warga',
+        lead:'Kolaborasi kampus dan masyarakat mendorong pemetaan potensi serta tantangan kawasan pesisir sebagai dasar untuk merancang langkah pelestarian yang sesuai.',
+        hero:'news-mangrove.jpg', heroAlt:'Kegiatan riset dan pengembangan inovasi di kampus',
+        paragraphs:['Riset lingkungan yang melibatkan warga membantu peneliti memahami perubahan kawasan pesisir dari sudut pandang orang yang tinggal dan beraktivitas di sana. Tim dosen UGA menggabungkan pengamatan lapangan dengan pengetahuan lokal.', 'Warga ikut menyampaikan kondisi yang mereka temui, seperti perubahan kebersihan lingkungan dan pemanfaatan kawasan. Informasi tersebut menjadi bagian dari pemetaan awal untuk menentukan prioritas kajian.', 'Hasil riset diharapkan dapat menjadi bahan diskusi bagi komunitas dan pemangku kepentingan. Pendekatan kolaboratif ini juga membuka kesempatan belajar bagi mahasiswa yang terlibat dalam pengumpulan dan pengolahan data.'],
+        photos:[['news-mangrove.jpg','Ekosistem mangrove yang menjadi fokus konservasi pesisir'],['news-compost.jpg','Fasilitas pengolahan kompos untuk riset lingkungan']]
+      },
+      'mahasiswa-baru': {
+        category:'Kehidupan Kampus', date:'01 Oktober 2026', title:'Mahasiswa baru mulai perjalanan dengan aksi untuk masyarakat',
+        lead:'Program pengenalan kampus mengajak mahasiswa baru mengenal lingkungan sekitar sekaligus memulai kebiasaan berkontribusi melalui kegiatan bersama.',
+        hero:'news-campus-event.jpg', heroAlt:'Suasana kampus Universitas Gunung Anyar',
+        paragraphs:['Memulai kuliah bukan hanya tentang mengenal jadwal dan ruang kelas. Mahasiswa baru UGA juga diajak melihat hubungan antara kehidupan kampus dan masyarakat di sekitarnya.', 'Dalam kegiatan pengenalan, kelompok mahasiswa mengikuti aktivitas kebersamaan dan pengabdian sederhana. Mereka belajar bekerja sama, mengenali kebutuhan lingkungan, dan menyampaikan gagasan dengan saling menghargai.', 'Pengalaman awal ini menjadi pengingat bahwa proses belajar berlangsung di banyak tempat. UGA berharap semangat peduli dan kolaboratif dapat terus dibawa mahasiswa sepanjang perjalanan akademik mereka.'],
+        photos:[['news-teamwork.jpg','Mahasiswa belajar dan bekerja sebagai tim'],['news-campus-event.jpg','Interaksi mahasiswa dalam acara kampus']]
+      },
+      'inovasi-pembelajaran': {
+        category:'Prestasi', date:'24 September 2026', title:'Pengajar UGA mendapat apresiasi atas inovasi pembelajaran',
+        lead:'Pendekatan belajar berbasis proyek memberi ruang bagi mahasiswa untuk mencoba, bekerja dalam tim, dan menghasilkan karya dari materi perkuliahan.',
+        hero:'news-lecture.jpg', heroAlt:'Suasana belajar di fasilitas Universitas Gunung Anyar',
+        paragraphs:['Apresiasi ini diberikan atas upaya menghadirkan pengalaman belajar yang aktif dan dekat dengan persoalan nyata. Mahasiswa tidak hanya mempelajari konsep, tetapi juga menggunakannya untuk menyusun sebuah proyek.', 'Di dalam prosesnya, mahasiswa berlatih merumuskan pertanyaan, mencari informasi, membagi tugas, dan mempresentasikan hasil. Peran pengajar adalah memberi arahan serta umpan balik agar mahasiswa dapat memperbaiki karyanya.', 'Praktik pembelajaran inovatif mendukung suasana akademik yang terbuka terhadap rasa ingin tahu. UGA terus mendorong dosen dan mahasiswa untuk berbagi metode yang membuat proses belajar lebih bermakna.'],
+        photos:[['news-lecture.jpg','Dosen dan mahasiswa berdiskusi di ruang belajar'],['news-teamwork.jpg','Kolaborasi mahasiswa mendukung pembelajaran aktif']]
+      }
+    };
+    const photoCredits = {
+      'news-industry.jpg':'Homa Appliances / Unsplash', 'news-teamwork.jpg':'Denise Jans / Unsplash',
+      'news-lecture.jpg':'Vitaly Gariev / Unsplash', 'news-graduates.jpg':'RUT MIIT / Unsplash',
+      'news-library.jpg':'Zoshua Colah / Unsplash', 'news-compost.jpg':'Madeline Daley / Unsplash',
+      'news-campus-event.jpg':'Evan Marvell / Unsplash', 'news-mangrove.jpg':'Chris Grant / Unsplash'
+    };
+    const id = new URLSearchParams(location.search).get('id');
+    const item = articles[id];
+    const root = document.querySelector('#article-content');
+    if (!item) {
+      document.title = 'Berita tidak ditemukan — UGA';
+      root.innerHTML = '<div class="article-not-found"><h1>Berita tidak ditemukan</h1><p>Silakan kembali ke daftar berita untuk memilih cerita lainnya.</p><a class="button" href="berita.html">Kembali ke berita</a></div>';
+    } else {
+      document.title = `${item.title} — Berita UGA`;
+      const paragraphs = item.paragraphs.map(text => `<p>${text}</p>`).join('');
+      const photos = item.photos.map(([src, alt]) => `<figure><img src="${src}" alt="${alt}" loading="lazy"><figcaption>${alt} · Foto: ${photoCredits[src] || ""}</figcaption></figure>`).join('');
+      root.innerHTML = `<div class="article-heading"><small class="eyebrow">${item.category.toLocaleUpperCase('id')} <span>•</span> ${item.date.toLocaleUpperCase('id')}</small><h1>${item.title}</h1><p class="article-lead">${item.lead}</p><div class="article-byline">Humas Universitas Gunung Anyar <span>•</span> 4 menit membaca</div></div><figure class="article-hero"><img src="${item.hero}" alt="${item.heroAlt}"><figcaption>${item.heroAlt} · Foto: ${photoCredits[item.hero] || ""}</figcaption></figure><div class="article-body"><div class="article-prose">${paragraphs}<h2>Belajar dan bertumbuh bersama</h2><p>UGA terus membuka ruang bagi sivitas akademika untuk belajar, bekerja sama, dan menghasilkan dampak bagi lingkungan. Ikuti kabar kampus lainnya melalui halaman berita.</p></div><aside class="article-sidebar"><small>UNIVERSITAS GUNUNG ANYAR</small><b>Belajar.<br>Bertumbuh.<br>Berdampak.</b><a href="profil.html">Tentang UGA →</a></aside></div><section class="article-gallery" aria-label="Foto pendukung"><div><small class="eyebrow">SUASANA KAMPUS</small><h2>Momen dan ruang untuk bertumbuh</h2></div><div class="article-gallery-grid">${photos}</div></section>`;
+    }
+  </script>
+</body>
+</html>
+
+
+
+

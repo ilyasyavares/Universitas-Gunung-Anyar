@@ -126,3 +126,28 @@ footer .brand img{width:48px;height:48px}
 @media(max-width:850px){.news-masthead{padding-left:6%;padding-right:6%;gap:5%}.news-feature{gap:28px}.news-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.news-callout{margin-left:6%;margin-right:6%}}
 @media(max-width:650px){.news-masthead{grid-template-columns:1fr;padding:55px 6% 42px;background:linear-gradient(160deg,#f4f7fb 0%,#f4f7fb 74%,#e5edf7 74%);gap:30px}.news-masthead h1{font-size:52px}.news-masthead-note{min-height:160px}.news-section-heading{align-items:flex-start;flex-direction:column}.news-search{width:100%}.news-feature{grid-template-columns:1fr;gap:24px}.news-feature-image{height:280px}.news-feature-copy h3{font-size:28px}.news-grid{gap:27px 16px}.news-card-image{height:175px}.news-card-copy h3{font-size:18px}.news-callout{margin-bottom:52px;padding:25px;align-items:flex-start;flex-direction:column}.news-callout h2{font-size:24px}}
 @media(max-width:430px){.news-grid{grid-template-columns:1fr}.news-card-image{height:205px}.news-masthead h1{font-size:46px}.news-filters{gap:7px}.news-filters button{padding:8px 11px;font-size:9px}}
+.article-page{background:#fff;min-height:70vh}
+.article-topline{padding:20px 8%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #e3eaf2;color:#5c6f86;font-size:10px}
+.article-topline a{color:#174d91;font-weight:700}.article-topline span{font-size:8px;letter-spacing:.13em}
+.article-heading{max-width:900px;padding:66px 24px 38px;margin:auto;text-align:center}
+.article-heading .eyebrow span{padding:0 7px;color:#a4b7ca}
+.article-heading h1{font:500 clamp(36px,5.2vw,60px)/1.1 'Playfair Display',Georgia,serif;letter-spacing:-.035em;margin:20px 0}
+.article-lead{max-width:730px;margin:0 auto;color:#596b81;font-size:16px;line-height:1.8}
+.article-byline{margin-top:24px;color:#738196;font-size:10px}.article-byline span{padding:0 8px;color:#a7b6c7}
+.article-hero{max-width:1100px;margin:0 auto;padding:0 28px}
+.article-hero img{display:block;width:100%;height:min(52vw,520px);min-height:260px;object-fit:cover;background:#e8eff7}
+.article-hero figcaption,.article-gallery figcaption{padding-top:8px;color:#76869a;font-size:9px}
+.article-body{max-width:960px;padding:58px 24px 64px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:72px;align-items:start}
+.article-prose{max-width:650px}.article-prose p{color:#47586d;font-size:14px;line-height:1.95;margin:0 0 20px}
+.article-prose h2{font:500 27px 'Playfair Display',Georgia,serif;margin:34px 0 13px}
+.article-sidebar{padding:22px;background:#eaf1f8;display:flex;flex-direction:column;gap:22px;color:#174d91}
+.article-sidebar small{font-size:8px;letter-spacing:.13em}.article-sidebar b{font:500 23px/1.2 'Playfair Display',Georgia,serif}.article-sidebar a{font-size:10px;font-weight:700}
+.article-gallery{padding:52px 8% 76px;background:#f4f7fb}
+.article-gallery h2{font:500 30px 'Playfair Display',Georgia,serif;margin:9px 0 25px}
+.article-gallery-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.article-gallery figure{margin:0}.article-gallery img{display:block;width:100%;height:270px;object-fit:cover;background:#dce8f4}
+.article-not-found{max-width:700px;margin:80px auto;padding:30px;text-align:center}.article-not-found h1{font:500 38px 'Playfair Display',Georgia,serif}.article-not-found p{color:var(--muted);margin-bottom:25px}
+@media(max-width:700px){.article-topline{padding:17px 6%}.article-topline span{display:none}.article-heading{padding:46px 6% 30px}.article-heading h1{font-size:39px}.article-lead{font-size:14px}.article-hero{padding:0 6%}.article-hero img{height:60vw;min-height:220px}.article-body{grid-template-columns:1fr;gap:26px;padding:38px 6% 45px}.article-sidebar{max-width:100%}.article-gallery{padding:42px 6% 55px}.article-gallery-grid{gap:12px}.article-gallery img{height:190px}}
+@media(max-width:430px){.article-heading h1{font-size:33px}.article-gallery-grid{grid-template-columns:1fr}.article-gallery img{height:220px}.article-prose p{font-size:13px}}
+.news-card-image img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;transition:transform .45s ease}
+.news-card-image:hover img{transform:scale(1.045)}
