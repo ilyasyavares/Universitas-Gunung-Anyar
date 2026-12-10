@@ -1,4 +1,27 @@
 ﻿<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Profil dan Kontak â€” UGA</title><link rel="stylesheet" href="style.css"><script defer src="script.js"></script>  <link rel="stylesheet" href="blue-theme.css">
+<style>
+.org-flowchart{max-width:1050px;margin:0 auto;text-align:center;color:var(--ink)}
+.org-box{background:#fff;border:1px solid #cbd9cc;border-top:3px solid #6d91b4;border-radius:4px;padding:17px 18px;font-size:13px;line-height:1.55;box-shadow:0 4px 14px #203c310d}
+.org-top,.org-rektor{width:min(100%,360px);margin:0 auto;font-weight:700}
+.org-rektor{background:#e7eee3;border-top-color:var(--green)}
+.org-connector{height:26px;width:1px;background:#9db1a1;margin:0 auto}
+.org-branches{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;padding-top:28px}
+.org-branches:before{content:"";position:absolute;top:0;left:16.66%;right:16.66%;border-top:1px solid #9db1a1}
+.org-column{position:relative}.org-lead{position:relative;display:flex;align-items:center;justify-content:center;min-height:90px;font-weight:700}.org-subunits{position:relative;display:grid;gap:12px;margin:26px 0 0 18px;padding-left:18px}.org-subunits:before{content:"";position:absolute;left:0;top:-26px;bottom:calc(50% - 1px);border-left:1px solid #9db1a1}.org-subunits>.org-box{position:relative;min-height:64px;display:flex;flex-direction:column;justify-content:center}.org-subunits>.org-box:before{content:"";position:absolute;left:-18px;top:50%;width:18px;border-top:1px solid #9db1a1}
+.org-column:before{content:"";position:absolute;left:50%;height:28px;top:-28px;border-left:1px solid #9db1a1}
+.org-faculty{gap:6px}
+.org-faculty strong{color:var(--green);margin-bottom:3px}
+.org-faculty span{font-size:12px;border-top:1px solid #e4e8df;padding-top:5px}
+@media(max-width:650px){.org-connector-branches{height:20px}.org-branches{grid-template-columns:1fr;padding:0 0 0 22px;gap:18px}.org-branches:before{top:0;bottom:0;left:0;right:auto;border-top:0;border-left:1px solid #9db1a1}.org-column:before{left:-22px;top:45px;height:0;width:22px;border-left:0;border-top:1px solid #9db1a1}.org-lead{min-height:66px}.org-subunits{margin-top:12px}.org-subunits:before{top:-12px}.org-subunits>.org-box{min-height:58px}}
+</style><style>
+.campus-location{display:grid;grid-template-columns:.8fr 1.2fr;gap:24px;align-items:stretch}
+.campus-address{background:#e7eee3;padding:28px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
+.campus-address h3{font:500 24px/1.2 'Playfair Display',Georgia,serif;margin:12px 0 6px}
+.campus-address p{font-size:13px;line-height:1.8;color:var(--muted);margin:0 0 20px}
+.campus-map{min-height:340px;background:#e6eee1}
+.campus-map iframe{display:block;width:100%;height:100%;min-height:340px;border:0}
+@media(max-width:650px){.campus-location{grid-template-columns:1fr}.campus-map,.campus-map iframe{min-height:280px}}
+</style><style>.official-channels{grid-template-columns:repeat(2,minmax(0,1fr))}.official-channels article{min-height:unset}.official-channels article small{font-size:9px;letter-spacing:.12em;color:#67806c;font-weight:700}.official-channels article h3{margin:12px 0 4px}.official-channels article p{margin:0}.official-channels article a{color:var(--green);font-weight:700}@media(max-width:650px){.official-channels{grid-template-columns:1fr}}</style>
 </head><body><header><a class="brand" href="index.html"><img src="logo-uga.png" alt="Logo Universitas Gunung Anyar"></a><button class="menu">Menu</button><nav><a href="index.html">Beranda</a><a href="fakultas.html">Fakultas dan Program Studi</a><a href="fasilitas.html">Fasilitas</a><a href="berita.html">Berita</a><a href="pmb.html">PMB</a><a href="profil.html">Profil dan Kontak</a></nav><a class="cta" href="pmb.html">Daftar sekarang </a></header><main>
   <section class="pagehero">
     <small class="eyebrow">TENTANG UNIVERSITAS GUNUNG ANYAR</small>
@@ -45,36 +68,59 @@
 
   <section class="section" id="struktur-organisasi">
     <div class="section-title"><div><small class="eyebrow">TATA KELOLA</small><h2>Struktur organisasi.</h2></div><p>Susunan umum organisasi Universitas Gunung Anyar.</p></div>
-    <div class="organization-tree">
-      <p><strong>Yayasan atau Badan Penyelenggara</strong></p>
-      <p>↓</p>
-      <p><strong>Rektor</strong></p>
-      <ul>
-        <li>Wakil Rektor Bidang Akademik dan Kemahasiswaan</li>
-        <li>Wakil Rektor Bidang Umum, Keuangan, dan Sumber Daya</li>
-        <li>Wakil Rektor Bidang Riset, Inovasi, dan Kerja Sama</li>
-        <li><strong>Fakultas</strong>
-          <ul><li>Dekan</li><li>Wakil Dekan</li><li>Program Studi</li></ul>
-        </li>
-        <li>Lembaga Penelitian dan Pengabdian kepada Masyarakat</li>
-        <li>Biro Administrasi dan Keuangan</li>
-        <li>Biro Akademik dan Kemahasiswaan</li>
-        <li>Unit Penunjang: perpustakaan, teknologi informasi, dan layanan kampus</li>
-      </ul>
-      <p class="organization-note">Struktur ini merupakan contoh susunan umum; jabatan dan nama pejabat dapat disesuaikan dengan rancangan UGA.</p>
+    <div class="org-flowchart" aria-label="Bagan struktur organisasi Universitas Gunung Anyar">
+      <div class="org-box org-top">Yayasan atau Badan Penyelenggara</div>
+      <div class="org-connector" aria-hidden="true"></div>
+      <div class="org-box org-rektor">Rektor</div>
+      <div class="org-connector org-connector-branches" aria-hidden="true"></div>
+      <div class="org-branches">
+        <section class="org-column">
+          <div class="org-box org-lead">Wakil Rektor Bidang Akademik dan Kemahasiswaan</div>
+          <div class="org-subunits">
+            <div class="org-box org-faculty"><strong>Fakultas</strong><span>Dekan</span><span>Wakil Dekan</span><span>Program Studi</span></div>
+            <div class="org-box">Biro Akademik dan Kemahasiswaan</div>
+          </div>
+        </section>
+        <section class="org-column">
+          <div class="org-box org-lead">Wakil Rektor Bidang Umum, Keuangan, dan Sumber Daya</div>
+          <div class="org-subunits">
+            <div class="org-box">Biro Administrasi dan Keuangan</div>
+            <div class="org-box">Unit Penunjang: perpustakaan, teknologi informasi, dan layanan kampus</div>
+          </div>
+        </section>
+        <section class="org-column">
+          <div class="org-box org-lead">Wakil Rektor Bidang Riset, Inovasi, dan Kerja Sama</div>
+          <div class="org-subunits">
+            <div class="org-box">Lembaga Penelitian dan Pengabdian kepada Masyarakat</div>
+          </div>
+        </section>
+      </div>
     </div>
   </section>
 
-  <section class="contact" id="kontak">
-    <div><small class="eyebrow">KUNJUNGI KAMI</small><h2>Yuk, mulai percakapan.</h2><p>Tim kami siap membantu pertanyaan tentang kampus, program studi, dan penerimaan.</p></div>
-    <div class="details">
-      <div><small>ALAMAT</small><b>Jl. Raya Gunung Anyar, Surabaya<br>Jawa Timur 60294</b></div>
-      <div><small>TELEPON</small><b><a href="tel:+623159555500">+62 31 5955 5500</a></b></div>
-      <div><small>EMAIL</small><b><a href="mailto:humas@uga.ac.id">humas@uga.ac.id</a></b></div>
-      <div><small>JAM LAYANAN</small><b>Senin–Jumat, 08.00–16.00 WIB</b></div>
+  <section class="section" id="lokasi-kampus">
+    <div class="section-title"><div><small class="eyebrow">LOKASI KAMPUS</small><h2>Alamat dan peta lokasi.</h2></div><p>Kunjungi Universitas Gunung Anyar di kawasan Gunung Anyar, Surabaya.</p></div>
+    <div class="campus-location">
+      <div class="campus-address"><small class="eyebrow">ALAMAT</small><h3>Universitas Gunung Anyar</h3><p>Jl. Raya Gunung Anyar, Surabaya<br>Jawa Timur 60294</p><a class="button" href="https://www.google.com/maps/search/?api=1&query=Jl.+Raya+Gunung+Anyar%2C+Surabaya%2C+Jawa+Timur+60294" target="_blank" rel="noopener noreferrer">Buka di Google Maps</a></div>
+      <div class="campus-map"><iframe title="Peta lokasi Universitas Gunung Anyar di Surabaya" src="https://www.google.com/maps?q=Jl.+Raya+Gunung+Anyar,+Surabaya,+Jawa+Timur+60294&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
     </div>
   </section>
+  <section class="section" id="kontak">
+    <div class="section-title"><div><small class="eyebrow">HUBUNGI KAMI</small><h2>Kanal Kontak Resmi</h2></div><p>Gunakan kanal resmi berikut untuk menghubungi Universitas Gunung Anyar.</p></div>
+    <div class="cards official-channels">
+      <article><small>TELEPON</small><h3>Hubungi kami</h3><p><a href="tel:+6281273649051">+62 812-7364-9051</a></p></article>
+      <article><small>EMAIL</small><h3>Kirim email</h3><p><a href="mailto:humas@uga.ac.id">humas@uga.ac.id</a></p></article>
+    </div>
+  </section>
+
 </main><footer><a class="brand" href="index.html"><img src="logo-uga.png" alt="Logo Universitas Gunung Anyar"></a><span>Belajar. Bertumbuh. Berdampak.</span><a href="profil.html">Kontak</a><small>© 2026 Universitas Gunung Anyar</small></footer></body></html>
+
+
+
+
+
+
+
 
 
 
