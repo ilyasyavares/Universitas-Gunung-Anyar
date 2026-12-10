@@ -22,7 +22,17 @@
 .campus-map iframe{display:block;width:100%;height:100%;min-height:340px;border:0}
 @media(max-width:650px){.campus-location{grid-template-columns:1fr}.campus-map,.campus-map iframe{min-height:280px}}
 </style><style>.official-channels{grid-template-columns:repeat(2,minmax(0,1fr))}.official-channels article{min-height:unset}.official-channels article small{font-size:9px;letter-spacing:.12em;color:#67806c;font-weight:700}.official-channels article h3{margin:12px 0 4px}.official-channels article p{margin:0}.official-channels article a{color:var(--green);font-weight:700}@media(max-width:650px){.official-channels{grid-template-columns:1fr}}</style>
-</head><body><header><a class="brand" href="index.html"><img src="logo-uga.png" alt="Logo Universitas Gunung Anyar"></a><button class="menu">Menu</button><nav><a href="index.html">Beranda</a><a href="fakultas.html">Fakultas dan Program Studi</a><a href="fasilitas.html">Fasilitas</a><a href="berita.html">Berita</a><a href="pmb.html">PMB</a><a href="profil.html">Profil dan Kontak</a></nav><a class="cta" href="pmb.html">Daftar sekarang </a></header><main>
+<style>
+.contact-form{max-width:850px;margin:0 auto;background:#fff;border:1px solid var(--line);padding:28px}
+.contact-form-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.contact-form label{display:grid;gap:8px;font-size:12px;font-weight:600;color:var(--ink)}
+.contact-form input,.contact-form textarea{width:100%;font:inherit;font-size:13px;padding:12px;border:1px solid #cbd9cc;border-radius:3px;background:#fcfdf9;color:var(--ink)}
+.contact-form input:focus,.contact-form textarea:focus{outline:2px solid #7ca1c5;outline-offset:1px}
+.contact-form textarea{resize:vertical}.contact-form-wide{grid-column:1/-1}
+.contact-form button{margin-top:20px;border:0;cursor:pointer}
+.contact-form-note{font-size:12px;color:var(--muted);margin:12px 0 0}
+@media(max-width:650px){.contact-form{padding:20px}.contact-form-grid{grid-template-columns:1fr}.contact-form-wide{grid-column:auto}}
+</style></head><body><header><a class="brand" href="index.html"><img src="logo-uga.png" alt="Logo Universitas Gunung Anyar"></a><button class="menu">Menu</button><nav><a href="index.html">Beranda</a><a href="fakultas.html">Fakultas dan Program Studi</a><a href="fasilitas.html">Fasilitas</a><a href="berita.html">Berita</a><a href="pmb.html">PMB</a><a href="profil.html">Profil dan Kontak</a></nav><a class="cta" href="pmb.html">Daftar sekarang </a></header><main>
   <section class="pagehero">
     <small class="eyebrow">TENTANG UNIVERSITAS GUNUNG ANYAR</small>
     <h1>Berakar di komunitas.<br><i>Terbuka pada dunia.</i></h1>
@@ -113,7 +123,32 @@
     </div>
   </section>
 
-</main><footer><a class="brand" href="index.html"><img src="logo-uga.png" alt="Logo Universitas Gunung Anyar"></a><span>Belajar. Bertumbuh. Berdampak.</span><a href="profil.html">Kontak</a><small>© 2026 Universitas Gunung Anyar</small></footer></body></html>
+  <section class="section" id="formulir-kontak">
+    <div class="section-title"><div><small class="eyebrow">KIRIM PESAN</small><h2>Formulir Kontak</h2></div><p>Isi formulir berikut. Pesan akan disiapkan melalui aplikasi email Anda.</p></div>
+    <form class="contact-form" id="contact-form">
+      <div class="contact-form-grid">
+        <label>Nama<input type="text" name="nama" autocomplete="name" required></label>
+        <label>Email<input type="email" name="email" autocomplete="email" required></label>
+        <label class="contact-form-wide">Subjek<input type="text" name="subjek" required></label>
+        <label class="contact-form-wide">Pesan<textarea name="pesan" rows="6" required></textarea></label>
+      </div>
+      <button class="button" type="submit">Kirim pesan</button>
+      <p class="contact-form-note" id="contact-form-status" aria-live="polite"></p>
+    </form>
+  </section>
+  <script>
+    document.getElementById('contact-form').addEventListener('submit', function (event) {
+      event.preventDefault();
+      const form = event.currentTarget;
+      if (!form.reportValidity()) return;
+      const data = new FormData(form);
+      const subject = encodeURIComponent(data.get('subjek'));
+      const body = encodeURIComponent('Nama: ' + data.get('nama') + '\nEmail: ' + data.get('email') + '\n\nPesan:\n' + data.get('pesan'));
+      document.getElementById('contact-form-status').textContent = 'Aplikasi email akan dibuka untuk mengirim pesan Anda.';
+      window.location.href = 'mailto:humas@uga.ac.id?subject=' + subject + '&body=' + body;
+    });
+  </script></main><footer><a class="brand" href="index.html"><img src="logo-uga.png" alt="Logo Universitas Gunung Anyar"></a><span>Belajar. Bertumbuh. Berdampak.</span><a href="profil.html">Kontak</a><small>© 2026 Universitas Gunung Anyar</small></footer></body></html>
+
 
 
 
