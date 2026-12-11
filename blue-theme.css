@@ -146,8 +146,28 @@ footer .brand img{width:48px;height:48px}
 .article-gallery h2{font:500 30px 'Playfair Display',Georgia,serif;margin:9px 0 25px}
 .article-gallery-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
 .article-gallery figure{margin:0}.article-gallery img{display:block;width:100%;height:270px;object-fit:cover;background:#dce8f4}
+.article-related{padding:58px max(8%,calc((100% - 1080px)/2)) 76px;background:#fff;border-top:1px solid #e6edf4}
+.article-related-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:27px}
+.article-related-heading h2{font:500 31px/1.2 'Playfair Display',Georgia,serif;color:#173c67;margin:9px 0 8px}
+.article-related-heading p{color:#718198;font-size:12px;line-height:1.7;margin:0}
+.article-related-all{flex:none;color:#174d91;font-size:11px;font-weight:700;padding-bottom:4px;border-bottom:1px solid #b9cadd}
+.article-related-all span{margin-left:8px}
+.article-related-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.article-related-card{min-width:0;background:#f5f8fb;border:1px solid #e6edf4;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+.article-related-card:hover{transform:translateY(-4px);border-color:#c6d7e8;box-shadow:0 12px 28px #193b5c12}
+.article-related-image{height:155px;position:relative;display:block;overflow:hidden;background:#dce8f4}
+.article-related-image img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .35s ease}
+.article-related-card:hover .article-related-image img{transform:scale(1.04)}
+.article-related-image>span{position:absolute;left:12px;bottom:12px;background:#fff;color:#174d91;padding:7px 9px;font-size:8px;letter-spacing:.08em;text-transform:uppercase;font-weight:700}
+.article-related-copy{min-height:151px;padding:16px;display:flex;flex-direction:column;align-items:flex-start}
+.article-related-copy>small{color:#7a8aa0;font-size:8px;letter-spacing:.08em}
+.article-related-copy>b{margin-top:9px;color:#243d5b;font:500 17px/1.35 'Playfair Display',Georgia,serif}
+.article-related-read{display:flex;justify-content:space-between;align-items:center;width:100%;margin-top:auto;padding-top:16px;color:#174d91;font-size:10px;font-weight:700}
+.article-related-read span{font-size:15px;line-height:1}
+.article-related[hidden]{display:none}
 .article-not-found{max-width:700px;margin:80px auto;padding:30px;text-align:center}.article-not-found h1{font:500 38px 'Playfair Display',Georgia,serif}.article-not-found p{color:var(--muted);margin-bottom:25px}
-@media(max-width:700px){.article-topline{padding:17px 6%}.article-topline span{display:none}.article-heading{padding:46px 6% 30px}.article-heading h1{font-size:39px}.article-lead{font-size:14px}.article-hero{padding:0 6%}.article-hero img{height:60vw;min-height:220px}.article-body{grid-template-columns:1fr;gap:26px;padding:38px 6% 45px}.article-sidebar{max-width:100%}.article-gallery{padding:42px 6% 55px}.article-gallery-grid{gap:12px}.article-gallery img{height:190px}}
+@media(max-width:700px){.article-topline{padding:17px 6%}.article-topline span{display:none}.article-heading{padding:46px 6% 30px}.article-heading h1{font-size:39px}.article-lead{font-size:14px}.article-hero{padding:0 6%}.article-hero img{height:60vw;min-height:220px}.article-body{grid-template-columns:1fr;gap:26px;padding:38px 6% 45px}.article-sidebar{max-width:100%}.article-gallery{padding:42px 6% 55px}.article-gallery-grid{gap:12px}.article-gallery img{height:190px}.article-related{padding:44px 6% 55px}.article-related-grid{grid-template-columns:1fr;gap:13px}.article-related-card{display:grid;grid-template-columns:135px minmax(0,1fr)}.article-related-image{height:100%;min-height:145px}.article-related-copy{min-height:145px;padding:13px}.article-related-copy>b{font-size:15px}.article-related-heading h2{font-size:27px}}
+@media(max-width:430px){.article-related-heading{align-items:flex-start;flex-direction:column;gap:15px}.article-related-card{grid-template-columns:105px minmax(0,1fr)}.article-related-image{min-height:155px}.article-related-copy{padding:11px}.article-related-copy>b{font-size:14px}}
 @media(max-width:430px){.article-heading h1{font-size:33px}.article-gallery-grid{grid-template-columns:1fr}.article-gallery img{height:220px}.article-prose p{font-size:13px}}
 .news-card-image img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;transition:transform .45s ease}
 .news-card-image:hover img{transform:scale(1.045)}

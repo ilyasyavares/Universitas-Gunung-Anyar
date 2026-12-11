@@ -17,7 +17,10 @@
   <main class="article-page">
     <div class="article-topline"><a href="berita.html">← Kembali ke berita</a><span>UNIVERSITAS GUNUNG ANYAR</span></div>
     <article id="article-content" aria-live="polite"></article>
-    <section class="article-related"><div><small class="eyebrow">CERITA LAINNYA</small><h2>Jelajahi kabar kampus</h2></div><a class="outline-button" href="berita.html">Lihat semua berita <span aria-hidden="true">↗</span></a></section>
+    <section class="article-related" aria-labelledby="related-title">
+      <div class="article-related-heading"><div><small class="eyebrow">LANJUTKAN MEMBACA</small><h2 id="related-title">Cerita lain dari kampus</h2><p>Temukan kabar, gagasan, dan kegiatan terbaru dari UGA.</p></div><a class="article-related-all" href="berita.html">Semua berita <span aria-hidden="true">↗</span></a></div>
+      <div class="article-related-grid" id="related-stories"></div>
+    </section>
   </main>
   <footer><a class="brand" href="index.html"><img src="logo-uga.png" alt="Logo Universitas Gunung Anyar"></a><span>Belajar. Bertumbuh. Berdampak.</span><a href="profil.html">Kontak</a><small>© 2026 Universitas Gunung Anyar</small></footer>
   <script>
@@ -92,6 +95,12 @@
       const paragraphs = item.paragraphs.map(text => `<p>${text}</p>`).join('');
       const photos = item.photos.map(([src, alt]) => `<figure><img src="${src}" alt="${alt}" loading="lazy"><figcaption>${alt} · Foto: ${photoCredits[src] || ""}</figcaption></figure>`).join('');
       root.innerHTML = `<div class="article-heading"><small class="eyebrow">${item.category.toLocaleUpperCase('id')} <span>•</span> ${item.date.toLocaleUpperCase('id')}</small><h1>${item.title}</h1><p class="article-lead">${item.lead}</p><div class="article-byline">Humas Universitas Gunung Anyar <span>•</span> 4 menit membaca</div></div><figure class="article-hero"><img src="${item.hero}" alt="${item.heroAlt}"><figcaption>${item.heroAlt} · Foto: ${photoCredits[item.hero] || ""}</figcaption></figure><div class="article-body"><div class="article-prose">${paragraphs}<h2>Belajar dan bertumbuh bersama</h2><p>UGA terus membuka ruang bagi sivitas akademika untuk belajar, bekerja sama, dan menghasilkan dampak bagi lingkungan. Ikuti kabar kampus lainnya melalui halaman berita.</p></div><aside class="article-sidebar"><small>UNIVERSITAS GUNUNG ANYAR</small><b>Belajar.<br>Bertumbuh.<br>Berdampak.</b><a href="profil.html">Tentang UGA →</a></aside></div><section class="article-gallery" aria-label="Foto pendukung"><div><small class="eyebrow">SUASANA KAMPUS</small><h2>Momen dan ruang untuk bertumbuh</h2></div><div class="article-gallery-grid">${photos}</div></section>`;
+    }
+    if (item) {
+      const relatedStories = Object.entries(articles).filter(([storyId]) => storyId !== id).slice(0, 3);
+      document.querySelector('#related-stories').innerHTML = relatedStories.map(([storyId, story]) => `<a class="article-related-card" href="berita-detail.html?id=${storyId}"><span class="article-related-image"><img src="${story.hero}" alt="${story.heroAlt}" loading="lazy"><span>${story.category}</span></span><span class="article-related-copy"><small>${story.date.toLocaleUpperCase('id')}</small><b>${story.title}</b><span class="article-related-read">Baca cerita <span aria-hidden="true">→</span></span></span></a>`).join('');
+    } else {
+      document.querySelector('.article-related').hidden = true;
     }
   </script>
 </body>
