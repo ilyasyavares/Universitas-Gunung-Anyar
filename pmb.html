@@ -4,232 +4,490 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="Penerimaan Mahasiswa Baru Universitas Gunung Anyar 2027/2028: jalur seleksi prestasi, reguler, dan alih jenjang, alur pendaftaran, dan formulir pendaftaran calon mahasiswa.">
-  <title>Penerimaan Mahasiswa Baru — UGA</title>
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="fasilitas.css">
-  <link rel="stylesheet" href="pmb.css">
-  <script defer src="script.js"></script>
+  <title>Penerimaan Mahasiswa Baru — Universitas Gunung Anyar</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: '#0B2A5B',
+            royal: '#0F62A4',
+            crimson: '#C9182B',
+            crimsonDark: '#A31222',
+            ice: '#F3F6FA',
+            ink: '#10203A',
+            slateMuted: '#5A6B82'
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            serif: ['"Playfair Display"', 'Georgia', 'serif']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="home.css">
+  <script defer src="home.js"></script>
   <script defer src="pmb.js"></script>
-  <link rel="stylesheet" href="blue-theme.css">
 </head>
-<body>
-  <header>
-    <a class="brand" href="index.html"><img src="logo-uga.png" alt="Logo Universitas Gunung Anyar"></a>
-    <button class="menu" aria-label="Buka menu" aria-expanded="false">Menu</button>
-    <nav aria-label="Navigasi utama">
-      <a href="index.html">Beranda</a>
-      <a href="fakultas.html">Fakultas dan Program Studi</a>
-      <a href="fasilitas.html">Fasilitas</a>
-      <a href="berita.html">Berita</a>
-      <a href="pmb.html" class="active" aria-current="page">PMB</a>
-      <a href="profil.html">Profil dan Kontak</a>
-    </nav>
-    <a class="cta" href="#formulir">Daftar sekarang</a>
+<body class="bg-white text-ink antialiased selection:bg-crimson selection:text-white">
+
+  <!-- Top Utility Bar -->
+  <div class="hidden md:block border-b border-slate-200 bg-white text-xs text-slateMuted">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-2">
+      <div class="flex items-center gap-6">
+        <a href="mailto:humas@uga.ac.id" class="inline-flex items-center gap-1.5 hover:text-navy transition-colors">
+          <svg class="h-3.5 w-3.5 text-crimson" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          humas@uga.ac.id
+        </a>
+        <a href="tel:+6281273649051" class="inline-flex items-center gap-1.5 hover:text-navy transition-colors">
+          <svg class="h-3.5 w-3.5 text-crimson" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          +62 812-7364-9051
+        </a>
+        <span class="inline-flex items-center gap-1.5">
+          <svg class="h-3.5 w-3.5 text-royal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          Jl. Raya Gunung Anyar, Surabaya
+        </span>
+      </div>
+      <div class="flex items-center gap-5 font-medium">
+        <a href="kunjungan-kampus.html" class="hover:text-navy transition-colors">Kunjungan Kampus</a>
+        <a href="profil.html#lokasi-kampus" class="hover:text-navy transition-colors">Peta Kampus</a>
+        <a href="pmb.html" class="text-crimson font-semibold hover:text-crimsonDark transition-colors">PMB 2027/2028</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Sticky Header -->
+  <header id="site-header" class="sticky top-0 z-40 border-b border-slate-200/80 bg-white/95 backdrop-blur transition-shadow duration-300">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-3.5">
+      <a href="index.html" class="flex items-center gap-3 group">
+        <img src="logo-uga.png" alt="Logo Universitas Gunung Anyar" class="h-11 w-11 rounded-full object-cover ring-1 ring-slate-200 transition-transform duration-300 group-hover:scale-105">
+        <div class="leading-tight">
+          <span class="block text-sm font-extrabold tracking-tight text-navy">Universitas Gunung Anyar</span>
+          <span class="block text-[10px] font-semibold uppercase tracking-widest text-royal">Est. 2020 · Surabaya</span>
+        </div>
+      </a>
+
+      <nav id="desktop-nav" class="hidden lg:flex items-center gap-7 text-sm font-semibold text-ink" aria-label="Navigasi utama">
+        <a href="index.html" class="hover:text-royal transition-colors">Beranda</a>
+        <a href="fakultas.html" class="hover:text-royal transition-colors">Fakultas &amp; Prodi</a>
+        <a href="fasilitas.html" class="hover:text-royal transition-colors">Fasilitas</a>
+        <a href="berita.html" class="hover:text-royal transition-colors">Berita</a>
+        <a href="pmb.html" class="text-crimson transition-colors" aria-current="page">PMB</a>
+        <a href="kunjungan-kampus.html" class="hover:text-royal transition-colors">Kunjungan</a>
+        <a href="profil.html" class="hover:text-royal transition-colors">Profil &amp; Kontak</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="#formulir" class="hidden sm:inline-flex items-center gap-2 rounded bg-crimson px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-white shadow-sm hover:bg-crimsonDark transition-colors">
+          Daftar Sekarang
+          <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+        <button id="mobile-menu-btn" type="button" class="lg:hidden inline-flex h-10 w-10 items-center justify-center rounded border border-slate-200 text-navy hover:bg-ice transition-colors" aria-label="Buka menu navigasi" aria-expanded="false">
+          <svg id="menu-icon-open" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          <svg id="menu-icon-close" class="hidden h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-nav" class="hidden lg:hidden border-t border-slate-200 bg-white px-6 py-4 shadow-lg">
+      <nav class="flex flex-col gap-3 text-sm font-semibold text-ink" aria-label="Navigasi seluler">
+        <a href="index.html" class="py-1 hover:text-royal">Beranda</a>
+        <a href="fakultas.html" class="py-1 hover:text-royal">Fakultas &amp; Program Studi</a>
+        <a href="fasilitas.html" class="py-1 hover:text-royal">Fasilitas</a>
+        <a href="berita.html" class="py-1 hover:text-royal">Berita</a>
+        <a href="pmb.html" class="text-crimson py-1">Penerimaan Mahasiswa Baru</a>
+        <a href="kunjungan-kampus.html" class="py-1 hover:text-royal">Kunjungan Kampus</a>
+        <a href="profil.html" class="py-1 hover:text-royal">Profil &amp; Kontak</a>
+        <a href="#formulir" class="mt-2 inline-flex justify-center rounded bg-crimson px-4 py-2.5 text-xs font-bold uppercase tracking-wider text-white">Daftar Sekarang</a>
+      </nav>
+    </div>
   </header>
 
   <main>
-    <section class="pagehero pmb-hero">
-      <small class="eyebrow">PENERIMAAN MAHASISWA BARU | 2027/2028</small>
-      <h1>Tempatmu untuk<br><i>memulai hal besar.</i></h1>
-      <p>Ambil langkah pertama menuju pengalaman belajar yang membuka banyak kemungkinan. Pilih jalur yang paling sesuai dengan latar belakangmu, lalu lengkapi formulir pendaftarannya.</p>
-      <div class="hero-actions">
-        <a class="button" href="#formulir">Daftar sekarang</a>
-        <a class="outline-button" href="#alur">Lihat alur pendaftaran</a>
-      </div>
-      <ul class="hero-facts">
-        <li><b>3</b><span>Jalur pendaftaran</span></li>
-        <li><b>6</b><span>Fakultas</span></li>
-        <li><b>35</b><span>Program studi S1 dan S2</span></li>
-      </ul>
-    </section>
+    <!-- Hero -->
+    <section class="relative overflow-hidden bg-navy text-white">
+      <img src="penerimaan-uinsa.jpg" alt="Kegiatan pembekalan mahasiswa baru di aula" class="absolute inset-0 h-full w-full object-cover object-center opacity-25">
+      <div class="absolute inset-0 bg-gradient-to-r from-navy via-navy/90 to-royal/65"></div>
 
-    <section class="section pmb-paths-section">
-      <div class="section-title">
-        <div>
-          <small class="eyebrow">PILIH JALUR MASUK</small>
-          <h2>Ada banyak cara<br>untuk sampai ke sini.</h2>
-        </div>
-        <p>Tiga jalur pendaftaran menuju UGA. Klik "Pilih jalur ini" pada kartu untuk langsung menuju formulir dengan jalur yang sudah terisi.</p>
-      </div>
-      <div class="cards programs pmb-paths">
-        <article>
-          <small>JALUR 01</small>
-          <h3>Seleksi prestasi</h3>
-          <p>Untuk calon mahasiswa dengan rekam akademik atau prestasi unggul yang ingin diakui sejak awal masa kuliah.</p>
-          <ul>
-            <li>Seleksi nilai rapor</li>
-            <li>Portofolio prestasi</li>
-            <li>Tanpa tes tertulis</li>
+      <div class="relative mx-auto max-w-7xl px-6 py-16 lg:py-24">
+        <div class="max-w-3xl" data-reveal="left">
+          <span class="inline-flex items-center rounded-sm bg-crimson px-3 py-1 text-[10px] font-extrabold uppercase tracking-[0.18em] text-white">
+            Penerimaan Mahasiswa Baru · 2027/2028
+          </span>
+          <h1 class="mt-5 font-serif-display text-4xl font-semibold leading-tight sm:text-5xl">
+            Tempatmu untuk <span class="italic text-blue-200">memulai hal besar.</span>
+          </h1>
+          <p class="mt-4 max-w-2xl text-sm leading-relaxed text-slate-200 sm:text-base">
+            Ambil langkah pertama menuju pengalaman belajar yang membuka banyak kemungkinan. Pilih jalur yang paling sesuai dengan latar belakangmu, lalu lengkapi formulir pendaftarannya.
+          </p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="#formulir" class="inline-flex items-center gap-2 rounded bg-crimson px-6 py-3 text-xs font-bold uppercase tracking-wider text-white hover:bg-crimsonDark transition-colors">
+              Daftar Sekarang
+            </a>
+            <a href="#alur" class="inline-flex items-center gap-2 rounded bg-white px-6 py-3 text-xs font-bold uppercase tracking-wider text-navy hover:bg-ice transition-colors">
+              Lihat Alur Pendaftaran
+            </a>
+          </div>
+
+          <ul class="mt-10 grid max-w-xl grid-cols-3 gap-6 border-t border-white/15 pt-6">
+            <li>
+              <b class="block font-serif-display text-2xl font-bold text-white sm:text-3xl" data-count="3">3</b>
+              <span class="mt-1 block text-[11px] text-blue-200">Jalur pendaftaran</span>
+            </li>
+            <li>
+              <b class="block font-serif-display text-2xl font-bold text-white sm:text-3xl" data-count="6">6</b>
+              <span class="mt-1 block text-[11px] text-blue-200">Fakultas</span>
+            </li>
+            <li>
+              <b class="block font-serif-display text-2xl font-bold text-white sm:text-3xl" data-count="35">35</b>
+              <span class="mt-1 block text-[11px] text-blue-200">Program studi S1 dan S2</span>
+            </li>
           </ul>
-          <a href="#formulir" data-jalur="Seleksi prestasi">Pilih jalur ini</a>
-        </article>
-        <article>
-          <small>JALUR 02</small>
-          <h3>Seleksi reguler</h3>
-          <p>Jalur umum bagi lulusan SMA/SMK/sederajat yang ingin bergabung dengan UGA pada tahun akademik 2027/2028.</p>
-          <ul>
-            <li>Ujian seleksi daring</li>
-            <li>Pilihan program studi</li>
-            <li>Beasiswa tersedia</li>
-          </ul>
-          <a href="#formulir" data-jalur="Seleksi reguler">Pilih jalur ini</a>
-        </article>
-        <article>
-          <small>JALUR 03</small>
-          <h3>Alih jenjang</h3>
-          <p>Untuk lulusan diploma yang ingin melanjutkan studi ke jenjang sarjana dengan konversi mata kuliah.</p>
-          <ul>
-            <li>Konversi mata kuliah</li>
-            <li>Penilaian transkrip</li>
-            <li>Konsultasi akademik</li>
-          </ul>
-          <a href="#formulir" data-jalur="Alih jenjang">Pilih jalur ini</a>
-        </article>
+        </div>
       </div>
     </section>
 
-    <section class="section pmb-steps-section">
-      <div class="steps pmb-steps" id="alur">
-        <small class="eyebrow">LANGKAH PENDAFTARAN</small>
-        <h2>Empat langkah menuju kampus.</h2>
-        <p><b>01 — Buat akun.</b> Siapkan email aktif dan lengkapi data diri pada formulir pendaftaran di bawah.</p>
-        <p><b>02 — Pilih program studi.</b> Sesuaikan pilihan dengan minatmu dan jalur masuk yang dipilih.</p>
-        <p><b>03 — Lengkapi berkas.</b> Unggah dokumen dan ikuti seleksi sesuai jalur yang dipilih.</p>
-        <p><b>04 — Lihat hasil.</b> Pantau pengumuman dan ikuti daftar ulang.</p>
+    <!-- Pilih Jalur Masuk -->
+    <section class="bg-ice py-20">
+      <div class="mx-auto max-w-7xl px-6">
+        <div class="flex flex-col justify-between gap-4 md:flex-row md:items-end" data-reveal>
+          <div>
+            <span class="text-[11px] font-extrabold uppercase tracking-[0.16em] text-crimson">Pilih Jalur Masuk</span>
+            <h2 class="mt-2 font-serif-display text-3xl font-semibold text-ink sm:text-4xl">Ada banyak cara untuk sampai ke sini.</h2>
+          </div>
+          <p class="max-w-md text-xs leading-relaxed text-slateMuted">
+            Tiga jalur pendaftaran menuju UGA. Klik "Pilih jalur ini" pada kartu untuk langsung menuju formulir dengan jalur yang sudah terisi.
+          </p>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 gap-6 md:grid-cols-3">
+          <article class="flex flex-col rounded-md border border-slate-200 border-t-4 border-t-crimson bg-white p-7 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-md" data-reveal style="--reveal-delay: 0ms">
+            <span class="text-[10px] font-extrabold uppercase tracking-[0.15em] text-crimson">Jalur 01</span>
+            <h3 class="mt-2 font-serif-display text-2xl font-semibold text-ink">Seleksi prestasi</h3>
+            <p class="mt-2.5 text-xs leading-relaxed text-slateMuted">Untuk calon mahasiswa dengan rekam akademik atau prestasi unggul yang ingin diakui sejak awal masa kuliah.</p>
+            <ul class="mt-5 space-y-2 border-t border-slate-100 pt-4 text-xs font-medium text-ink">
+              <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-crimson"></span>Seleksi nilai rapor</li>
+              <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-crimson"></span>Portofolio prestasi</li>
+              <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-crimson"></span>Tanpa tes tertulis</li>
+            </ul>
+            <a href="#formulir" data-jalur="Seleksi prestasi" class="mt-auto inline-flex items-center gap-1.5 pt-6 text-xs font-bold uppercase tracking-wider text-crimson hover:text-crimsonDark">
+              Pilih jalur ini →
+            </a>
+          </article>
+
+          <article class="flex flex-col rounded-md border border-slate-200 border-t-4 border-t-royal bg-white p-7 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-md" data-reveal style="--reveal-delay: 80ms">
+            <span class="text-[10px] font-extrabold uppercase tracking-[0.15em] text-royal">Jalur 02</span>
+            <h3 class="mt-2 font-serif-display text-2xl font-semibold text-ink">Seleksi reguler</h3>
+            <p class="mt-2.5 text-xs leading-relaxed text-slateMuted">Jalur umum bagi lulusan SMA/SMK/sederajat yang ingin bergabung dengan UGA pada tahun akademik 2027/2028.</p>
+            <ul class="mt-5 space-y-2 border-t border-slate-100 pt-4 text-xs font-medium text-ink">
+              <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-royal"></span>Ujian seleksi daring</li>
+              <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-royal"></span>Pilihan program studi</li>
+              <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-royal"></span>Beasiswa tersedia</li>
+            </ul>
+            <a href="#formulir" data-jalur="Seleksi reguler" class="mt-auto inline-flex items-center gap-1.5 pt-6 text-xs font-bold uppercase tracking-wider text-royal hover:text-navy">
+              Pilih jalur ini →
+            </a>
+          </article>
+
+          <article class="flex flex-col rounded-md border border-slate-200 border-t-4 border-t-navy bg-white p-7 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-md" data-reveal style="--reveal-delay: 160ms">
+            <span class="text-[10px] font-extrabold uppercase tracking-[0.15em] text-navy">Jalur 03</span>
+            <h3 class="mt-2 font-serif-display text-2xl font-semibold text-ink">Alih jenjang</h3>
+            <p class="mt-2.5 text-xs leading-relaxed text-slateMuted">Untuk lulusan diploma yang ingin melanjutkan studi ke jenjang sarjana dengan konversi mata kuliah.</p>
+            <ul class="mt-5 space-y-2 border-t border-slate-100 pt-4 text-xs font-medium text-ink">
+              <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-navy"></span>Konversi mata kuliah</li>
+              <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-navy"></span>Penilaian transkrip</li>
+              <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-navy"></span>Konsultasi akademik</li>
+            </ul>
+            <a href="#formulir" data-jalur="Alih jenjang" class="mt-auto inline-flex items-center gap-1.5 pt-6 text-xs font-bold uppercase tracking-wider text-navy hover:text-royal">
+              Pilih jalur ini →
+            </a>
+          </article>
+        </div>
+
+        <!-- Langkah Pendaftaran -->
+        <div id="alur" class="mt-14 rounded-md border border-slate-200 bg-white p-8 shadow-sm" data-reveal>
+          <span class="text-[11px] font-extrabold uppercase tracking-[0.16em] text-crimson">Langkah Pendaftaran</span>
+          <h2 class="mt-2 font-serif-display text-3xl font-semibold text-ink">Empat langkah menuju kampus.</h2>
+          <div class="mt-6 grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-4">
+            <div class="rounded border border-slate-200 bg-ice p-5">
+              <span class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-crimson text-xs font-extrabold text-white">01</span>
+              <h3 class="mt-3 text-sm font-bold text-ink">Buat akun</h3>
+              <p class="mt-1.5 text-xs leading-relaxed text-slateMuted">Siapkan email aktif dan lengkapi data diri pada formulir pendaftaran di bawah.</p>
+            </div>
+            <div class="rounded border border-slate-200 bg-ice p-5">
+              <span class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-royal text-xs font-extrabold text-white">02</span>
+              <h3 class="mt-3 text-sm font-bold text-ink">Pilih program studi</h3>
+              <p class="mt-1.5 text-xs leading-relaxed text-slateMuted">Sesuaikan pilihan dengan minatmu dan jalur masuk yang dipilih.</p>
+            </div>
+            <div class="rounded border border-slate-200 bg-ice p-5">
+              <span class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-navy text-xs font-extrabold text-white">03</span>
+              <h3 class="mt-3 text-sm font-bold text-ink">Lengkapi berkas</h3>
+              <p class="mt-1.5 text-xs leading-relaxed text-slateMuted">Unggah dokumen dan ikuti seleksi sesuai jalur yang dipilih.</p>
+            </div>
+            <div class="rounded border border-slate-200 bg-ice p-5">
+              <span class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-crimson text-xs font-extrabold text-white">04</span>
+              <h3 class="mt-3 text-sm font-bold text-ink">Lihat hasil</h3>
+              <p class="mt-1.5 text-xs leading-relaxed text-slateMuted">Pantau pengumuman dan ikuti daftar ulang.</p>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="section pmb-form-section" id="formulir">
-      <div class="section-title">
-        <div>
-          <small class="eyebrow">FORMULIR PENDAFTARAN</small>
-          <h2>Mulai pendaftaranmu<br>dari sini.</h2>
+    <!-- Formulir Pendaftaran -->
+    <section id="formulir" class="bg-white py-20">
+      <div class="mx-auto max-w-5xl px-6">
+        <div class="flex flex-col justify-between gap-4 md:flex-row md:items-end" data-reveal>
+          <div>
+            <span class="text-[11px] font-extrabold uppercase tracking-[0.16em] text-crimson">Formulir Pendaftaran</span>
+            <h2 class="mt-2 font-serif-display text-3xl font-semibold text-ink sm:text-4xl">Mulai pendaftaranmu dari sini.</h2>
+          </div>
+          <p class="max-w-md text-xs leading-relaxed text-slateMuted">
+            Isi data dengan benar dan lengkap. Tim PMB akan menghubungi Anda melalui email atau nomor WhatsApp untuk tahapan berikutnya.
+          </p>
         </div>
-        <p>Isi data dengan benar dan lengkap. Tim PMB akan menghubungi Anda melalui email atau nomor WhatsApp untuk tahapan berikutnya.</p>
-      </div>
 
-      <form class="pmb-form" id="pmb-form">
-        <label>
-          Nama lengkap *
-          <input type="text" id="pmb-name" name="nama_lengkap" autocomplete="name" placeholder="Nama lengkap sesuai dokumen resmi" required>
-        </label>
-        <label>
-          Email aktif *
-          <input type="email" id="pmb-email" name="email" autocomplete="email" placeholder="nama@email.com" required>
-        </label>
-        <label>
-          Nomor WhatsApp *
-          <input type="tel" id="pmb-phone" name="whatsapp" autocomplete="tel" placeholder="08xxxxxxxxxx" required>
-        </label>
-        <label>
-          Asal sekolah / institusi terakhir *
-          <input type="text" id="pmb-origin" name="asal" autocomplete="organization" placeholder="Nama SMA/SMK atau institusi asal" required>
-        </label>
-        <label>
-          Tempat lahir *
-          <input type="text" id="pmb-birthplace" name="tempat_lahir" placeholder="Kota tempat lahir" required>
-        </label>
-        <label>
-          Tanggal lahir *
-          <input type="date" id="pmb-birthdate" name="tanggal_lahir" required>
-        </label>
-        <label>
-          Jenjang pilihan *
-          <select id="pmb-level" name="jenjang" required>
-            <option value="" disabled selected>Pilih jenjang</option>
-            <option value="S1">Sarjana (S1)</option>
-            <option value="S2">Magister (S2)</option>
-          </select>
-        </label>
-        <label>
-          Program studi pilihan *
-          <select id="pmb-major" name="program_studi" disabled required>
-            <option value="" disabled selected>Pilih jenjang terlebih dahulu</option>
-          </select>
-        </label>
-        <label>
-          Jalur pendaftaran *
-          <select id="pmb-path" name="jalur" required>
-            <option value="" disabled selected>Pilih jalur pendaftaran</option>
-            <option>Seleksi prestasi</option>
-            <option>Seleksi reguler</option>
-            <option>Alih jenjang</option>
-          </select>
-        </label>
-        <label>
-          Tahun akademik
-          <select id="pmb-year" name="tahun_akademik">
-            <option selected>2027/2028</option>
-            <option>2026/2027</option>
-          </select>
-        </label>
-        <label class="pmb-wide">
-          Alamat domisili *
-          <textarea id="pmb-address" name="alamat" rows="3" placeholder="Jalan, RT/RW, kelurahan/kecamatan, kota/kabupaten" required></textarea>
-        </label>
-        <label class="pmb-check">
-          <input type="checkbox" id="pmb-agree" name="persetujuan" required>
-          <span>Saya menyatakan data yang diisi benar dan bersedia mengikuti seluruh tahapan seleksi penerimaan mahasiswa baru UGA.</span>
-        </label>
-        <div class="pmb-submit-row">
-          <button class="button" type="submit">Kirim pendaftaran</button>
+        <form class="mt-10 grid grid-cols-1 gap-5 rounded-md border border-slate-200 border-t-4 border-t-royal bg-ice p-7 shadow-sm md:grid-cols-2 lg:p-9" id="pmb-form" data-reveal>
+          <label class="grid gap-2 text-xs font-bold text-ink">
+            Nama lengkap *
+            <input type="text" id="pmb-name" name="nama_lengkap" autocomplete="name" placeholder="Nama lengkap sesuai dokumen resmi" required
+                   class="w-full rounded border border-slate-300 bg-white px-3.5 py-2.5 text-sm font-normal text-ink focus:border-royal focus:outline-none focus:ring-2 focus:ring-royal/20">
+          </label>
+          <label class="grid gap-2 text-xs font-bold text-ink">
+            Email aktif *
+            <input type="email" id="pmb-email" name="email" autocomplete="email" placeholder="nama@email.com" required
+                   class="w-full rounded border border-slate-300 bg-white px-3.5 py-2.5 text-sm font-normal text-ink focus:border-royal focus:outline-none focus:ring-2 focus:ring-royal/20">
+          </label>
+          <label class="grid gap-2 text-xs font-bold text-ink">
+            Nomor WhatsApp *
+            <input type="tel" id="pmb-phone" name="whatsapp" autocomplete="tel" placeholder="08xxxxxxxxxx" required
+                   class="w-full rounded border border-slate-300 bg-white px-3.5 py-2.5 text-sm font-normal text-ink focus:border-royal focus:outline-none focus:ring-2 focus:ring-royal/20">
+          </label>
+          <label class="grid gap-2 text-xs font-bold text-ink">
+            Asal sekolah / institusi terakhir *
+            <input type="text" id="pmb-origin" name="asal" autocomplete="organization" placeholder="Nama SMA/SMK atau institusi asal" required
+                   class="w-full rounded border border-slate-300 bg-white px-3.5 py-2.5 text-sm font-normal text-ink focus:border-royal focus:outline-none focus:ring-2 focus:ring-royal/20">
+          </label>
+          <label class="grid gap-2 text-xs font-bold text-ink">
+            Tempat lahir *
+            <input type="text" id="pmb-birthplace" name="tempat_lahir" placeholder="Kota tempat lahir" required
+                   class="w-full rounded border border-slate-300 bg-white px-3.5 py-2.5 text-sm font-normal text-ink focus:border-royal focus:outline-none focus:ring-2 focus:ring-royal/20">
+          </label>
+          <label class="grid gap-2 text-xs font-bold text-ink">
+            Tanggal lahir *
+            <input type="date" id="pmb-birthdate" name="tanggal_lahir" required
+                   class="w-full rounded border border-slate-300 bg-white px-3.5 py-2.5 text-sm font-normal text-ink focus:border-royal focus:outline-none focus:ring-2 focus:ring-royal/20">
+          </label>
+          <label class="grid gap-2 text-xs font-bold text-ink">
+            Jenjang pilihan *
+            <select id="pmb-level" name="jenjang" required
+                    class="w-full rounded border border-slate-300 bg-white px-3.5 py-2.5 text-sm font-normal text-ink focus:border-royal focus:outline-none focus:ring-2 focus:ring-royal/20">
+              <option value="" disabled selected>Pilih jenjang</option>
+              <option value="S1">Sarjana (S1)</option>
+              <option value="S2">Magister (S2)</option>
+            </select>
+          </label>
+          <label class="grid gap-2 text-xs font-bold text-ink">
+            Program studi pilihan *
+            <select id="pmb-major" name="program_studi" disabled required
+                    class="w-full rounded border border-slate-300 bg-white px-3.5 py-2.5 text-sm font-normal text-ink disabled:bg-slate-200 disabled:text-slateMuted focus:border-royal focus:outline-none focus:ring-2 focus:ring-royal/20">
+              <option value="" disabled selected>Pilih jenjang terlebih dahulu</option>
+            </select>
+          </label>
+          <label class="grid gap-2 text-xs font-bold text-ink">
+            Jalur pendaftaran *
+            <select id="pmb-path" name="jalur" required
+                    class="w-full rounded border border-slate-300 bg-white px-3.5 py-2.5 text-sm font-normal text-ink focus:border-royal focus:outline-none focus:ring-2 focus:ring-royal/20">
+              <option value="" disabled selected>Pilih jalur pendaftaran</option>
+              <option>Seleksi prestasi</option>
+              <option>Seleksi reguler</option>
+              <option>Alih jenjang</option>
+            </select>
+          </label>
+          <label class="grid gap-2 text-xs font-bold text-ink">
+            Tahun akademik
+            <select id="pmb-year" name="tahun_akademik"
+                    class="w-full rounded border border-slate-300 bg-white px-3.5 py-2.5 text-sm font-normal text-ink focus:border-royal focus:outline-none focus:ring-2 focus:ring-royal/20">
+              <option selected>2027/2028</option>
+              <option>2026/2027</option>
+            </select>
+          </label>
+          <label class="grid gap-2 text-xs font-bold text-ink md:col-span-2">
+            Alamat domisili *
+            <textarea id="pmb-address" name="alamat" rows="3" placeholder="Jalan, RT/RW, kelurahan/kecamatan, kota/kabupaten" required
+                      class="w-full rounded border border-slate-300 bg-white px-3.5 py-2.5 text-sm font-normal text-ink focus:border-royal focus:outline-none focus:ring-2 focus:ring-royal/20"></textarea>
+          </label>
+          <label class="flex cursor-pointer items-start gap-3 text-xs leading-relaxed text-ink md:col-span-2">
+            <input type="checkbox" id="pmb-agree" name="persetujuan" required class="mt-0.5 h-4 w-4 shrink-0 accent-crimson">
+            <span>Saya menyatakan data yang diisi benar dan bersedia mengikuti seluruh tahapan seleksi penerimaan mahasiswa baru UGA.</span>
+          </label>
+          <div class="pt-2 md:col-span-2">
+            <button type="submit" class="inline-flex items-center gap-2 rounded bg-crimson px-7 py-3.5 text-xs font-bold uppercase tracking-wider text-white shadow hover:bg-crimsonDark transition-colors">
+              Kirim Pendaftaran →
+            </button>
+          </div>
+        </form>
+
+        <div class="mt-10 rounded-md border border-slate-200 border-t-4 border-t-crimson bg-ice p-8 shadow-sm" id="pmb-success" role="status" hidden>
+          <span class="text-[11px] font-extrabold uppercase tracking-[0.16em] text-crimson">Pendaftaran Terkirim</span>
+          <h3 id="pmb-success-title" class="mt-2 font-serif-display text-3xl font-semibold text-ink">Terima kasih!</h3>
+          <p id="pmb-success-text" class="mt-3 text-sm leading-relaxed text-slateMuted"></p>
+          <ul class="mt-5 space-y-2 rounded border border-slate-200 bg-white p-5 text-xs font-medium text-ink" id="pmb-success-list"></ul>
+          <p class="mt-4 text-xs leading-relaxed text-slateMuted">Tim PMB akan menghubungi Anda melalui email atau WhatsApp untuk informasi tahapan seleksi berikutnya. Siapkan berkas pendukung sesuai jalur yang dipilih.</p>
+          <button type="button" id="pmb-again" class="mt-6 rounded border border-navy px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-navy hover:bg-navy hover:text-white transition-colors">Daftar lagi</button>
         </div>
-      </form>
-
-      <div class="pmb-success" id="pmb-success" role="status" hidden>
-        <small class="eyebrow">PENDAFTARAN TERKIRIM</small>
-        <h3 id="pmb-success-title">Terima kasih!</h3>
-        <p id="pmb-success-text"></p>
-        <ul class="feature-list" id="pmb-success-list"></ul>
-        <p>Tim PMB akan menghubungi Anda melalui email atau WhatsApp untuk informasi tahapan seleksi berikutnya. Siapkan berkas pendukung sesuai jalur yang dipilih.</p>
-        <button class="outline-button" type="button" id="pmb-again">Daftar lagi</button>
       </div>
     </section>
 
-    <section class="section facility-faq pmb-faq">
-      <div class="section-title">
-        <div>
-          <small class="eyebrow">TANYA JAWAB PMB</small>
-          <h2>Sebelum<br>kamu mendaftar.</h2>
+    <!-- FAQ + CTA -->
+    <section class="bg-ice py-20">
+      <div class="mx-auto max-w-5xl px-6">
+        <div data-reveal>
+          <span class="text-[11px] font-extrabold uppercase tracking-[0.16em] text-crimson">Tanya Jawab PMB</span>
+          <h2 class="mt-2 font-serif-display text-3xl font-semibold text-ink">Sebelum kamu mendaftar.</h2>
         </div>
-        <p>Hal yang sering ditanyakan calon mahasiswa baru.</p>
-      </div>
-      <div class="faq-list">
-        <details>
-          <summary>Kapan pendaftaran mahasiswa baru 2027/2028 dibuka?</summary>
-          <p>Pendaftaran dibuka mengikuti jadwal penerimaan yang diumumkan kampus. Pantau halaman Berita UGA agar tidak melewatkan pengumuman jadwal resmi tiap jalur.</p>
-        </details>
-        <details>
-          <summary>Apa perbedaan seleksi prestasi dan seleksi reguler?</summary>
-          <p>Seleksi prestasi menilai rapor dan portofolio tanpa tes tertulis, sedangkan seleksi reguler merupakan jalur umum bagi lulusan SMA/SMK/sederajat dengan ujian seleksi daring.</p>
-        </details>
-        <details>
-          <summary>Bolehkah berasal dari luar Surabaya?</summary>
-          <p>Boleh. UGA menerima calon mahasiswa dari berbagai daerah, dan asrama mahasiswa tersedia bagi yang membutuhkan hunian di lingkungan kampus.</p>
-        </details>
-        <details>
-          <summary>Bagaimana alur setelah formulir dikirim?</summary>
-          <p>Tim PMB menghubungi Anda untuk konfirmasi data dan informasi kelengkapan berkas sesuai jalur yang dipilih, lalu Anda mengikuti tahapan seleksi sampai pengumuman hasil dan daftar ulang.</p>
-        </details>
-      </div>
 
-      <aside class="banner pmb-cta">
-        <div>
-          <small class="eyebrow">TIM PMB</small>
-          <h2>Tim PMB siap menjawab pertanyaanmu.</h2>
-          <p>Masih ragu memilih jalur atau program studi? Hubungi tim PMB, atau langsung mulai pendaftaranmu dari formulir di atas.</p>
+        <div class="mt-8 divide-y divide-slate-200 border-y border-slate-200 bg-white px-6 rounded-md">
+          <details class="group py-4" data-reveal>
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-sm font-bold text-ink">
+              Kapan pendaftaran mahasiswa baru 2027/2028 dibuka?
+              <span class="text-lg font-bold text-crimson group-open:rotate-45 transition-transform">+</span>
+            </summary>
+            <p class="mt-3 text-xs leading-relaxed text-slateMuted">Pendaftaran dibuka mengikuti jadwal penerimaan yang diumumkan kampus. Pantau halaman Berita UGA agar tidak melewatkan pengumuman jadwal resmi tiap jalur.</p>
+          </details>
+          <details class="group py-4" data-reveal>
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-sm font-bold text-ink">
+              Apa perbedaan seleksi prestasi dan seleksi reguler?
+              <span class="text-lg font-bold text-crimson group-open:rotate-45 transition-transform">+</span>
+            </summary>
+            <p class="mt-3 text-xs leading-relaxed text-slateMuted">Seleksi prestasi menilai rapor dan portofolio tanpa tes tertulis, sedangkan seleksi reguler merupakan jalur umum bagi lulusan SMA/SMK/sederajat dengan ujian seleksi daring.</p>
+          </details>
+          <details class="group py-4" data-reveal>
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-sm font-bold text-ink">
+              Bolehkah berasal dari luar Surabaya?
+              <span class="text-lg font-bold text-crimson group-open:rotate-45 transition-transform">+</span>
+            </summary>
+            <p class="mt-3 text-xs leading-relaxed text-slateMuted">Boleh. UGA menerima calon mahasiswa dari berbagai daerah, dan asrama mahasiswa tersedia bagi yang membutuhkan hunian di lingkungan kampus.</p>
+          </details>
+          <details class="group py-4" data-reveal>
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-sm font-bold text-ink">
+              Bagaimana alur setelah formulir dikirim?
+              <span class="text-lg font-bold text-crimson group-open:rotate-45 transition-transform">+</span>
+            </summary>
+            <p class="mt-3 text-xs leading-relaxed text-slateMuted">Tim PMB menghubungi Anda untuk konfirmasi data dan informasi kelengkapan berkas sesuai jalur yang dipilih, lalu Anda mengikuti tahapan seleksi sampai pengumuman hasil dan daftar ulang.</p>
+          </details>
         </div>
-        <a class="button" href="profil.html#kontak">Hubungi tim PMB</a>
-      </aside>
+
+        <aside class="mt-14 flex flex-col items-start justify-between gap-6 rounded-md bg-gradient-to-r from-royal via-[#0d4a8a] to-navy p-8 text-white shadow-lg md:flex-row md:items-center" data-reveal>
+          <div>
+            <span class="text-[10px] font-bold uppercase tracking-[0.16em] text-blue-200">Tim PMB</span>
+            <h2 class="mt-1.5 font-serif-display text-2xl font-semibold sm:text-3xl">Tim PMB siap menjawab pertanyaanmu.</h2>
+            <p class="mt-2 max-w-xl text-xs leading-relaxed text-blue-100">Masih ragu memilih jalur atau program studi? Hubungi tim PMB, atau langsung mulai pendaftaranmu dari formulir di atas.</p>
+          </div>
+          <a href="profil.html#kontak" class="shrink-0 rounded bg-crimson px-6 py-3.5 text-xs font-bold uppercase tracking-wider text-white hover:bg-crimsonDark transition-colors">
+            Hubungi Tim PMB →
+          </a>
+        </aside>
+      </div>
     </section>
   </main>
 
+  <!-- Two-Tier Blue Footer -->
   <footer>
-    <a class="brand" href="index.html"><img src="logo-uga.png" alt="Logo Universitas Gunung Anyar"></a>
-    <span>Belajar. Bertumbuh. Berdampak.</span>
-    <a href="profil.html#kontak">Kontak</a>
-    <a href="berita.html">Berita</a>
-    <small>© 2026 Universitas Gunung Anyar</small>
+    <div class="bg-royal py-12 text-white">
+      <div class="mx-auto grid max-w-7xl grid-cols-2 gap-8 px-6 md:grid-cols-4">
+        <div>
+          <h3 class="text-xs font-extrabold uppercase tracking-widest text-blue-100">Tentang UGA</h3>
+          <ul class="mt-4 space-y-2.5 text-xs text-blue-100/90">
+            <li><a href="profil.html#sejarah" class="hover:text-white hover:underline">Sejarah Kampus</a></li>
+            <li><a href="profil.html#visi-misi" class="hover:text-white hover:underline">Visi &amp; Misi</a></li>
+            <li><a href="profil.html#nilai-utama" class="hover:text-white hover:underline">Nilai Utama</a></li>
+            <li><a href="profil.html#struktur-organisasi" class="hover:text-white hover:underline">Struktur Organisasi</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-xs font-extrabold uppercase tracking-widest text-blue-100">Akademik</h3>
+          <ul class="mt-4 space-y-2.5 text-xs text-blue-100/90">
+            <li><a href="fakultas.html" class="hover:text-white hover:underline">6 Fakultas UGA</a></li>
+            <li><a href="fakultas.html#daftar-fakultas" class="hover:text-white hover:underline">Program Sarjana (S1)</a></li>
+            <li><a href="fakultas.html#magister" class="hover:text-white hover:underline">Program Magister (S2)</a></li>
+            <li><a href="berita.html" class="hover:text-white hover:underline">Riset &amp; Prestasi</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-xs font-extrabold uppercase tracking-widest text-blue-100">Fasilitas</h3>
+          <ul class="mt-4 space-y-2.5 text-xs text-blue-100/90">
+            <li><a href="detail-fasilitas.html?f=perpustakaan" class="hover:text-white hover:underline">Perpustakaan 24/7</a></li>
+            <li><a href="detail-fasilitas.html?f=laboratorium" class="hover:text-white hover:underline">Laboratorium Terpadu</a></li>
+            <li><a href="detail-fasilitas.html?f=innovation-hub" class="hover:text-white hover:underline">Innovation Hub</a></li>
+            <li><a href="fasilitas.html" class="hover:text-white hover:underline">Semua 12 Fasilitas</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-xs font-extrabold uppercase tracking-widest text-blue-100">Penerimaan</h3>
+          <ul class="mt-4 space-y-2.5 text-xs text-blue-100/90">
+            <li><a href="pmb.html" class="hover:text-white hover:underline">Info PMB 2027/2028</a></li>
+            <li><a href="pmb.html#formulir" class="hover:text-white hover:underline">Formulir Pendaftaran</a></li>
+            <li><a href="kunjungan-kampus.html" class="hover:text-white hover:underline">Kunjungan Kampus</a></li>
+            <li><a href="profil.html#kontak" class="hover:text-white hover:underline">Hubungi Humas</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="bg-navy py-14 text-white">
+      <div class="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-6 md:grid-cols-12">
+        <div class="md:col-span-5">
+          <a href="index.html" class="inline-flex items-center gap-3">
+            <img src="logo-uga.png" alt="Logo Universitas Gunung Anyar" class="h-12 w-12 rounded-full object-cover ring-2 ring-white/20">
+            <div>
+              <span class="block font-serif-display text-lg font-semibold">Universitas Gunung Anyar</span>
+              <span class="block text-xs text-blue-200">Excellence in Learning Innovation</span>
+            </div>
+          </a>
+          <p class="mt-4 max-w-sm text-xs leading-relaxed text-slate-300">
+            Ruang belajar inklusif di Surabaya yang menghubungkan ilmu pengetahuan, inovasi teknologi, dan pengabdian masyarakat.
+          </p>
+        </div>
+        <div class="md:col-span-3 text-xs">
+          <h4 class="font-bold uppercase tracking-wider text-blue-200">Kontak Kampus</h4>
+          <p class="mt-3 leading-relaxed text-slate-300">
+            Jl. Raya Gunung Anyar, Surabaya<br>
+            Jawa Timur 60294
+          </p>
+          <p class="mt-3 text-slate-300">
+            Telp: <a href="tel:+6281273649051" class="text-white hover:underline">+62 812-7364-9051</a><br>
+            Email: <a href="mailto:humas@uga.ac.id" class="text-white hover:underline">humas@uga.ac.id</a>
+          </p>
+        </div>
+        <div class="md:col-span-4">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-blue-200">Info &amp; Kabar PMB</h4>
+          <p class="mt-2 text-xs text-slate-300">Masukkan email untuk menerima informasi jadwal pendaftaran mahasiswa baru UGA.</p>
+          <form id="footer-newsletter-form" class="mt-4 flex flex-col gap-2.5 sm:flex-row">
+            <label for="newsletter-email" class="sr-only">Alamat email</label>
+            <input id="newsletter-email" type="email" required placeholder="nama@email.com" class="w-full rounded bg-white px-3.5 py-2.5 text-xs text-ink placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-crimson">
+            <button type="submit" class="shrink-0 rounded bg-crimson px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-white hover:bg-crimsonDark transition-colors">Langganan</button>
+          </form>
+          <p id="newsletter-status" class="mt-2 text-[11px] text-blue-200" aria-live="polite"></p>
+        </div>
+      </div>
+      <div class="mx-auto mt-10 flex max-w-7xl flex-col items-center justify-between gap-4 border-t border-white/10 px-6 pt-6 text-[11px] text-slate-400 sm:flex-row">
+        <span>© 2026 Universitas Gunung Anyar. Belajar. Bertumbuh. Berdampak.</span>
+        <div class="flex items-center gap-5">
+          <a href="profil.html#kontak" class="hover:text-white">Kontak</a>
+          <a href="berita.html" class="hover:text-white">Berita</a>
+          <a href="pmb.html" class="hover:text-white">PMB</a>
+        </div>
+      </div>
+    </div>
   </footer>
+
+  <button id="back-to-top" type="button" aria-label="Kembali ke atas"
+          class="pointer-events-none fixed bottom-6 right-6 z-40 inline-flex h-11 w-11 translate-y-4 items-center justify-center rounded-full bg-crimson text-white opacity-0 shadow-lg transition-all duration-300 hover:bg-crimsonDark focus:outline-none focus:ring-2 focus:ring-navy">
+    <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m18 15-6-6-6 6"/></svg>
+  </button>
+
 </body>
 </html>

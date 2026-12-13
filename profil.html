@@ -1,141 +1,511 @@
-﻿<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Profil dan Kontak â€” UGA</title><link rel="stylesheet" href="style.css"><script defer src="script.js"></script>  <link rel="stylesheet" href="blue-theme.css">
-<style>
-.org-flowchart{max-width:1050px;margin:0 auto;text-align:center;color:var(--ink)}
-.org-box{background:#fff;border:1px solid #cbd9cc;border-top:3px solid #6d91b4;border-radius:4px;padding:17px 18px;font-size:13px;line-height:1.55;box-shadow:0 4px 14px #203c310d}
-.org-top,.org-rektor{width:min(100%,360px);margin:0 auto;font-weight:700}
-.org-rektor{background:#e7eee3;border-top-color:var(--green)}
-.org-connector{height:26px;width:1px;background:#9db1a1;margin:0 auto}
-.org-branches{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;padding-top:28px}
-.org-branches:before{content:"";position:absolute;top:0;left:16.66%;right:16.66%;border-top:1px solid #9db1a1}
-.org-column{position:relative}.org-lead{position:relative;display:flex;align-items:center;justify-content:center;min-height:90px;font-weight:700}.org-subunits{position:relative;display:grid;gap:12px;margin:26px 0 0 18px;padding-left:18px}.org-subunits:before{content:"";position:absolute;left:0;top:-26px;bottom:calc(50% - 1px);border-left:1px solid #9db1a1}.org-subunits>.org-box{position:relative;min-height:64px;display:flex;flex-direction:column;justify-content:center}.org-subunits>.org-box:before{content:"";position:absolute;left:-18px;top:50%;width:18px;border-top:1px solid #9db1a1}
-.org-column:before{content:"";position:absolute;left:50%;height:28px;top:-28px;border-left:1px solid #9db1a1}
-.org-faculty{gap:6px}
-.org-faculty strong{color:var(--green);margin-bottom:3px}
-.org-faculty span{font-size:12px;border-top:1px solid #e4e8df;padding-top:5px}
-@media(max-width:650px){.org-connector-branches{height:20px}.org-branches{grid-template-columns:1fr;padding:0 0 0 22px;gap:18px}.org-branches:before{top:0;bottom:0;left:0;right:auto;border-top:0;border-left:1px solid #9db1a1}.org-column:before{left:-22px;top:45px;height:0;width:22px;border-left:0;border-top:1px solid #9db1a1}.org-lead{min-height:66px}.org-subunits{margin-top:12px}.org-subunits:before{top:-12px}.org-subunits>.org-box{min-height:58px}}
-</style><style>
-.campus-location{display:grid;grid-template-columns:.8fr 1.2fr;gap:24px;align-items:stretch}
-.campus-address{background:#e7eee3;padding:28px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
-.campus-address h3{font:500 24px/1.2 'Playfair Display',Georgia,serif;margin:12px 0 6px}
-.campus-address p{font-size:13px;line-height:1.8;color:var(--muted);margin:0 0 20px}
-.campus-map{min-height:340px;background:#e6eee1}
-.campus-map iframe{display:block;width:100%;height:100%;min-height:340px;border:0}
-@media(max-width:650px){.campus-location{grid-template-columns:1fr}.campus-map,.campus-map iframe{min-height:280px}}
-</style><style>.official-channels{grid-template-columns:repeat(2,minmax(0,1fr))}.official-channels article{min-height:unset}.official-channels article small{font-size:9px;letter-spacing:.12em;color:#67806c;font-weight:700}.official-channels article h3{margin:12px 0 4px}.official-channels article p{margin:0}.official-channels article a{color:var(--green);font-weight:700}@media(max-width:650px){.official-channels{grid-template-columns:1fr}}</style>
-<style>
-.contact-form{max-width:850px;margin:0 auto;background:#fff;border:1px solid var(--line);padding:28px}
-.contact-form-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.contact-form label{display:grid;gap:8px;font-size:12px;font-weight:600;color:var(--ink)}
-.contact-form input,.contact-form textarea{width:100%;font:inherit;font-size:13px;padding:12px;border:1px solid #cbd9cc;border-radius:3px;background:#fcfdf9;color:var(--ink)}
-.contact-form input:focus,.contact-form textarea:focus{outline:2px solid #7ca1c5;outline-offset:1px}
-.contact-form textarea{resize:vertical}.contact-form-wide{grid-column:1/-1}
-.contact-form button{margin-top:20px;border:0;cursor:pointer}
-.contact-form-note{font-size:12px;color:var(--muted);margin:12px 0 0}
-@media(max-width:650px){.contact-form{padding:20px}.contact-form-grid{grid-template-columns:1fr}.contact-form-wide{grid-column:auto}}
-</style></head><body><header><a class="brand" href="index.html"><img src="logo-uga.png" alt="Logo Universitas Gunung Anyar"></a><button class="menu">Menu</button><nav><a href="index.html">Beranda</a><a href="fakultas.html">Fakultas dan Program Studi</a><a href="fasilitas.html">Fasilitas</a><a href="berita.html">Berita</a><a href="pmb.html">PMB</a><a href="profil.html">Profil dan Kontak</a></nav><a class="cta" href="pmb.html">Daftar sekarang </a></header><main>
-  <section class="pagehero">
-    <small class="eyebrow">TENTANG UNIVERSITAS GUNUNG ANYAR</small>
-    <h1>Berakar di komunitas.<br><i>Terbuka pada dunia.</i></h1>
-    <p>Ruang belajar yang inklusif, relevan, dan dekat dengan tantangan masyarakat.</p>
-  </section>
+﻿<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Profil, sejarah, visi misi, nilai utama, struktur organisasi, lokasi kampus, dan kontak resmi Universitas Gunung Anyar.">
+  <title>Profil dan Kontak — Universitas Gunung Anyar</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: '#0B2A5B',
+            royal: '#0F62A4',
+            crimson: '#C9182B',
+            crimsonDark: '#A31222',
+            ice: '#F3F6FA',
+            ink: '#10203A',
+            slateMuted: '#5A6B82'
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            serif: ['"Playfair Display"', 'Georgia', 'serif']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="home.css">
+  <style>
+    .org-flowchart { max-width: 1050px; margin: 0 auto; text-align: center; color: #10203a; }
+    .org-box { background: #fff; border: 1px solid #cbd9e9; border-top: 3px solid #0F62A4; border-radius: 6px; padding: 17px 18px; font-size: 13px; line-height: 1.55; box-shadow: 0 4px 14px rgba(11, 42, 91, 0.06); }
+    .org-top, .org-rektor { width: min(100%, 360px); margin: 0 auto; font-weight: 700; }
+    .org-top { border-top-color: #C9182B; }
+    .org-rektor { background: #eef3f9; border-top-color: #0B2A5B; color: #0B2A5B; }
+    .org-connector { height: 26px; width: 1px; background: #9db4ce; margin: 0 auto; }
+    .org-branches { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; padding-top: 28px; }
+    .org-branches:before { content: ""; position: absolute; top: 0; left: 16.66%; right: 16.66%; border-top: 1px solid #9db4ce; }
+    .org-column { position: relative; }
+    .org-column:before { content: ""; position: absolute; left: 50%; height: 28px; top: -28px; border-left: 1px solid #9db4ce; }
+    .org-lead { position: relative; display: flex; align-items: center; justify-content: center; min-height: 90px; font-weight: 700; border-top-color: #0B2A5B; }
+    .org-subunits { position: relative; display: grid; gap: 12px; margin: 26px 0 0 18px; padding-left: 18px; }
+    .org-subunits:before { content: ""; position: absolute; left: 0; top: -26px; bottom: calc(50% - 1px); border-left: 1px solid #9db4ce; }
+    .org-subunits > .org-box { position: relative; min-height: 64px; display: flex; flex-direction: column; justify-content: center; }
+    .org-subunits > .org-box:before { content: ""; position: absolute; left: -18px; top: 50%; width: 18px; border-top: 1px solid #9db4ce; }
+    .org-faculty { gap: 6px; }
+    .org-faculty strong { color: #0F62A4; margin-bottom: 3px; }
+    .org-faculty span { font-size: 12px; border-top: 1px solid #e4eaf2; padding-top: 5px; }
+    @media (max-width: 650px) {
+      .org-connector-branches { height: 20px; }
+      .org-branches { grid-template-columns: 1fr; padding: 0 0 0 22px; gap: 18px; }
+      .org-branches:before { top: 0; bottom: 0; left: 0; right: auto; border-top: 0; border-left: 1px solid #9db4ce; }
+      .org-column:before { left: -22px; top: 45px; height: 0; width: 22px; border-left: 0; border-top: 1px solid #9db4ce; }
+      .org-lead { min-height: 66px; }
+      .org-subunits { margin-top: 12px; }
+      .org-subunits:before { top: -12px; }
+      .org-subunits > .org-box { min-height: 58px; }
+    }
+  </style>
+  <script defer src="home.js"></script>
+</head>
+<body class="bg-white text-ink antialiased selection:bg-crimson selection:text-white">
 
-  <section class="section about" id="sejarah" style="display:block">
-    <div><small class="eyebrow">SEJARAH KAMI</small><h2 style="margin-bottom:12px">Universitas Gunung Anyar</h2>
-      <p>Universitas Gunung Anyar (UGA) berawal pada 2020 dari gagasan untuk menghadirkan ruang pendidikan tinggi yang dekat dengan kebutuhan masyarakat.</p>
-      <p>Sejak awal, UGA dirancang sebagai komunitas belajar yang mempertemukan mahasiswa, dosen, peneliti, dan mitra untuk mengembangkan ilmu pengetahuan serta keterampilan yang relevan dengan perubahan zaman.</p>
-      <p>Dalam perkembangannya, UGA berupaya menghubungkan pembelajaran di kelas dengan pengalaman nyata melalui riset terapan, inovasi, dan pengabdian kepada masyarakat. Berakar di kawasan Gunung Anyar, UGA membawa semangat untuk tumbuh bersama lingkungan sekitar sekaligus membuka diri terhadap kolaborasi dan wawasan global. Semangat tersebut terangkum dalam motto <strong>“Excellence in Learning Innovation”</strong> dan komitmen <strong>“Belajar. Bertumbuh. Berdampak.”</strong></p>
-    </div>
-  </section>
-
-  <section class="section" id="visi-misi">
-    <div class="section-title"><div><small class="eyebrow">ARAH KAMI</small><h2>Visi dan Misi</h2></div></div>
-    <div style="overflow-x:auto;text-align:center">
-      <table style="width:100%;border-collapse:collapse;background:#fff;text-align:center;line-height:1.7;margin-bottom:32px">
-        <tbody><tr><td style="padding:16px;border:1px solid #d5dfd4"><strong>Visi</strong><br>Menjadi universitas unggul dalam pembelajaran, riset terapan, dan pengabdian yang berdampak bagi masyarakat.</td></tr></tbody>
-      </table>
-      <h3>Misi</h3>
-      <table style="width:100%;border-collapse:collapse;background:#fff;text-align:center;line-height:1.7">
-        <tbody>
-          <tr><td style="padding:14px;border:1px solid #d5dfd4">1. Menyelenggarakan pendidikan yang berkualitas, inklusif, dan relevan dengan kebutuhan masa depan.<br><br>2. Mengembangkan riset dan inovasi yang menjawab tantangan masyarakat.</td></tr>
-          <tr><td style="padding:14px;border:1px solid #d5dfd4">3. Melaksanakan pengabdian kepada masyarakat melalui kolaborasi yang berkelanjutan.</td></tr>
-          <tr><td style="padding:14px;border:1px solid #d5dfd4">4. Membangun lingkungan kampus yang mendukung integritas, kreativitas, dan pertumbuhan seluruh warga kampus.</td></tr>
-          <tr><td style="padding:14px;border:1px solid #d5dfd4">5. Memperluas kemitraan dengan institusi pendidikan, pemerintah, komunitas, dan dunia usaha.</td></tr>
-        </tbody>
-      </table>
-    </div>
-  </section>
-
-  <section class="section" id="nilai-utama">
-    <div class="section-title"><div><small class="eyebrow">PEGANGAN KAMI</small><h2>Nilai utama.</h2></div><p>Nilai yang membimbing cara kami belajar, bekerja sama, dan memberi manfaat.</p></div>
-    <div class="cards">
-      <article><h3>Integritas</h3><p>Bertindak jujur, bertanggung jawab, dan menjunjung etika.</p></article>
-      <article><h3>Inovasi</h3><p>Terbuka pada gagasan baru dan berani mencari solusi.</p></article>
-      <article><h3>Kolaborasi</h3><p>Bekerja bersama dengan saling menghargai.</p></article>
-      <article><h3>Inklusivitas</h3><p>Menghormati keberagaman dan membuka kesempatan belajar bagi semua.</p></article>
-      <article><h3>Dampak</h3><p>Menggunakan ilmu dan karya untuk memberi manfaat nyata.</p></article>
-    </div>
-  </section>
-
-  <section class="section" id="struktur-organisasi">
-    <div class="section-title"><div><small class="eyebrow">TATA KELOLA</small><h2>Struktur organisasi.</h2></div><p>Susunan umum organisasi Universitas Gunung Anyar.</p></div>
-    <div class="org-flowchart" aria-label="Bagan struktur organisasi Universitas Gunung Anyar">
-      <div class="org-box org-top">Yayasan atau Badan Penyelenggara</div>
-      <div class="org-connector" aria-hidden="true"></div>
-      <div class="org-box org-rektor">Rektor</div>
-      <div class="org-connector org-connector-branches" aria-hidden="true"></div>
-      <div class="org-branches">
-        <section class="org-column">
-          <div class="org-box org-lead">Wakil Rektor Bidang Akademik dan Kemahasiswaan</div>
-          <div class="org-subunits">
-            <div class="org-box org-faculty"><strong>Fakultas</strong><span>Dekan</span><span>Wakil Dekan</span><span>Program Studi</span></div>
-            <div class="org-box">Biro Akademik dan Kemahasiswaan</div>
-          </div>
-        </section>
-        <section class="org-column">
-          <div class="org-box org-lead">Wakil Rektor Bidang Umum, Keuangan, dan Sumber Daya</div>
-          <div class="org-subunits">
-            <div class="org-box">Biro Administrasi dan Keuangan</div>
-            <div class="org-box">Unit Penunjang: perpustakaan, teknologi informasi, dan layanan kampus</div>
-          </div>
-        </section>
-        <section class="org-column">
-          <div class="org-box org-lead">Wakil Rektor Bidang Riset, Inovasi, dan Kerja Sama</div>
-          <div class="org-subunits">
-            <div class="org-box">Lembaga Penelitian dan Pengabdian kepada Masyarakat</div>
-          </div>
-        </section>
+  <!-- Top Utility Bar -->
+  <div class="hidden md:block border-b border-slate-200 bg-white text-xs text-slateMuted">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-2">
+      <div class="flex items-center gap-6">
+        <a href="mailto:humas@uga.ac.id" class="inline-flex items-center gap-1.5 hover:text-navy transition-colors">
+          <svg class="h-3.5 w-3.5 text-crimson" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          humas@uga.ac.id
+        </a>
+        <a href="tel:+6281234567890" class="inline-flex items-center gap-1.5 hover:text-navy transition-colors">
+          <svg class="h-3.5 w-3.5 text-crimson" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          +62 812-3456-7890
+        </a>
+        <span class="inline-flex items-center gap-1.5">
+          <svg class="h-3.5 w-3.5 text-royal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          Jl. Raya Gunung Anyar, Surabaya
+        </span>
+      </div>
+      <div class="flex items-center gap-5 font-medium">
+        <a href="kunjungan-kampus.html" class="hover:text-navy transition-colors">Kunjungan Kampus</a>
+        <a href="#lokasi-kampus" class="hover:text-navy transition-colors">Peta Kampus</a>
+        <a href="pmb.html" class="text-crimson font-semibold hover:text-crimsonDark transition-colors">PMB 2027/2028</a>
       </div>
     </div>
-  </section>
+  </div>
 
-  <section class="section" id="lokasi-kampus">
-    <div class="section-title"><div><small class="eyebrow">LOKASI KAMPUS</small><h2>Alamat dan peta lokasi.</h2></div><p>Kunjungi Universitas Gunung Anyar di kawasan Gunung Anyar, Surabaya.</p></div>
-    <div class="campus-location">
-      <div class="campus-address"><small class="eyebrow">ALAMAT</small><h3>Universitas Gunung Anyar</h3><p>Jl. Raya Gunung Anyar, Surabaya<br>Jawa Timur 60294</p><a class="button" href="https://www.google.com/maps/search/?api=1&query=Jl.+Raya+Gunung+Anyar%2C+Surabaya%2C+Jawa+Timur+60294" target="_blank" rel="noopener noreferrer">Buka di Google Maps</a></div>
-      <div class="campus-map"><iframe title="Peta lokasi Universitas Gunung Anyar di Surabaya" src="https://www.google.com/maps?q=Jl.+Raya+Gunung+Anyar,+Surabaya,+Jawa+Timur+60294&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
-    </div>
-  </section>
-  <section class="section" id="kontak">
-    <div class="section-title"><div><small class="eyebrow">HUBUNGI KAMI</small><h2>Kanal Kontak Resmi</h2></div><p>Gunakan kanal resmi berikut untuk menghubungi Universitas Gunung Anyar.</p></div>
-    <div class="cards official-channels">
-      <article><small>TELEPON</small><h3>Hubungi kami</h3><p><a href="tel:+6281273649051">+62 812-7364-9051</a></p></article>
-      <article><small>EMAIL</small><h3>Kirim email</h3><p><a href="mailto:humas@uga.ac.id">humas@uga.ac.id</a></p></article>
-    </div>
-  </section>
+  <!-- Main Sticky Header -->
+  <header id="site-header" class="sticky top-0 z-40 border-b border-slate-200/80 bg-white/95 backdrop-blur transition-shadow duration-300">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-3.5">
+      <a href="index.html" class="flex items-center gap-3 group">
+        <img src="logo-uga.png" alt="Logo Universitas Gunung Anyar" class="h-11 w-11 rounded-full object-cover ring-1 ring-slate-200 transition-transform duration-300 group-hover:scale-105">
+        <div class="leading-tight">
+          <span class="block text-sm font-extrabold tracking-tight text-navy">Universitas Gunung Anyar</span>
+          <span class="block text-[10px] font-semibold uppercase tracking-widest text-royal">Est. 2020 · Surabaya</span>
+        </div>
+      </a>
 
-  <section class="section" id="formulir-kontak">
-    <div class="section-title"><div><small class="eyebrow">KIRIM PESAN</small><h2>Formulir Kontak</h2></div><p>Isi formulir berikut. Pesan akan disiapkan melalui aplikasi email Anda.</p></div>
-    <form class="contact-form" id="contact-form">
-      <div class="contact-form-grid">
-        <label>Nama<input type="text" name="nama" autocomplete="name" required></label>
-        <label>Email<input type="email" name="email" autocomplete="email" required></label>
-        <label class="contact-form-wide">Subjek<input type="text" name="subjek" required></label>
-        <label class="contact-form-wide">Pesan<textarea name="pesan" rows="6" required></textarea></label>
+      <nav id="desktop-nav" class="hidden lg:flex items-center gap-7 text-sm font-semibold text-ink" aria-label="Navigasi utama">
+        <a href="index.html" class="hover:text-royal transition-colors">Beranda</a>
+        <a href="fakultas.html" class="hover:text-royal transition-colors">Fakultas &amp; Prodi</a>
+        <a href="fasilitas.html" class="hover:text-royal transition-colors">Fasilitas</a>
+        <a href="berita.html" class="hover:text-royal transition-colors">Berita</a>
+        <a href="pmb.html" class="hover:text-royal transition-colors">PMB</a>
+        <a href="kunjungan-kampus.html" class="hover:text-royal transition-colors">Kunjungan</a>
+        <a href="profil.html" class="text-crimson transition-colors" aria-current="page">Profil &amp; Kontak</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="pmb.html" class="hidden sm:inline-flex items-center gap-2 rounded bg-crimson px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-white shadow-sm hover:bg-crimsonDark transition-colors">
+          Daftar Sekarang
+          <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+        <button id="mobile-menu-btn" type="button" class="lg:hidden inline-flex h-10 w-10 items-center justify-center rounded border border-slate-200 text-navy hover:bg-ice transition-colors" aria-label="Buka menu navigasi" aria-expanded="false">
+          <svg id="menu-icon-open" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          <svg id="menu-icon-close" class="hidden h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
       </div>
-      <button class="button" type="submit">Kirim pesan</button>
-      <p class="contact-form-note" id="contact-form-status" aria-live="polite"></p>
-    </form>
-  </section>
+    </div>
+
+    <div id="mobile-nav" class="hidden lg:hidden border-t border-slate-200 bg-white px-6 py-4 shadow-lg">
+      <nav class="flex flex-col gap-3 text-sm font-semibold text-ink" aria-label="Navigasi seluler">
+        <a href="index.html" class="py-1 hover:text-royal">Beranda</a>
+        <a href="fakultas.html" class="py-1 hover:text-royal">Fakultas &amp; Program Studi</a>
+        <a href="fasilitas.html" class="py-1 hover:text-royal">Fasilitas</a>
+        <a href="berita.html" class="py-1 hover:text-royal">Berita</a>
+        <a href="pmb.html" class="py-1 hover:text-royal">Penerimaan Mahasiswa Baru</a>
+        <a href="kunjungan-kampus.html" class="py-1 hover:text-royal">Kunjungan Kampus</a>
+        <a href="profil.html" class="text-crimson py-1">Profil &amp; Kontak</a>
+        <a href="pmb.html" class="mt-2 inline-flex justify-center rounded bg-crimson px-4 py-2.5 text-xs font-bold uppercase tracking-wider text-white">Daftar Sekarang</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Hero -->
+    <section class="relative overflow-hidden bg-navy text-white">
+      <img src="kampus-gunung-anyar.jpg" alt="Gedung Kampus Universitas Gunung Anyar Surabaya" class="absolute inset-0 h-full w-full object-cover object-center opacity-25">
+      <div class="absolute inset-0 bg-gradient-to-r from-navy via-navy/90 to-royal/65"></div>
+
+      <div class="relative mx-auto max-w-7xl px-6 py-16 lg:py-24">
+        <div class="max-w-3xl" data-reveal="left">
+          <span class="inline-flex items-center rounded-sm bg-crimson px-3 py-1 text-[10px] font-extrabold uppercase tracking-[0.18em] text-white">
+            Tentang Universitas Gunung Anyar
+          </span>
+          <h1 class="mt-5 font-serif-display text-4xl font-semibold leading-tight sm:text-5xl">
+            Berakar di komunitas. <span class="italic text-blue-200">Terbuka pada dunia.</span>
+          </h1>
+          <p class="mt-4 max-w-2xl text-sm leading-relaxed text-slate-200 sm:text-base">
+            Ruang belajar yang inklusif, relevan, dan dekat dengan tantangan masyarakat.
+          </p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="#sejarah" class="inline-flex items-center gap-2 rounded bg-crimson px-6 py-3 text-xs font-bold uppercase tracking-wider text-white hover:bg-crimsonDark transition-colors">
+              Sejarah &amp; Visi Misi
+            </a>
+            <a href="#kontak" class="inline-flex items-center gap-2 rounded bg-white px-6 py-3 text-xs font-bold uppercase tracking-wider text-navy hover:bg-ice transition-colors">
+              Kanal Kontak Resmi
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sejarah Kami -->
+    <section id="sejarah" class="bg-white py-20">
+      <div class="mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 px-6 lg:grid-cols-12">
+        <div class="lg:col-span-7" data-reveal="left">
+          <span class="text-[11px] font-extrabold uppercase tracking-[0.16em] text-crimson">Sejarah Kami</span>
+          <h2 class="mt-2 font-serif-display text-3xl font-semibold text-ink sm:text-4xl">Universitas Gunung Anyar</h2>
+          <div class="mt-5 space-y-4 text-sm leading-relaxed text-slateMuted">
+            <p>Universitas Gunung Anyar (UGA) berawal pada 2020 dari gagasan untuk menghadirkan ruang pendidikan tinggi yang dekat dengan kebutuhan masyarakat.</p>
+            <p>Sejak awal, UGA dirancang sebagai komunitas belajar yang mempertemukan mahasiswa, dosen, peneliti, dan mitra untuk mengembangkan ilmu pengetahuan serta keterampilan yang relevan dengan perubahan zaman.</p>
+            <p>Dalam perkembangannya, UGA berupaya menghubungkan pembelajaran di kelas dengan pengalaman nyata melalui riset terapan, inovasi, dan pengabdian kepada masyarakat. Berakar di kawasan Gunung Anyar, UGA membawa semangat untuk tumbuh bersama lingkungan sekitar sekaligus membuka diri terhadap kolaborasi dan wawasan global. Semangat tersebut terangkum dalam motto <strong class="text-ink">“Excellence in Learning Innovation”</strong> dan komitmen <strong class="text-ink">“Belajar. Bertumbuh. Berdampak.”</strong></p>
+          </div>
+        </div>
+
+        <div class="relative lg:col-span-5" data-reveal="right">
+          <div class="absolute -bottom-4 -right-4 h-28 w-28 rounded-sm bg-crimson"></div>
+          <img src="https://uinsa.ac.id/wp-content/uploads/2023/01/83.jpg"
+               onerror="this.onerror=null;this.src='kampus-gunung-anyar.jpg';"
+               alt="Gedung kawasan Kampus Gunung Anyar Surabaya"
+               class="relative z-10 h-80 w-full rounded-md object-cover shadow-lg">
+        </div>
+      </div>
+    </section>
+
+    <!-- Visi dan Misi -->
+    <section id="visi-misi" class="bg-ice py-20">
+      <div class="mx-auto max-w-6xl px-6">
+        <div class="text-center" data-reveal>
+          <span class="text-[11px] font-extrabold uppercase tracking-[0.16em] text-crimson">Arah Kami</span>
+          <h2 class="mt-2 font-serif-display text-3xl font-semibold text-ink sm:text-4xl">Visi dan Misi</h2>
+        </div>
+
+        <div class="mt-10 rounded-md bg-navy p-8 text-center text-white shadow-md" data-reveal>
+          <span class="inline-block rounded-sm bg-crimson px-3 py-1 text-[10px] font-extrabold uppercase tracking-widest">Visi</span>
+          <p class="mx-auto mt-4 max-w-3xl font-serif-display text-xl leading-relaxed sm:text-2xl">
+            “Menjadi universitas unggul dalam pembelajaran, riset terapan, dan pengabdian yang berdampak bagi masyarakat.”
+          </p>
+        </div>
+
+        <h3 class="mt-12 text-center font-serif-display text-2xl font-semibold text-ink" data-reveal>Misi</h3>
+        <div class="mt-6 grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
+          <div class="rounded-md border border-slate-200 border-t-4 border-t-crimson bg-white p-6 shadow-sm" data-reveal>
+            <span class="text-xs font-extrabold text-crimson">01</span>
+            <p class="mt-2 text-xs leading-relaxed text-slateMuted">Menyelenggarakan pendidikan yang berkualitas, inklusif, dan relevan dengan kebutuhan masa depan.</p>
+          </div>
+          <div class="rounded-md border border-slate-200 border-t-4 border-t-royal bg-white p-6 shadow-sm" data-reveal>
+            <span class="text-xs font-extrabold text-royal">02</span>
+            <p class="mt-2 text-xs leading-relaxed text-slateMuted">Mengembangkan riset dan inovasi yang menjawab tantangan masyarakat.</p>
+          </div>
+          <div class="rounded-md border border-slate-200 border-t-4 border-t-navy bg-white p-6 shadow-sm" data-reveal>
+            <span class="text-xs font-extrabold text-navy">03</span>
+            <p class="mt-2 text-xs leading-relaxed text-slateMuted">Melaksanakan pengabdian kepada masyarakat melalui kolaborasi yang berkelanjutan.</p>
+          </div>
+          <div class="rounded-md border border-slate-200 border-t-4 border-t-royal bg-white p-6 shadow-sm" data-reveal>
+            <span class="text-xs font-extrabold text-royal">04</span>
+            <p class="mt-2 text-xs leading-relaxed text-slateMuted">Membangun lingkungan kampus yang mendukung integritas, kreativitas, dan pertumbuhan seluruh warga kampus.</p>
+          </div>
+          <div class="rounded-md border border-slate-200 border-t-4 border-t-crimson bg-white p-6 shadow-sm md:col-span-2" data-reveal>
+            <span class="text-xs font-extrabold text-crimson">05</span>
+            <p class="mt-2 text-xs leading-relaxed text-slateMuted">Memperluas kemitraan dengan institusi pendidikan, pemerintah, komunitas, dan dunia usaha.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Nilai Utama -->
+    <section id="nilai-utama" class="bg-white py-20">
+      <div class="mx-auto max-w-7xl px-6">
+        <div class="flex flex-col justify-between gap-4 md:flex-row md:items-end" data-reveal>
+          <div>
+            <span class="text-[11px] font-extrabold uppercase tracking-[0.16em] text-crimson">Pegangan Kami</span>
+            <h2 class="mt-2 font-serif-display text-3xl font-semibold text-ink sm:text-4xl">Nilai utama.</h2>
+          </div>
+          <p class="max-w-md text-xs leading-relaxed text-slateMuted">Nilai yang membimbing cara kami belajar, bekerja sama, dan memberi manfaat.</p>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-5">
+          <article class="rounded-md border border-slate-200 bg-ice p-6 transition-shadow hover:shadow-md" data-reveal>
+            <span class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-crimson text-xs font-extrabold text-white">01</span>
+            <h3 class="mt-4 font-serif-display text-xl font-semibold text-ink">Integritas</h3>
+            <p class="mt-2 text-xs leading-relaxed text-slateMuted">Bertindak jujur, bertanggung jawab, dan menjunjung etika.</p>
+          </article>
+          <article class="rounded-md border border-slate-200 bg-ice p-6 transition-shadow hover:shadow-md" data-reveal>
+            <span class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-royal text-xs font-extrabold text-white">02</span>
+            <h3 class="mt-4 font-serif-display text-xl font-semibold text-ink">Inovasi</h3>
+            <p class="mt-2 text-xs leading-relaxed text-slateMuted">Terbuka pada gagasan baru dan berani mencari solusi.</p>
+          </article>
+          <article class="rounded-md border border-slate-200 bg-ice p-6 transition-shadow hover:shadow-md" data-reveal>
+            <span class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-navy text-xs font-extrabold text-white">03</span>
+            <h3 class="mt-4 font-serif-display text-xl font-semibold text-ink">Kolaborasi</h3>
+            <p class="mt-2 text-xs leading-relaxed text-slateMuted">Bekerja bersama dengan saling menghargai.</p>
+          </article>
+          <article class="rounded-md border border-slate-200 bg-ice p-6 transition-shadow hover:shadow-md" data-reveal>
+            <span class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-royal text-xs font-extrabold text-white">04</span>
+            <h3 class="mt-4 font-serif-display text-xl font-semibold text-ink">Inklusivitas</h3>
+            <p class="mt-2 text-xs leading-relaxed text-slateMuted">Menghormati keberagaman dan membuka kesempatan belajar bagi semua.</p>
+          </article>
+          <article class="rounded-md border border-slate-200 bg-ice p-6 transition-shadow hover:shadow-md" data-reveal>
+            <span class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-crimson text-xs font-extrabold text-white">05</span>
+            <h3 class="mt-4 font-serif-display text-xl font-semibold text-ink">Dampak</h3>
+            <p class="mt-2 text-xs leading-relaxed text-slateMuted">Menggunakan ilmu dan karya untuk memberi manfaat nyata.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Struktur Organisasi -->
+    <section id="struktur-organisasi" class="bg-ice py-20">
+      <div class="mx-auto max-w-7xl px-6">
+        <div class="flex flex-col justify-between gap-4 md:flex-row md:items-end" data-reveal>
+          <div>
+            <span class="text-[11px] font-extrabold uppercase tracking-[0.16em] text-crimson">Tata Kelola</span>
+            <h2 class="mt-2 font-serif-display text-3xl font-semibold text-ink sm:text-4xl">Struktur organisasi.</h2>
+          </div>
+          <p class="max-w-md text-xs leading-relaxed text-slateMuted">Susunan umum organisasi Universitas Gunung Anyar.</p>
+        </div>
+
+        <div class="mt-12 org-flowchart" aria-label="Bagan struktur organisasi Universitas Gunung Anyar" data-reveal>
+          <div class="org-box org-top">Yayasan atau Badan Penyelenggara</div>
+          <div class="org-connector" aria-hidden="true"></div>
+          <div class="org-box org-rektor">Rektor</div>
+          <div class="org-connector org-connector-branches" aria-hidden="true"></div>
+          <div class="org-branches">
+            <section class="org-column">
+              <div class="org-box org-lead">Wakil Rektor Bidang Akademik dan Kemahasiswaan</div>
+              <div class="org-subunits">
+                <div class="org-box org-faculty"><strong>Fakultas</strong><span>Dekan</span><span>Wakil Dekan</span><span>Program Studi</span></div>
+                <div class="org-box">Biro Akademik dan Kemahasiswaan</div>
+              </div>
+            </section>
+            <section class="org-column">
+              <div class="org-box org-lead">Wakil Rektor Bidang Umum, Keuangan, dan Sumber Daya</div>
+              <div class="org-subunits">
+                <div class="org-box">Biro Administrasi dan Keuangan</div>
+                <div class="org-box">Unit Penunjang: perpustakaan, teknologi informasi, dan layanan kampus</div>
+              </div>
+            </section>
+            <section class="org-column">
+              <div class="org-box org-lead">Wakil Rektor Bidang Riset, Inovasi, dan Kerja Sama</div>
+              <div class="org-subunits">
+                <div class="org-box">Lembaga Penelitian dan Pengabdian kepada Masyarakat</div>
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lokasi Kampus -->
+    <section id="lokasi-kampus" class="bg-white py-20">
+      <div class="mx-auto max-w-7xl px-6">
+        <div class="flex flex-col justify-between gap-4 md:flex-row md:items-end" data-reveal>
+          <div>
+            <span class="text-[11px] font-extrabold uppercase tracking-[0.16em] text-crimson">Lokasi Kampus</span>
+            <h2 class="mt-2 font-serif-display text-3xl font-semibold text-ink sm:text-4xl">Alamat dan peta lokasi.</h2>
+          </div>
+          <p class="max-w-md text-xs leading-relaxed text-slateMuted">Kunjungi Universitas Gunung Anyar di kawasan Gunung Anyar, Surabaya.</p>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 overflow-hidden rounded-md border border-slate-200 shadow-sm lg:grid-cols-12" data-reveal>
+          <div class="flex flex-col justify-center bg-navy p-8 text-white lg:col-span-5 lg:p-10">
+            <span class="text-[10px] font-bold uppercase tracking-[0.18em] text-blue-200">Alamat Resmi</span>
+            <h3 class="mt-3 font-serif-display text-2xl font-semibold">Universitas Gunung Anyar</h3>
+            <p class="mt-3 text-sm leading-relaxed text-slate-300">
+              Jl. Raya Gunung Anyar, Surabaya<br>
+              Jawa Timur 60294
+            </p>
+            <div class="mt-7 flex flex-wrap gap-3">
+              <a href="https://www.google.com/maps/search/?api=1&query=Jl.+Raya+Gunung+Anyar%2C+Surabaya%2C+Jawa+Timur+60294" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center gap-2 rounded bg-crimson px-5 py-3 text-xs font-bold uppercase tracking-wider text-white hover:bg-crimsonDark transition-colors">
+                Buka di Google Maps →
+              </a>
+              <a href="kunjungan-kampus.html" class="inline-flex items-center gap-2 rounded bg-white px-5 py-3 text-xs font-bold uppercase tracking-wider text-navy hover:bg-ice transition-colors">
+                Atur Kunjungan
+              </a>
+            </div>
+          </div>
+          <div class="min-h-[340px] bg-ice lg:col-span-7">
+            <iframe title="Peta lokasi Universitas Gunung Anyar di Surabaya"
+                    src="https://www.google.com/maps?q=Jl.+Raya+Gunung+Anyar,+Surabaya,+Jawa+Timur+60294&output=embed"
+                    loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen
+                    class="block h-full min-h-[340px] w-full border-0"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kanal Kontak Resmi + Formulir Kontak -->
+    <section id="kontak" class="bg-ice py-20">
+      <div class="mx-auto max-w-5xl px-6">
+        <div class="text-center" data-reveal>
+          <span class="text-[11px] font-extrabold uppercase tracking-[0.16em] text-crimson">Hubungi Kami</span>
+          <h2 class="mt-2 font-serif-display text-3xl font-semibold text-ink sm:text-4xl">Kanal Kontak Resmi</h2>
+          <p class="mt-2 text-xs text-slateMuted">Gunakan kanal resmi berikut untuk menghubungi Universitas Gunung Anyar.</p>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2" data-reveal>
+          <article class="rounded-md border border-slate-200 border-t-4 border-t-crimson bg-white p-7 shadow-sm">
+            <span class="text-[10px] font-extrabold uppercase tracking-[0.16em] text-crimson">Telepon</span>
+            <h3 class="mt-2 font-serif-display text-2xl font-semibold text-ink">Hubungi kami</h3>
+            <p class="mt-2"><a href="tel:+6281234567890" class="text-sm font-bold text-royal hover:underline">+62 812-3456-7890</a></p>
+          </article>
+          <article class="rounded-md border border-slate-200 border-t-4 border-t-royal bg-white p-7 shadow-sm">
+            <span class="text-[10px] font-extrabold uppercase tracking-[0.16em] text-royal">Email</span>
+            <h3 class="mt-2 font-serif-display text-2xl font-semibold text-ink">Kirim email</h3>
+            <p class="mt-2"><a href="mailto:humas@uga.ac.id" class="text-sm font-bold text-royal hover:underline">humas@uga.ac.id</a></p>
+          </article>
+        </div>
+
+        <div id="formulir-kontak" class="mt-14" data-reveal>
+          <div class="text-center">
+            <span class="text-[11px] font-extrabold uppercase tracking-[0.16em] text-crimson">Kirim Pesan</span>
+            <h2 class="mt-2 font-serif-display text-3xl font-semibold text-ink">Formulir Kontak</h2>
+            <p class="mt-2 text-xs text-slateMuted">Isi formulir berikut. Pesan akan disiapkan melalui aplikasi email Anda.</p>
+          </div>
+
+          <form class="mt-8 grid grid-cols-1 gap-5 rounded-md border border-slate-200 border-t-4 border-t-navy bg-white p-8 shadow-sm md:grid-cols-2" id="contact-form">
+            <label class="grid gap-2 text-xs font-bold text-ink">
+              Nama *
+              <input type="text" name="nama" autocomplete="name" required
+                     class="w-full rounded border border-slate-300 bg-ice/40 px-3.5 py-2.5 text-sm font-normal text-ink focus:border-royal focus:bg-white focus:outline-none focus:ring-2 focus:ring-royal/20">
+            </label>
+            <label class="grid gap-2 text-xs font-bold text-ink">
+              Email *
+              <input type="email" name="email" autocomplete="email" required
+                     class="w-full rounded border border-slate-300 bg-ice/40 px-3.5 py-2.5 text-sm font-normal text-ink focus:border-royal focus:bg-white focus:outline-none focus:ring-2 focus:ring-royal/20">
+            </label>
+            <label class="grid gap-2 text-xs font-bold text-ink md:col-span-2">
+              Subjek *
+              <input type="text" name="subjek" required
+                     class="w-full rounded border border-slate-300 bg-ice/40 px-3.5 py-2.5 text-sm font-normal text-ink focus:border-royal focus:bg-white focus:outline-none focus:ring-2 focus:ring-royal/20">
+            </label>
+            <label class="grid gap-2 text-xs font-bold text-ink md:col-span-2">
+              Pesan *
+              <textarea name="pesan" rows="5" required
+                        class="w-full rounded border border-slate-300 bg-ice/40 px-3.5 py-2.5 text-sm font-normal text-ink focus:border-royal focus:bg-white focus:outline-none focus:ring-2 focus:ring-royal/20"></textarea>
+            </label>
+            <div class="md:col-span-2">
+              <button type="submit" class="inline-flex items-center gap-2 rounded bg-crimson px-6 py-3 text-xs font-bold uppercase tracking-wider text-white hover:bg-crimsonDark transition-colors">
+                Kirim Pesan →
+              </button>
+              <p class="mt-3 text-xs text-royal" id="contact-form-status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Two-Tier Blue Footer -->
+  <footer>
+    <div class="bg-royal py-12 text-white">
+      <div class="mx-auto grid max-w-7xl grid-cols-2 gap-8 px-6 md:grid-cols-4">
+        <div>
+          <h3 class="text-xs font-extrabold uppercase tracking-widest text-blue-100">Tentang UGA</h3>
+          <ul class="mt-4 space-y-2.5 text-xs text-blue-100/90">
+            <li><a href="profil.html#sejarah" class="hover:text-white hover:underline">Sejarah Kampus</a></li>
+            <li><a href="profil.html#visi-misi" class="hover:text-white hover:underline">Visi &amp; Misi</a></li>
+            <li><a href="profil.html#nilai-utama" class="hover:text-white hover:underline">Nilai Utama</a></li>
+            <li><a href="profil.html#struktur-organisasi" class="hover:text-white hover:underline">Struktur Organisasi</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-xs font-extrabold uppercase tracking-widest text-blue-100">Akademik</h3>
+          <ul class="mt-4 space-y-2.5 text-xs text-blue-100/90">
+            <li><a href="fakultas.html" class="hover:text-white hover:underline">6 Fakultas UGA</a></li>
+            <li><a href="fakultas.html#daftar-fakultas" class="hover:text-white hover:underline">Program Sarjana (S1)</a></li>
+            <li><a href="fakultas.html#magister" class="hover:text-white hover:underline">Program Magister (S2)</a></li>
+            <li><a href="berita.html" class="hover:text-white hover:underline">Riset &amp; Prestasi</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-xs font-extrabold uppercase tracking-widest text-blue-100">Fasilitas</h3>
+          <ul class="mt-4 space-y-2.5 text-xs text-blue-100/90">
+            <li><a href="detail-fasilitas.html?f=perpustakaan" class="hover:text-white hover:underline">Perpustakaan 24/7</a></li>
+            <li><a href="detail-fasilitas.html?f=laboratorium" class="hover:text-white hover:underline">Laboratorium Terpadu</a></li>
+            <li><a href="detail-fasilitas.html?f=innovation-hub" class="hover:text-white hover:underline">Innovation Hub</a></li>
+            <li><a href="fasilitas.html" class="hover:text-white hover:underline">Semua 12 Fasilitas</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-xs font-extrabold uppercase tracking-widest text-blue-100">Penerimaan</h3>
+          <ul class="mt-4 space-y-2.5 text-xs text-blue-100/90">
+            <li><a href="pmb.html" class="hover:text-white hover:underline">Info PMB 2027/2028</a></li>
+            <li><a href="pmb.html#formulir" class="hover:text-white hover:underline">Formulir Pendaftaran</a></li>
+            <li><a href="kunjungan-kampus.html" class="hover:text-white hover:underline">Kunjungan Kampus</a></li>
+            <li><a href="profil.html#kontak" class="hover:text-white hover:underline">Hubungi Humas</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="bg-navy py-14 text-white">
+      <div class="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-6 md:grid-cols-12">
+        <div class="md:col-span-5">
+          <a href="index.html" class="inline-flex items-center gap-3">
+            <img src="logo-uga.png" alt="Logo Universitas Gunung Anyar" class="h-12 w-12 rounded-full object-cover ring-2 ring-white/20">
+            <div>
+              <span class="block font-serif-display text-lg font-semibold">Universitas Gunung Anyar</span>
+              <span class="block text-xs text-blue-200">Excellence in Learning Innovation</span>
+            </div>
+          </a>
+          <p class="mt-4 max-w-sm text-xs leading-relaxed text-slate-300">
+            Ruang belajar inklusif di Surabaya yang menghubungkan ilmu pengetahuan, inovasi teknologi, dan pengabdian masyarakat.
+          </p>
+        </div>
+        <div class="md:col-span-3 text-xs">
+          <h4 class="font-bold uppercase tracking-wider text-blue-200">Kontak Kampus</h4>
+          <p class="mt-3 leading-relaxed text-slate-300">
+            Jl. Raya Gunung Anyar, Surabaya<br>
+            Jawa Timur 60294
+          </p>
+          <p class="mt-3 text-slate-300">
+            Telp: <a href="tel:+6281234567890" class="text-white hover:underline">+62 812-3456-7890</a><br>
+            Email: <a href="mailto:humas@uga.ac.id" class="text-white hover:underline">humas@uga.ac.id</a>
+          </p>
+        </div>
+        <div class="md:col-span-4">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-blue-200">Info &amp; Kabar PMB</h4>
+          <p class="mt-2 text-xs text-slate-300">Masukkan email untuk menerima informasi jadwal pendaftaran mahasiswa baru UGA.</p>
+          <form id="footer-newsletter-form" class="mt-4 flex flex-col gap-2.5 sm:flex-row">
+            <label for="newsletter-email" class="sr-only">Alamat email</label>
+            <input id="newsletter-email" type="email" required placeholder="nama@email.com" class="w-full rounded bg-white px-3.5 py-2.5 text-xs text-ink placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-crimson">
+            <button type="submit" class="shrink-0 rounded bg-crimson px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-white hover:bg-crimsonDark transition-colors">Langganan</button>
+          </form>
+          <p id="newsletter-status" class="mt-2 text-[11px] text-blue-200" aria-live="polite"></p>
+        </div>
+      </div>
+      <div class="mx-auto mt-10 flex max-w-7xl flex-col items-center justify-between gap-4 border-t border-white/10 px-6 pt-6 text-[11px] text-slate-400 sm:flex-row">
+        <span>© 2026 Universitas Gunung Anyar. Belajar. Bertumbuh. Berdampak.</span>
+        <div class="flex items-center gap-5">
+          <a href="profil.html#kontak" class="hover:text-white">Kontak</a>
+          <a href="berita.html" class="hover:text-white">Berita</a>
+          <a href="pmb.html" class="hover:text-white">PMB</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button id="back-to-top" type="button" aria-label="Kembali ke atas"
+          class="pointer-events-none fixed bottom-6 right-6 z-40 inline-flex h-11 w-11 translate-y-4 items-center justify-center rounded-full bg-crimson text-white opacity-0 shadow-lg transition-all duration-300 hover:bg-crimsonDark focus:outline-none focus:ring-2 focus:ring-navy">
+    <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m18 15-6-6-6 6"/></svg>
+  </button>
+
   <script>
     document.getElementById('contact-form').addEventListener('submit', function (event) {
       event.preventDefault();
@@ -147,36 +517,6 @@
       document.getElementById('contact-form-status').textContent = 'Aplikasi email akan dibuka untuk mengirim pesan Anda.';
       window.location.href = 'mailto:humas@uga.ac.id?subject=' + subject + '&body=' + body;
     });
-  </script></main><footer><a class="brand" href="index.html"><img src="logo-uga.png" alt="Logo Universitas Gunung Anyar"></a><span>Belajar. Bertumbuh. Berdampak.</span><a href="profil.html">Kontak</a><small>© 2026 Universitas Gunung Anyar</small></footer></body></html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+  </script>
+</body>
+</html>

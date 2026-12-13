@@ -4,434 +4,720 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="Fasilitas Universitas Gunung Anyar: perpustakaan, laboratorium, student commons, pusat olahraga, taman kampus, klinik, masjid, auditorium, kantin, asrama, innovation hub, dan studio seni.">
-  <title>Fasilitas — UGA</title>
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="fasilitas.css">
-  <script defer src="script.js"></script>
-  <link rel="stylesheet" href="blue-theme.css">
+  <title>Fasilitas — Universitas Gunung Anyar</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: '#0B2A5B',
+            royal: '#0F62A4',
+            crimson: '#C9182B',
+            crimsonDark: '#A31222',
+            ice: '#F3F6FA',
+            ink: '#10203A',
+            slateMuted: '#5A6B82'
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            serif: ['"Playfair Display"', 'Georgia', 'serif']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="home.css">
+  <script defer src="home.js"></script>
 </head>
-<body>
-  <header>
-    <a class="brand" href="index.html"><img src="logo-uga.png" alt="Logo Universitas Gunung Anyar"></a>
-    <button class="menu" aria-label="Buka menu" aria-expanded="false">Menu</button>
-    <nav aria-label="Navigasi utama">
-      <a href="index.html">Beranda</a>
-      <a href="fakultas.html">Fakultas dan Program Studi</a>
-      <a href="fasilitas.html">Fasilitas</a>
-      <a href="berita.html">Berita</a>
-      <a href="pmb.html">PMB</a>
-      <a href="profil.html">Profil dan Kontak</a>
-    </nav>
-    <a class="cta" href="pmb.html">Daftar sekarang</a>
+<body class="bg-white text-ink antialiased selection:bg-crimson selection:text-white">
+
+  <!-- Top Utility Bar -->
+  <div class="hidden md:block border-b border-slate-200 bg-white text-xs text-slateMuted">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-2">
+      <div class="flex items-center gap-6">
+        <a href="mailto:humas@uga.ac.id" class="inline-flex items-center gap-1.5 hover:text-navy transition-colors">
+          <svg class="h-3.5 w-3.5 text-crimson" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          humas@uga.ac.id
+        </a>
+        <a href="tel:+6281273649051" class="inline-flex items-center gap-1.5 hover:text-navy transition-colors">
+          <svg class="h-3.5 w-3.5 text-crimson" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          +62 812-7364-9051
+        </a>
+        <span class="inline-flex items-center gap-1.5">
+          <svg class="h-3.5 w-3.5 text-royal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          Jl. Raya Gunung Anyar, Surabaya
+        </span>
+      </div>
+      <div class="flex items-center gap-5 font-medium">
+        <a href="kunjungan-kampus.html" class="hover:text-navy transition-colors">Kunjungan Kampus</a>
+        <a href="profil.html#lokasi-kampus" class="hover:text-navy transition-colors">Peta Kampus</a>
+        <a href="pmb.html" class="text-crimson font-semibold hover:text-crimsonDark transition-colors">PMB 2027/2028</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Sticky Header -->
+  <header id="site-header" class="sticky top-0 z-40 border-b border-slate-200/80 bg-white/95 backdrop-blur transition-shadow duration-300">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-3.5">
+      <a href="index.html" class="flex items-center gap-3 group">
+        <img src="logo-uga.png" alt="Logo Universitas Gunung Anyar" class="h-11 w-11 rounded-full object-cover ring-1 ring-slate-200 transition-transform duration-300 group-hover:scale-105">
+        <div class="leading-tight">
+          <span class="block text-sm font-extrabold tracking-tight text-navy">Universitas Gunung Anyar</span>
+          <span class="block text-[10px] font-semibold uppercase tracking-widest text-royal">Est. 2020 · Surabaya</span>
+        </div>
+      </a>
+
+      <nav id="desktop-nav" class="hidden lg:flex items-center gap-7 text-sm font-semibold text-ink" aria-label="Navigasi utama">
+        <a href="index.html" class="hover:text-royal transition-colors">Beranda</a>
+        <a href="fakultas.html" class="hover:text-royal transition-colors">Fakultas &amp; Prodi</a>
+        <a href="fasilitas.html" class="text-crimson transition-colors" aria-current="page">Fasilitas</a>
+        <a href="berita.html" class="hover:text-royal transition-colors">Berita</a>
+        <a href="pmb.html" class="hover:text-royal transition-colors">PMB</a>
+        <a href="kunjungan-kampus.html" class="hover:text-royal transition-colors">Kunjungan</a>
+        <a href="profil.html" class="hover:text-royal transition-colors">Profil &amp; Kontak</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="pmb.html" class="hidden sm:inline-flex items-center gap-2 rounded bg-crimson px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-white shadow-sm hover:bg-crimsonDark transition-colors">
+          Daftar Sekarang
+          <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+        <button id="mobile-menu-btn" type="button" class="lg:hidden inline-flex h-10 w-10 items-center justify-center rounded border border-slate-200 text-navy hover:bg-ice transition-colors" aria-label="Buka menu navigasi" aria-expanded="false">
+          <svg id="menu-icon-open" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          <svg id="menu-icon-close" class="hidden h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-nav" class="hidden lg:hidden border-t border-slate-200 bg-white px-6 py-4 shadow-lg">
+      <nav class="flex flex-col gap-3 text-sm font-semibold text-ink" aria-label="Navigasi seluler">
+        <a href="index.html" class="py-1 hover:text-royal">Beranda</a>
+        <a href="fakultas.html" class="py-1 hover:text-royal">Fakultas &amp; Program Studi</a>
+        <a href="fasilitas.html" class="text-crimson py-1">Fasilitas</a>
+        <a href="berita.html" class="py-1 hover:text-royal">Berita</a>
+        <a href="pmb.html" class="py-1 hover:text-royal">Penerimaan Mahasiswa Baru</a>
+        <a href="kunjungan-kampus.html" class="py-1 hover:text-royal">Kunjungan Kampus</a>
+        <a href="profil.html" class="py-1 hover:text-royal">Profil &amp; Kontak</a>
+        <a href="pmb.html" class="mt-2 inline-flex justify-center rounded bg-crimson px-4 py-2.5 text-xs font-bold uppercase tracking-wider text-white">Daftar Sekarang</a>
+      </nav>
+    </div>
   </header>
 
   <main>
-    <section class="pagehero facility-hero">
-      <small class="eyebrow">KEHIDUPAN KAMPUS | RUANG UNTUK BERTUMBUH</small>
-      <h1>Belajar bisa<br><i>terjadi di mana saja.</i></h1>
-      <p>Dari perpustakaan yang tenang hingga taman yang menghidupkan ide, setiap ruang di UGA dirancang agar belajar terasa lebih dekat.</p>
-      <div class="hero-actions">
-        <a class="button" href="#fasilitas-utama">Jelajahi fasilitas</a>
-        <a class="outline-button" href="#kunjungan">Rencanakan kunjungan</a>
-      </div>
-      <ul class="hero-facts">
-        <li><b>24/7</b><span>Akses koleksi digital</span></li>
-        <li><b>12</b><span>Fasilitas utama</span></li>
-        <li><b>1</b><span>Kampus terpadu</span></li>
-      </ul>
-    </section>
+    <!-- Hero -->
+    <section class="relative overflow-hidden bg-navy text-white">
+      <img src="fasilitas-perpustakaan.jpg" alt="Perpustakaan dan ruang baca Universitas Gunung Anyar" class="absolute inset-0 h-full w-full object-cover object-center opacity-30">
+      <div class="absolute inset-0 bg-gradient-to-r from-navy via-navy/90 to-royal/65"></div>
 
-    <section class="section facility-overview" id="fasilitas-utama">
-      <div class="section-title">
-        <div>
-          <small class="eyebrow">FASILITAS UTAMA</small>
-          <h2>Satu kampus,<br>banyak cara untuk tumbuh.</h2>
+      <div class="relative mx-auto max-w-7xl px-6 py-16 lg:py-24">
+        <div class="max-w-3xl" data-reveal="left">
+          <span class="inline-flex items-center rounded-sm bg-crimson px-3 py-1 text-[10px] font-extrabold uppercase tracking-[0.18em] text-white">
+            Kehidupan Kampus · Ruang Untuk Bertumbuh
+          </span>
+          <h1 class="mt-5 font-serif-display text-4xl font-semibold leading-tight sm:text-5xl">
+            Belajar bisa <span class="italic text-blue-200">terjadi di mana saja.</span>
+          </h1>
+          <p class="mt-4 max-w-2xl text-sm leading-relaxed text-slate-200 sm:text-base">
+            Dari perpustakaan yang tenang hingga taman yang menghidupkan ide, setiap ruang di UGA dirancang agar belajar terasa lebih dekat.
+          </p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="#fasilitas-utama" class="inline-flex items-center gap-2 rounded bg-crimson px-6 py-3 text-xs font-bold uppercase tracking-wider text-white hover:bg-crimsonDark transition-colors">
+              Jelajahi Fasilitas
+            </a>
+            <a href="#kunjungan" class="inline-flex items-center gap-2 rounded bg-white px-6 py-3 text-xs font-bold uppercase tracking-wider text-navy hover:bg-ice transition-colors">
+              Rencanakan Kunjungan
+            </a>
+          </div>
+
+          <ul class="mt-10 grid max-w-xl grid-cols-3 gap-6 border-t border-white/15 pt-6">
+            <li>
+              <b class="block font-serif-display text-2xl font-bold text-white sm:text-3xl">24/7</b>
+              <span class="mt-1 block text-[11px] text-blue-200">Akses koleksi digital</span>
+            </li>
+            <li>
+              <b class="block font-serif-display text-2xl font-bold text-white sm:text-3xl" data-count="12">12</b>
+              <span class="mt-1 block text-[11px] text-blue-200">Fasilitas utama</span>
+            </li>
+            <li>
+              <b class="block font-serif-display text-2xl font-bold text-white sm:text-3xl" data-count="1">1</b>
+              <span class="mt-1 block text-[11px] text-blue-200">Kampus terpadu</span>
+            </li>
+          </ul>
         </div>
-        <p>Dua belas ruang utama yang menopang perkuliahan, kerja kelompok, kesehatan, dan kehidupan komunitas di UGA.</p>
-      </div>
-
-      <div class="cards facility-cards">
-        <article>
-          <a class="facility-card-link" href="detail-fasilitas.html?f=perpustakaan" aria-label="Lihat detail Perpustakaan dan ruang baca">
-          <div class="facility">
-            <img src="fasilitas-perpustakaan.jpg" alt="Ruang baca perpustakaan dua lantai dengan meja belajar dan komputer" loading="lazy" decoding="async">
-            <span class="facility-no">01</span>
-            <div>
-              <small class="facility-label">AKADEMIK</small>
-              <b>Ruang tenang<br>untuk ide besar.</b>
-            </div>
-            <span class="image-credit">Pexels</span>
-          </div>
-          <h3>Perpustakaan dan ruang baca</h3>
-          <p>Koleksi cetak dan digital, ruang diskusi, serta sudut baca yang nyaman untuk belajar sendiri atau bersama.</p>
-          <ul class="facility-tags">
-            <li>Koleksi digital</li><li>Ruang diskusi</li><li>Akses digital</li>
-          </ul>
-          </a>
-        </article>
-
-        <article>
-          <a class="facility-card-link" href="detail-fasilitas.html?f=laboratorium" aria-label="Lihat detail Laboratorium terpadu">
-          <div class="facility">
-            <img src="fasilitas-laboratorium.jpg" alt="Ruangan laboratorium dengan meja dan peralatan penelitian" loading="lazy" decoding="async">
-            <span class="facility-no">02</span>
-            <div>
-              <small class="facility-label">AKADEMIK</small>
-              <b>Coba. Rangkai.<br>Temukan.</b>
-            </div>
-            <span class="image-credit">Pexels</span>
-          </div>
-          <h3>Laboratorium terpadu</h3>
-          <p>Laboratorium sains, komputasi, bahasa, dan studio kreatif untuk belajar langsung melalui praktik.</p>
-          <ul class="facility-tags">
-            <li>Laboratorium sains</li><li>Komputasi</li><li>Studio kreatif</li>
-          </ul>
-          </a>
-        </article>
-
-        <article>
-          <a class="facility-card-link" href="detail-fasilitas.html?f=student-commons" aria-label="Lihat detail Student commons">
-          <div class="facility">
-            <img src="fasilitas-student-commons.jpg" alt="Mahasiswa belajar dan berkumpul di lounge student commons kampus" loading="lazy" decoding="async">
-            <span class="facility-no">03</span>
-            <div>
-              <small class="facility-label">KOMUNITAS</small>
-              <b>Bertemu ide,<br>bertemu teman.</b>
-            </div>
-            <span class="image-credit">Pexels</span>
-          </div>
-          <h3>Student commons</h3>
-          <p>Area berkumpul untuk organisasi, acara, dan kerja kelompok di sela-sela jadwal kuliah.</p>
-          <ul class="facility-tags">
-            <li>Organisasi</li><li>Kerja kelompok</li><li>Acara kampus</li>
-          </ul>
-          </a>
-        </article>
-
-        <article>
-          <a class="facility-card-link" href="detail-fasilitas.html?f=pusat-olahraga" aria-label="Lihat detail Pusat olahraga">
-          <div class="facility">
-            <img src="fasilitas-olahraga.jpg" alt="Bola futsal di lapangan indoor pusat olahraga" loading="lazy" decoding="async">
-            <span class="facility-no">04</span>
-            <div>
-              <small class="facility-label">KESEHATAN</small>
-              <b>Seimbang<br>setiap hari.</b>
-            </div>
-            <span class="image-credit">Pexels</span>
-          </div>
-          <h3>Pusat olahraga</h3>
-          <p>Lapangan futsal dalam ruangan, area kebugaran, dan kelas olahraga untuk menjaga energi tetap seimbang.</p>
-          <ul class="facility-tags">
-            <li>GOR futsal</li><li>Area kebugaran</li><li>Kelas olahraga</li>
-          </ul>
-          </a>
-        </article>
-
-        <article>
-          <a class="facility-card-link" href="detail-fasilitas.html?f=taman-kampus" aria-label="Lihat detail Taman kampus">
-          <div class="facility">
-            <img src="fasilitas-taman.jpg" alt="Gedung kampus di tepi danau dengan pepohonan palem" loading="lazy" decoding="async">
-            <span class="facility-no">05</span>
-            <div>
-              <small class="facility-label">KESEJAHTERAAN</small>
-              <b>Jeda sejenak,<br>isi ulang energi.</b>
-            </div>
-            <span class="image-credit">Pexels</span>
-          </div>
-          <h3>Taman kampus</h3>
-          <p>Ruang terbuka hijau dengan pemandangan danau, jalur pejalan kaki, dan amphitheater untuk beristirahat.</p>
-          <ul class="facility-tags">
-            <li>Danau kampus</li><li>Jalur pejalan kaki</li><li>Amphitheater</li>
-          </ul>
-          </a>
-        </article>
-
-        <article>
-          <a class="facility-card-link" href="detail-fasilitas.html?f=klinik" aria-label="Lihat detail Klinik dan layanan mahasiswa">
-          <div class="facility">
-            <img src="fasilitas-klinik.jpg" alt="Ruang pemeriksaan klinik kampus" loading="lazy" decoding="async">
-            <span class="facility-no">06</span>
-            <div>
-              <small class="facility-label">DUKUNGAN</small>
-              <b>Kampus yang<br>peduli.</b>
-            </div>
-            <span class="image-credit">Pexels</span>
-          </div>
-          <h3>Klinik dan layanan mahasiswa</h3>
-          <p>Ruang UKS untuk pemeriksaan dasar, konseling, bimbingan karier, dan layanan inklusi bagi mahasiswa.</p>
-          <ul class="facility-tags">
-            <li>Ruang UKS</li><li>Konseling</li><li>Bimbingan karier</li>
-          </ul>
-          </a>
-        </article>
-
-        <article>
-          <a class="facility-card-link" href="detail-fasilitas.html?f=masjid" aria-label="Lihat detail Masjid dan ruang ibadah">
-          <div class="facility">
-            <img src="fasilitas-masjid.jpg" alt="Interior masjid kampus dengan cahaya alami" loading="lazy" decoding="async">
-            <span class="facility-no">07</span>
-            <div>
-              <small class="facility-label">IBADAH</small>
-              <b>Ruang untuk<br>hening dan dekat.</b>
-            </div>
-            <span class="image-credit">Pexels</span>
-          </div>
-          <h3>Masjid dan ruang ibadah</h3>
-          <p>Ruang ibadah yang tenang untuk salat, kajian, dan jeda sejenak di tengah kegiatan kampus.</p>
-          <ul class="facility-tags">
-            <li>Salat berjamaah</li><li>Ruang wudu</li><li>Kajian</li>
-          </ul>
-          </a>
-        </article>
-
-        <article>
-          <a class="facility-card-link" href="detail-fasilitas.html?f=auditorium" aria-label="Lihat detail Auditorium kampus">
-          <div class="facility">
-            <img src="fasilitas-auditorium.jpg" alt="Deretan kursi auditorium menghadap panggung" loading="lazy" decoding="async">
-            <span class="facility-no">08</span>
-            <div>
-              <small class="facility-label">ACARA</small>
-              <b>Berkumpul, belajar,<br>merayakan.</b>
-            </div>
-            <span class="image-credit">Pexels</span>
-          </div>
-          <h3>Auditorium kampus</h3>
-          <p>Aula besar untuk kuliah umum, seminar, pertunjukan, dan acara bersama keluarga besar UGA.</p>
-          <ul class="facility-tags">
-            <li>Seminar</li><li>Pertunjukan</li><li>Wisuda</li>
-          </ul>
-          </a>
-        </article>
-
-        <article>
-          <a class="facility-card-link" href="detail-fasilitas.html?f=kantin" aria-label="Lihat detail Kantin kampus">
-          <div class="facility">
-            <img src="fasilitas-kantin.jpg" alt="Area kantin kampus dengan meja dan tempat makan" loading="lazy" decoding="async">
-            <span class="facility-no">09</span>
-            <div>
-              <small class="facility-label">KESEJAHTERAAN</small>
-              <b>Isi energi,<br>lanjutkan hari.</b>
-            </div>
-            <span class="image-credit">Pexels</span>
-          </div>
-          <h3>Kantin kampus</h3>
-          <p>Pilihan makanan terjangkau dan area makan bersama di jantung kampus.</p>
-          <ul class="facility-tags">
-            <li>Makanan sehat</li><li>Area makan</li><li>Halal</li>
-          </ul>
-          </a>
-        </article>
-
-        <article>
-          <a class="facility-card-link" href="detail-fasilitas.html?f=asrama" aria-label="Lihat detail Asrama mahasiswa">
-          <div class="facility">
-            <img src="fasilitas-asrama.jpg" alt="Kamar asrama dengan tempat tidur bertingkat" loading="lazy" decoding="async">
-            <span class="facility-no">10</span>
-            <div>
-              <small class="facility-label">HUNIAN</small>
-              <b>Rumah kedua<br>di kampus.</b>
-            </div>
-            <span class="image-credit">Pexels</span>
-          </div>
-          <h3>Asrama mahasiswa</h3>
-          <p>Hunian aman dan nyaman dengan akses mudah ke ruang belajar bersama dan area kampus.</p>
-          <ul class="facility-tags">
-            <li>Kamar bersama</li><li>Ruang belajar</li><li>Keamanan 24 jam</li>
-          </ul>
-          </a>
-        </article>
-
-        <article>
-          <a class="facility-card-link" href="detail-fasilitas.html?f=innovation-hub" aria-label="Lihat detail Innovation hub">
-          <div class="facility">
-            <img src="fasilitas-inovasi.jpg" alt="Ruang kolaborasi dengan meja kerja dan laptop" loading="lazy" decoding="async">
-            <span class="facility-no">11</span>
-            <div>
-              <small class="facility-label">INOVASI</small>
-              <b>Ubah ide<br>menjadi karya.</b>
-            </div>
-            <span class="image-credit">Pexels</span>
-          </div>
-          <h3>Innovation hub</h3>
-          <p>Ruang kolaborasi untuk proyek, startup mahasiswa, dan kerja lintas disiplin.</p>
-          <ul class="facility-tags">
-            <li>Coworking</li><li>Mentoring</li><li>Prototyping</li>
-          </ul>
-          </a>
-        </article>
-
-        <article>
-          <a class="facility-card-link" href="detail-fasilitas.html?f=studio-musik" aria-label="Lihat detail Studio seni dan musik">
-          <div class="facility">
-            <img src="fasilitas-musik.jpg" alt="Studio musik dengan mikrofon dan peralatan rekaman" loading="lazy" decoding="async">
-            <span class="facility-no">12</span>
-            <div>
-              <small class="facility-label">SENI</small>
-              <b>Temukan<br>suaramu.</b>
-            </div>
-            <span class="image-credit">Pexels</span>
-          </div>
-          <h3>Studio seni dan musik</h3>
-          <p>Ruang latihan musik, rekaman, dan berkarya untuk komunitas seni kampus.</p>
-          <ul class="facility-tags">
-            <li>Latihan musik</li><li>Rekaman</li><li>Pameran karya</li>
-          </ul>
-          </a>
-        </article>
-      </div>
-      <p class="photo-note">Foto fasilitas: Pexels. Gambar digunakan sebagai ilustrasi suasana fasilitas kampus.</p>
-    </section>
-
-    <section class="section facility-spotlight" aria-labelledby="spotlight-title">
-      <div class="section-title">
-        <div>
-          <h2 id="spotlight-title">Ruang yang mengikuti<br>caramu belajar.</h2>
-        </div>
-        <p>Beberapa fasilitas yang paling sering menjadi bagian dari keseharian mahasiswa UGA.</p>
-      </div>
-
-      <article class="feature">
-        <div class="facility">
-          <img src="fasilitas-masjid.jpg" alt="Interior masjid kampus dengan cahaya alami" loading="lazy" decoding="async">
-          <small>MASJID DAN RUANG IBADAH</small>
-          <b>Ruang untuk hening<br>di tengah hari.</b>
-          <a class="image-credit" href="https://www.pexels.com/photo/interior-of-mosque-13345417/" target="_blank" rel="noreferrer">Foto: Pexels</a>
-        </div>
-        <div>
-          <small class="eyebrow">IBADAH DAN REFLEKSI</small>
-          <h2>Jeda yang membuat hari lebih seimbang.</h2>
-          <p>Masjid kampus menjadi tempat untuk beribadah, merenung, dan bertemu teman di sela jadwal kuliah yang padat.</p>
-          <ul class="feature-list">
-            <li>Ruang salat berjamaah dan ruang wudu.</li>
-            <li>Kajian dan kegiatan keagamaan mahasiswa.</li>
-            <li>Area tenang untuk beristirahat sejenak.</li>
-          </ul>
-          <a href="detail-fasilitas.html?f=masjid">Lihat detail fasilitas</a>
-        </div>
-      </article>
-
-      <article class="feature alt">
-        <div class="facility">
-          <img src="fasilitas-auditorium.jpg" alt="Deretan kursi auditorium menghadap panggung" loading="lazy" decoding="async">
-          <small>AUDITORIUM KAMPUS</small>
-          <b>Panggung untuk<br>gagasan dan perayaan.</b>
-          <a class="image-credit" href="https://www.pexels.com/photo/seats-in-an-auditorium-18650746/" target="_blank" rel="noreferrer">Foto: Pexels</a>
-        </div>
-        <div>
-          <small class="eyebrow">BERKUMPUL DAN BERBAGI</small>
-          <h2>Tempat cerita besar dimulai.</h2>
-          <p>Auditorium menjadi ruang untuk kuliah umum, seminar, pertunjukan, dan momen kebersamaan keluarga besar UGA.</p>
-          <ul class="feature-list">
-            <li>Kuliah umum dan seminar nasional.</li>
-            <li>Pertunjukan seni dan kegiatan mahasiswa.</li>
-            <li>Wisuda serta acara resmi kampus.</li>
-          </ul>
-          <a href="detail-fasilitas.html?f=auditorium">Lihat detail fasilitas</a>
-        </div>
-      </article>
-
-      <article class="feature">
-        <div class="facility">
-          <img src="fasilitas-inovasi.jpg" alt="Ruang kolaborasi dengan meja kerja dan laptop" loading="lazy" decoding="async">
-          <small>INNOVATION HUB</small>
-          <b>Tempat ide tumbuh<br>menjadi karya.</b>
-          <a class="image-credit" href="https://www.pexels.com/photo/modern-coworking-space-with-diverse-team-working-39190565/" target="_blank" rel="noreferrer">Foto: Pexels</a>
-        </div>
-        <div>
-          <small class="eyebrow">KOLABORASI LINTAS DISIPLIN</small>
-          <h2>Ruang untuk mencoba dan membangun.</h2>
-          <p>Innovation hub mempertemukan mahasiswa, dosen, dan mitra untuk mengembangkan proyek serta gagasan baru.</p>
-          <ul class="feature-list">
-            <li>Meja kerja bersama untuk tim dan komunitas.</li>
-            <li>Pendampingan proyek dan startup mahasiswa.</li>
-            <li>Ruang prototyping dan presentasi karya.</li>
-          </ul>
-          <a href="detail-fasilitas.html?f=innovation-hub">Lihat detail fasilitas</a>
-        </div>
-      </article>
-    </section>
-
-    <section class="section facility-guide-section" id="panduan">
-      <div class="steps facility-guide">
-        <small class="eyebrow">PANDUAN SINGKAT</small>
-        <h2>Tiga langkah sebelum datang.</h2>
-        <p><b>01 — Tunjukkan KTM.</b> Kartu mahasiswa menjadi akses utama ke perpustakaan, laboratorium, dan pusat olahraga.</p>
-        <p><b>02 — Pesan ruang lebih dulu.</b> Ruang diskusi, studio, dan lapangan dapat dipesan melalui portal layanan kampus atau langsung kepada pengelola fasilitas.</p>
-        <p><b>03 — Jaga bersama.</b> Ikuti aturan penggunaan, jaga kebersihan, dan laporkan kerusakan melalui layanan mahasiswa.</p>
       </div>
     </section>
 
-    <section class="section facility-support-section">
-      <div class="section-title">
-        <div>
-          <small class="eyebrow">FASILITAS UNTUK SEMUA</small>
-          <h2>Nyaman untuk<br>setiap mahasiswa.</h2>
+    <!-- 12 Fasilitas Utama Grid -->
+    <section id="fasilitas-utama" class="bg-ice py-20 lg:py-24">
+      <div class="mx-auto max-w-7xl px-6">
+        <div class="flex flex-col justify-between gap-4 md:flex-row md:items-end" data-reveal>
+          <div>
+            <span class="text-[11px] font-extrabold uppercase tracking-[0.16em] text-crimson">Fasilitas Utama</span>
+            <h2 class="mt-2 font-serif-display text-3xl font-semibold text-ink sm:text-4xl">Satu kampus, banyak cara untuk tumbuh.</h2>
+          </div>
+          <p class="max-w-md text-xs leading-relaxed text-slateMuted">
+            Dua belas ruang utama yang menopang perkuliahan, kerja kelompok, kesehatan, dan kehidupan komunitas di UGA.
+          </p>
         </div>
-        <p>Layanan pendukung memastikan setiap orang dapat memakai fasilitas kampus dengan aman dan nyaman.</p>
-      </div>
-      <div class="facility-support">
-        <article>
-          <span class="support-no">01</span>
-          <h3>Aksesibilitas</h3>
-          <p>Rampa, lift, toilet inklusif, dan jalur pemandu tersedia di gedung utama.</p>
-        </article>
-        <article>
-          <span class="support-no">02</span>
-          <h3>Keamanan</h3>
-          <p>Penerangan, kamera pemantau, dan tim keamanan menjaga area kampus setiap hari.</p>
-        </article>
-        <article>
-          <span class="support-no">03</span>
-          <h3>Layanan digital</h3>
-          <p>Wifi kampus, portal pemesanan ruang, dan koleksi online dapat diakses dari mana saja.</p>
-        </article>
+
+        <div class="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <!-- 01 -->
+          <article class="group overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg" data-reveal>
+            <a href="detail-fasilitas.html?f=perpustakaan" aria-label="Lihat detail Perpustakaan dan ruang baca" class="flex h-full flex-col">
+              <div class="relative h-56 overflow-hidden bg-navy">
+                <img src="fasilitas-perpustakaan.jpg" alt="Ruang baca perpustakaan dua lantai dengan meja belajar dan komputer" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+                <div class="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/35 to-transparent"></div>
+                <span class="absolute left-4 top-4 rounded-sm bg-crimson px-2 py-0.5 text-[10px] font-bold tracking-widest text-white">01 · AKADEMIK</span>
+                <span class="absolute right-3 top-4 text-[10px] text-white/80">Pexels</span>
+                <b class="absolute bottom-4 left-4 right-4 font-serif-display text-lg italic leading-snug text-white">Ruang tenang untuk ide besar.</b>
+              </div>
+              <div class="flex flex-1 flex-col p-6">
+                <h3 class="font-serif-display text-xl font-semibold text-ink group-hover:text-royal transition-colors">Perpustakaan dan ruang baca</h3>
+                <p class="mt-2 text-xs leading-relaxed text-slateMuted">Koleksi cetak dan digital, ruang diskusi, serta sudut baca yang nyaman untuk belajar sendiri atau bersama.</p>
+                <ul class="mt-auto flex flex-wrap gap-1.5 border-t border-slate-100 pt-4 text-[10px] font-semibold text-royal">
+                  <li class="rounded bg-ice px-2.5 py-1">Koleksi digital</li>
+                  <li class="rounded bg-ice px-2.5 py-1">Ruang diskusi</li>
+                  <li class="rounded bg-ice px-2.5 py-1">Akses digital</li>
+                </ul>
+              </div>
+            </a>
+          </article>
+
+          <!-- 02 -->
+          <article class="group overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg" data-reveal>
+            <a href="detail-fasilitas.html?f=laboratorium" aria-label="Lihat detail Laboratorium terpadu" class="flex h-full flex-col">
+              <div class="relative h-56 overflow-hidden bg-navy">
+                <img src="fasilitas-laboratorium.jpg" alt="Ruangan laboratorium dengan meja dan peralatan penelitian" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+                <div class="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/35 to-transparent"></div>
+                <span class="absolute left-4 top-4 rounded-sm bg-royal px-2 py-0.5 text-[10px] font-bold tracking-widest text-white">02 · AKADEMIK</span>
+                <span class="absolute right-3 top-4 text-[10px] text-white/80">Pexels</span>
+                <b class="absolute bottom-4 left-4 right-4 font-serif-display text-lg italic leading-snug text-white">Coba. Rangkai. Temukan.</b>
+              </div>
+              <div class="flex flex-1 flex-col p-6">
+                <h3 class="font-serif-display text-xl font-semibold text-ink group-hover:text-royal transition-colors">Laboratorium terpadu</h3>
+                <p class="mt-2 text-xs leading-relaxed text-slateMuted">Laboratorium sains, komputasi, bahasa, dan studio kreatif untuk belajar langsung melalui praktik.</p>
+                <ul class="mt-auto flex flex-wrap gap-1.5 border-t border-slate-100 pt-4 text-[10px] font-semibold text-royal">
+                  <li class="rounded bg-ice px-2.5 py-1">Laboratorium sains</li>
+                  <li class="rounded bg-ice px-2.5 py-1">Komputasi</li>
+                  <li class="rounded bg-ice px-2.5 py-1">Studio kreatif</li>
+                </ul>
+              </div>
+            </a>
+          </article>
+
+          <!-- 03 -->
+          <article class="group overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg" data-reveal>
+            <a href="detail-fasilitas.html?f=student-commons" aria-label="Lihat detail Student commons" class="flex h-full flex-col">
+              <div class="relative h-56 overflow-hidden bg-navy">
+                <img src="fasilitas-student-commons.jpg" alt="Mahasiswa belajar dan berkumpul di lounge student commons kampus" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+                <div class="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/35 to-transparent"></div>
+                <span class="absolute left-4 top-4 rounded-sm bg-crimson px-2 py-0.5 text-[10px] font-bold tracking-widest text-white">03 · KOMUNITAS</span>
+                <span class="absolute right-3 top-4 text-[10px] text-white/80">Pexels</span>
+                <b class="absolute bottom-4 left-4 right-4 font-serif-display text-lg italic leading-snug text-white">Bertemu ide, bertemu teman.</b>
+              </div>
+              <div class="flex flex-1 flex-col p-6">
+                <h3 class="font-serif-display text-xl font-semibold text-ink group-hover:text-royal transition-colors">Student commons</h3>
+                <p class="mt-2 text-xs leading-relaxed text-slateMuted">Area berkumpul untuk organisasi, acara, dan kerja kelompok di sela-sela jadwal kuliah.</p>
+                <ul class="mt-auto flex flex-wrap gap-1.5 border-t border-slate-100 pt-4 text-[10px] font-semibold text-royal">
+                  <li class="rounded bg-ice px-2.5 py-1">Organisasi</li>
+                  <li class="rounded bg-ice px-2.5 py-1">Kerja kelompok</li>
+                  <li class="rounded bg-ice px-2.5 py-1">Acara kampus</li>
+                </ul>
+              </div>
+            </a>
+          </article>
+
+          <!-- 04 -->
+          <article class="group overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg" data-reveal>
+            <a href="detail-fasilitas.html?f=pusat-olahraga" aria-label="Lihat detail Pusat olahraga" class="flex h-full flex-col">
+              <div class="relative h-56 overflow-hidden bg-navy">
+                <img src="fasilitas-olahraga.jpg" alt="Bola futsal di lapangan indoor pusat olahraga" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+                <div class="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/35 to-transparent"></div>
+                <span class="absolute left-4 top-4 rounded-sm bg-royal px-2 py-0.5 text-[10px] font-bold tracking-widest text-white">04 · KESEHATAN</span>
+                <span class="absolute right-3 top-4 text-[10px] text-white/80">Pexels</span>
+                <b class="absolute bottom-4 left-4 right-4 font-serif-display text-lg italic leading-snug text-white">Seimbang setiap hari.</b>
+              </div>
+              <div class="flex flex-1 flex-col p-6">
+                <h3 class="font-serif-display text-xl font-semibold text-ink group-hover:text-royal transition-colors">Pusat olahraga</h3>
+                <p class="mt-2 text-xs leading-relaxed text-slateMuted">Lapangan futsal dalam ruangan, area kebugaran, dan kelas olahraga untuk menjaga energi tetap seimbang.</p>
+                <ul class="mt-auto flex flex-wrap gap-1.5 border-t border-slate-100 pt-4 text-[10px] font-semibold text-royal">
+                  <li class="rounded bg-ice px-2.5 py-1">GOR futsal</li>
+                  <li class="rounded bg-ice px-2.5 py-1">Area kebugaran</li>
+                  <li class="rounded bg-ice px-2.5 py-1">Kelas olahraga</li>
+                </ul>
+              </div>
+            </a>
+          </article>
+
+          <!-- 05 -->
+          <article class="group overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg" data-reveal>
+            <a href="detail-fasilitas.html?f=taman-kampus" aria-label="Lihat detail Taman kampus" class="flex h-full flex-col">
+              <div class="relative h-56 overflow-hidden bg-navy">
+                <img src="fasilitas-taman.jpg" alt="Gedung kampus di tepi danau dengan pepohonan palem" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+                <div class="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/35 to-transparent"></div>
+                <span class="absolute left-4 top-4 rounded-sm bg-crimson px-2 py-0.5 text-[10px] font-bold tracking-widest text-white">05 · KESEJAHTERAAN</span>
+                <span class="absolute right-3 top-4 text-[10px] text-white/80">Pexels</span>
+                <b class="absolute bottom-4 left-4 right-4 font-serif-display text-lg italic leading-snug text-white">Jeda sejenak, isi ulang energi.</b>
+              </div>
+              <div class="flex flex-1 flex-col p-6">
+                <h3 class="font-serif-display text-xl font-semibold text-ink group-hover:text-royal transition-colors">Taman kampus</h3>
+                <p class="mt-2 text-xs leading-relaxed text-slateMuted">Ruang terbuka hijau dengan pemandangan danau, jalur pejalan kaki, dan amphitheater untuk beristirahat.</p>
+                <ul class="mt-auto flex flex-wrap gap-1.5 border-t border-slate-100 pt-4 text-[10px] font-semibold text-royal">
+                  <li class="rounded bg-ice px-2.5 py-1">Danau kampus</li>
+                  <li class="rounded bg-ice px-2.5 py-1">Jalur pejalan kaki</li>
+                  <li class="rounded bg-ice px-2.5 py-1">Amphitheater</li>
+                </ul>
+              </div>
+            </a>
+          </article>
+
+          <!-- 06 -->
+          <article class="group overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg" data-reveal>
+            <a href="detail-fasilitas.html?f=klinik" aria-label="Lihat detail Klinik dan layanan mahasiswa" class="flex h-full flex-col">
+              <div class="relative h-56 overflow-hidden bg-navy">
+                <img src="fasilitas-klinik.jpg" alt="Ruang pemeriksaan klinik kampus" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+                <div class="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/35 to-transparent"></div>
+                <span class="absolute left-4 top-4 rounded-sm bg-royal px-2 py-0.5 text-[10px] font-bold tracking-widest text-white">06 · DUKUNGAN</span>
+                <span class="absolute right-3 top-4 text-[10px] text-white/80">Pexels</span>
+                <b class="absolute bottom-4 left-4 right-4 font-serif-display text-lg italic leading-snug text-white">Kampus yang peduli.</b>
+              </div>
+              <div class="flex flex-1 flex-col p-6">
+                <h3 class="font-serif-display text-xl font-semibold text-ink group-hover:text-royal transition-colors">Klinik dan layanan mahasiswa</h3>
+                <p class="mt-2 text-xs leading-relaxed text-slateMuted">Ruang UKS untuk pemeriksaan dasar, konseling, bimbingan karier, dan layanan inklusi bagi mahasiswa.</p>
+                <ul class="mt-auto flex flex-wrap gap-1.5 border-t border-slate-100 pt-4 text-[10px] font-semibold text-royal">
+                  <li class="rounded bg-ice px-2.5 py-1">Ruang UKS</li>
+                  <li class="rounded bg-ice px-2.5 py-1">Konseling</li>
+                  <li class="rounded bg-ice px-2.5 py-1">Bimbingan karier</li>
+                </ul>
+              </div>
+            </a>
+          </article>
+
+          <!-- 07 -->
+          <article class="group overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg" data-reveal>
+            <a href="detail-fasilitas.html?f=masjid" aria-label="Lihat detail Masjid dan ruang ibadah" class="flex h-full flex-col">
+              <div class="relative h-56 overflow-hidden bg-navy">
+                <img src="fasilitas-masjid.jpg" alt="Interior masjid kampus dengan cahaya alami" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+                <div class="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/35 to-transparent"></div>
+                <span class="absolute left-4 top-4 rounded-sm bg-crimson px-2 py-0.5 text-[10px] font-bold tracking-widest text-white">07 · IBADAH</span>
+                <span class="absolute right-3 top-4 text-[10px] text-white/80">Pexels</span>
+                <b class="absolute bottom-4 left-4 right-4 font-serif-display text-lg italic leading-snug text-white">Ruang untuk hening dan dekat.</b>
+              </div>
+              <div class="flex flex-1 flex-col p-6">
+                <h3 class="font-serif-display text-xl font-semibold text-ink group-hover:text-royal transition-colors">Masjid dan ruang ibadah</h3>
+                <p class="mt-2 text-xs leading-relaxed text-slateMuted">Ruang ibadah yang tenang untuk salat, kajian, dan jeda sejenak di tengah kegiatan kampus.</p>
+                <ul class="mt-auto flex flex-wrap gap-1.5 border-t border-slate-100 pt-4 text-[10px] font-semibold text-royal">
+                  <li class="rounded bg-ice px-2.5 py-1">Salat berjamaah</li>
+                  <li class="rounded bg-ice px-2.5 py-1">Ruang wudu</li>
+                  <li class="rounded bg-ice px-2.5 py-1">Kajian</li>
+                </ul>
+              </div>
+            </a>
+          </article>
+
+          <!-- 08 -->
+          <article class="group overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg" data-reveal>
+            <a href="detail-fasilitas.html?f=auditorium" aria-label="Lihat detail Auditorium kampus" class="flex h-full flex-col">
+              <div class="relative h-56 overflow-hidden bg-navy">
+                <img src="fasilitas-auditorium.jpg" alt="Deretan kursi auditorium menghadap panggung" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+                <div class="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/35 to-transparent"></div>
+                <span class="absolute left-4 top-4 rounded-sm bg-royal px-2 py-0.5 text-[10px] font-bold tracking-widest text-white">08 · ACARA</span>
+                <span class="absolute right-3 top-4 text-[10px] text-white/80">Pexels</span>
+                <b class="absolute bottom-4 left-4 right-4 font-serif-display text-lg italic leading-snug text-white">Berkumpul, belajar, merayakan.</b>
+              </div>
+              <div class="flex flex-1 flex-col p-6">
+                <h3 class="font-serif-display text-xl font-semibold text-ink group-hover:text-royal transition-colors">Auditorium kampus</h3>
+                <p class="mt-2 text-xs leading-relaxed text-slateMuted">Aula besar untuk kuliah umum, seminar, pertunjukan, dan acara bersama keluarga besar UGA.</p>
+                <ul class="mt-auto flex flex-wrap gap-1.5 border-t border-slate-100 pt-4 text-[10px] font-semibold text-royal">
+                  <li class="rounded bg-ice px-2.5 py-1">Seminar</li>
+                  <li class="rounded bg-ice px-2.5 py-1">Pertunjukan</li>
+                  <li class="rounded bg-ice px-2.5 py-1">Wisuda</li>
+                </ul>
+              </div>
+            </a>
+          </article>
+
+          <!-- 09 -->
+          <article class="group overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg" data-reveal>
+            <a href="detail-fasilitas.html?f=kantin" aria-label="Lihat detail Kantin kampus" class="flex h-full flex-col">
+              <div class="relative h-56 overflow-hidden bg-navy">
+                <img src="fasilitas-kantin.jpg" alt="Area kantin kampus dengan meja dan tempat makan" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+                <div class="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/35 to-transparent"></div>
+                <span class="absolute left-4 top-4 rounded-sm bg-crimson px-2 py-0.5 text-[10px] font-bold tracking-widest text-white">09 · KESEJAHTERAAN</span>
+                <span class="absolute right-3 top-4 text-[10px] text-white/80">Pexels</span>
+                <b class="absolute bottom-4 left-4 right-4 font-serif-display text-lg italic leading-snug text-white">Isi energi, lanjutkan hari.</b>
+              </div>
+              <div class="flex flex-1 flex-col p-6">
+                <h3 class="font-serif-display text-xl font-semibold text-ink group-hover:text-royal transition-colors">Kantin kampus</h3>
+                <p class="mt-2 text-xs leading-relaxed text-slateMuted">Pilihan makanan terjangkau dan area makan bersama di jantung kampus.</p>
+                <ul class="mt-auto flex flex-wrap gap-1.5 border-t border-slate-100 pt-4 text-[10px] font-semibold text-royal">
+                  <li class="rounded bg-ice px-2.5 py-1">Makanan sehat</li>
+                  <li class="rounded bg-ice px-2.5 py-1">Area makan</li>
+                  <li class="rounded bg-ice px-2.5 py-1">Halal</li>
+                </ul>
+              </div>
+            </a>
+          </article>
+
+          <!-- 10 -->
+          <article class="group overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg" data-reveal>
+            <a href="detail-fasilitas.html?f=asrama" aria-label="Lihat detail Asrama mahasiswa" class="flex h-full flex-col">
+              <div class="relative h-56 overflow-hidden bg-navy">
+                <img src="fasilitas-asrama.jpg" alt="Kamar asrama dengan tempat tidur bertingkat" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+                <div class="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/35 to-transparent"></div>
+                <span class="absolute left-4 top-4 rounded-sm bg-royal px-2 py-0.5 text-[10px] font-bold tracking-widest text-white">10 · HUNIAN</span>
+                <span class="absolute right-3 top-4 text-[10px] text-white/80">Pexels</span>
+                <b class="absolute bottom-4 left-4 right-4 font-serif-display text-lg italic leading-snug text-white">Rumah kedua di kampus.</b>
+              </div>
+              <div class="flex flex-1 flex-col p-6">
+                <h3 class="font-serif-display text-xl font-semibold text-ink group-hover:text-royal transition-colors">Asrama mahasiswa</h3>
+                <p class="mt-2 text-xs leading-relaxed text-slateMuted">Hunian aman dan nyaman dengan akses mudah ke ruang belajar bersama dan area kampus.</p>
+                <ul class="mt-auto flex flex-wrap gap-1.5 border-t border-slate-100 pt-4 text-[10px] font-semibold text-royal">
+                  <li class="rounded bg-ice px-2.5 py-1">Kamar bersama</li>
+                  <li class="rounded bg-ice px-2.5 py-1">Ruang belajar</li>
+                  <li class="rounded bg-ice px-2.5 py-1">Keamanan 24 jam</li>
+                </ul>
+              </div>
+            </a>
+          </article>
+
+          <!-- 11 -->
+          <article class="group overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg" data-reveal>
+            <a href="detail-fasilitas.html?f=innovation-hub" aria-label="Lihat detail Innovation hub" class="flex h-full flex-col">
+              <div class="relative h-56 overflow-hidden bg-navy">
+                <img src="fasilitas-inovasi.jpg" alt="Ruang kolaborasi dengan meja kerja dan laptop" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+                <div class="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/35 to-transparent"></div>
+                <span class="absolute left-4 top-4 rounded-sm bg-crimson px-2 py-0.5 text-[10px] font-bold tracking-widest text-white">11 · INOVASI</span>
+                <span class="absolute right-3 top-4 text-[10px] text-white/80">Pexels</span>
+                <b class="absolute bottom-4 left-4 right-4 font-serif-display text-lg italic leading-snug text-white">Ubah ide menjadi karya.</b>
+              </div>
+              <div class="flex flex-1 flex-col p-6">
+                <h3 class="font-serif-display text-xl font-semibold text-ink group-hover:text-royal transition-colors">Innovation hub</h3>
+                <p class="mt-2 text-xs leading-relaxed text-slateMuted">Ruang kolaborasi untuk proyek, startup mahasiswa, dan kerja lintas disiplin.</p>
+                <ul class="mt-auto flex flex-wrap gap-1.5 border-t border-slate-100 pt-4 text-[10px] font-semibold text-royal">
+                  <li class="rounded bg-ice px-2.5 py-1">Coworking</li>
+                  <li class="rounded bg-ice px-2.5 py-1">Mentoring</li>
+                  <li class="rounded bg-ice px-2.5 py-1">Prototyping</li>
+                </ul>
+              </div>
+            </a>
+          </article>
+
+          <!-- 12 -->
+          <article class="group overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg" data-reveal>
+            <a href="detail-fasilitas.html?f=studio-musik" aria-label="Lihat detail Studio seni dan musik" class="flex h-full flex-col">
+              <div class="relative h-56 overflow-hidden bg-navy">
+                <img src="fasilitas-musik.jpg" alt="Studio musik dengan mikrofon dan peralatan rekaman" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+                <div class="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/35 to-transparent"></div>
+                <span class="absolute left-4 top-4 rounded-sm bg-royal px-2 py-0.5 text-[10px] font-bold tracking-widest text-white">12 · SENI</span>
+                <span class="absolute right-3 top-4 text-[10px] text-white/80">Pexels</span>
+                <b class="absolute bottom-4 left-4 right-4 font-serif-display text-lg italic leading-snug text-white">Temukan suaramu.</b>
+              </div>
+              <div class="flex flex-1 flex-col p-6">
+                <h3 class="font-serif-display text-xl font-semibold text-ink group-hover:text-royal transition-colors">Studio seni dan musik</h3>
+                <p class="mt-2 text-xs leading-relaxed text-slateMuted">Ruang latihan musik, rekaman, dan berkarya untuk komunitas seni kampus.</p>
+                <ul class="mt-auto flex flex-wrap gap-1.5 border-t border-slate-100 pt-4 text-[10px] font-semibold text-royal">
+                  <li class="rounded bg-ice px-2.5 py-1">Latihan musik</li>
+                  <li class="rounded bg-ice px-2.5 py-1">Rekaman</li>
+                  <li class="rounded bg-ice px-2.5 py-1">Pameran karya</li>
+                </ul>
+              </div>
+            </a>
+          </article>
+        </div>
+
+        <p class="mt-6 text-[11px] text-slateMuted">Foto fasilitas: Pexels. Gambar digunakan sebagai ilustrasi suasana fasilitas kampus.</p>
       </div>
     </section>
 
-    <section class="section facility-faq" aria-labelledby="faq-title">
-      <div class="section-title">
-        <div>
-          <small class="eyebrow">PERTANYAAN UMUM</small>
-          <h2 id="faq-title">Sebelum kamu datang.</h2>
+    <!-- Spotlight Features -->
+    <section class="bg-white py-20 lg:py-24" aria-labelledby="spotlight-title">
+      <div class="mx-auto max-w-7xl px-6">
+        <div class="flex flex-col justify-between gap-4 md:flex-row md:items-end" data-reveal>
+          <div>
+            <span class="text-[11px] font-extrabold uppercase tracking-[0.16em] text-crimson">Sorotan Kampus</span>
+            <h2 id="spotlight-title" class="mt-2 font-serif-display text-3xl font-semibold text-ink sm:text-4xl">Ruang yang mengikuti caramu belajar.</h2>
+          </div>
+          <p class="max-w-md text-xs leading-relaxed text-slateMuted">Beberapa fasilitas yang paling sering menjadi bagian dari keseharian mahasiswa UGA.</p>
         </div>
-        <p>Jawaban singkat untuk pertanyaan yang sering ditanyakan tentang fasilitas kampus.</p>
-      </div>
-      <div class="faq-list">
-        <details>
-          <summary>Apakah fasilitas bisa digunakan alumni?</summary>
-          <p>Alumni dapat menggunakan perpustakaan dan menghadiri acara kampus dengan kartu alumni. Layanan tertentu mengikuti ketentuan pengelola fasilitas.</p>
-        </details>
-        <details>
-          <summary>Bagaimana cara memesan ruang diskusi atau lapangan?</summary>
-          <p>Gunakan portal layanan kampus atau hubungi pengelola fasilitas. Pemesanan sebaiknya dilakukan minimal satu hari sebelum kegiatan.</p>
-        </details>
-        <details>
-          <summary>Apakah tersedia fasilitas untuk mahasiswa disabilitas?</summary>
-          <p>Gedung utama dilengkapi rampa, lift, dan toilet inklusif. Tim layanan mahasiswa dapat membantu kebutuhan khusus selama kegiatan kampus.</p>
-        </details>
-        <details>
-          <summary>Bisakah masyarakat umum mengunjungi kampus?</summary>
-          <p>Kunjungan dapat dijadwalkan melalui humas. Untuk acara kelompok, ajukan permohonan kunjungan agar tim kami dapat menyiapkan pemandu. <a href="formulir-kunjungan.html">Ajukan kunjungan kampus</a>.</p>
-        </details>
-      </div>
 
-      <aside class="banner facility-cta" id="kunjungan">
-        <div>
-          <small class="eyebrow">KUNJUNGAN KAMPUS</small>
-          <h2>Lihat sendiri ruang untuk bertumbuh.</h2>
-          <p>Jadwalkan kunjungan, temui pengelola fasilitas, dan rasakan suasana kampus Gunung Anyar.</p>
+        <div class="mt-12 space-y-14">
+          <!-- Spotlight 1 -->
+          <article class="grid grid-cols-1 items-center gap-8 lg:grid-cols-12" data-reveal>
+            <div class="relative h-80 overflow-hidden rounded-md bg-navy shadow-md lg:col-span-6">
+              <img src="fasilitas-masjid.jpg" alt="Interior masjid kampus dengan cahaya alami" loading="lazy" decoding="async" class="h-full w-full object-cover">
+              <div class="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/30 to-transparent"></div>
+              <div class="absolute inset-x-0 bottom-0 p-6 text-white">
+                <small class="text-[10px] font-bold uppercase tracking-widest text-blue-200">MASJID DAN RUANG IBADAH</small>
+                <b class="mt-1 block font-serif-display text-2xl italic">Ruang untuk hening di tengah hari.</b>
+              </div>
+              <a class="absolute right-4 top-4 text-[10px] text-white/80 underline" href="https://www.pexels.com/photo/interior-of-mosque-13345417/" target="_blank" rel="noreferrer">Foto: Pexels</a>
+            </div>
+            <div class="lg:col-span-6">
+              <span class="text-[11px] font-extrabold uppercase tracking-[0.16em] text-crimson">Ibadah dan Refleksi</span>
+              <h3 class="mt-2 font-serif-display text-2xl font-semibold text-ink sm:text-3xl">Jeda yang membuat hari lebih seimbang.</h3>
+              <p class="mt-3 text-sm leading-relaxed text-slateMuted">Masjid kampus menjadi tempat untuk beribadah, merenung, dan bertemu teman di sela jadwal kuliah yang padat.</p>
+              <ul class="mt-5 space-y-2.5 text-xs text-ink">
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 rounded-full bg-royal"></span>Ruang salat berjamaah dan ruang wudu.</li>
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 rounded-full bg-royal"></span>Kajian dan kegiatan keagamaan mahasiswa.</li>
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 rounded-full bg-royal"></span>Area tenang untuk beristirahat sejenak.</li>
+              </ul>
+              <a href="detail-fasilitas.html?f=masjid" class="mt-6 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-crimson hover:text-crimsonDark">
+                Lihat Detail Fasilitas →
+              </a>
+            </div>
+          </article>
+
+          <!-- Spotlight 2 -->
+          <article class="grid grid-cols-1 items-center gap-8 lg:grid-cols-12" data-reveal>
+            <div class="relative h-80 overflow-hidden rounded-md bg-navy shadow-md lg:order-2 lg:col-span-6">
+              <img src="fasilitas-auditorium.jpg" alt="Deretan kursi auditorium menghadap panggung" loading="lazy" decoding="async" class="h-full w-full object-cover">
+              <div class="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/30 to-transparent"></div>
+              <div class="absolute inset-x-0 bottom-0 p-6 text-white">
+                <small class="text-[10px] font-bold uppercase tracking-widest text-blue-200">AUDITORIUM KAMPUS</small>
+                <b class="mt-1 block font-serif-display text-2xl italic">Panggung untuk gagasan dan perayaan.</b>
+              </div>
+              <a class="absolute right-4 top-4 text-[10px] text-white/80 underline" href="https://www.pexels.com/photo/seats-in-an-auditorium-18650746/" target="_blank" rel="noreferrer">Foto: Pexels</a>
+            </div>
+            <div class="lg:order-1 lg:col-span-6">
+              <span class="text-[11px] font-extrabold uppercase tracking-[0.16em] text-royal">Berkumpul dan Berbagi</span>
+              <h3 class="mt-2 font-serif-display text-2xl font-semibold text-ink sm:text-3xl">Tempat cerita besar dimulai.</h3>
+              <p class="mt-3 text-sm leading-relaxed text-slateMuted">Auditorium menjadi ruang untuk kuliah umum, seminar, pertunjukan, dan momen kebersamaan keluarga besar UGA.</p>
+              <ul class="mt-5 space-y-2.5 text-xs text-ink">
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 rounded-full bg-crimson"></span>Kuliah umum dan seminar nasional.</li>
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 rounded-full bg-crimson"></span>Pertunjukan seni dan kegiatan mahasiswa.</li>
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 rounded-full bg-crimson"></span>Wisuda serta acara resmi kampus.</li>
+              </ul>
+              <a href="detail-fasilitas.html?f=auditorium" class="mt-6 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-royal hover:text-navy">
+                Lihat Detail Fasilitas →
+              </a>
+            </div>
+          </article>
+
+          <!-- Spotlight 3 -->
+          <article class="grid grid-cols-1 items-center gap-8 lg:grid-cols-12" data-reveal>
+            <div class="relative h-80 overflow-hidden rounded-md bg-navy shadow-md lg:col-span-6">
+              <img src="fasilitas-inovasi.jpg" alt="Ruang kolaborasi dengan meja kerja dan laptop" loading="lazy" decoding="async" class="h-full w-full object-cover">
+              <div class="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/30 to-transparent"></div>
+              <div class="absolute inset-x-0 bottom-0 p-6 text-white">
+                <small class="text-[10px] font-bold uppercase tracking-widest text-blue-200">INNOVATION HUB</small>
+                <b class="mt-1 block font-serif-display text-2xl italic">Tempat ide tumbuh menjadi karya.</b>
+              </div>
+              <a class="absolute right-4 top-4 text-[10px] text-white/80 underline" href="https://www.pexels.com/photo/modern-coworking-space-with-diverse-team-working-39190565/" target="_blank" rel="noreferrer">Foto: Pexels</a>
+            </div>
+            <div class="lg:col-span-6">
+              <span class="text-[11px] font-extrabold uppercase tracking-[0.16em] text-crimson">Kolaborasi Lintas Disiplin</span>
+              <h3 class="mt-2 font-serif-display text-2xl font-semibold text-ink sm:text-3xl">Ruang untuk mencoba dan membangun.</h3>
+              <p class="mt-3 text-sm leading-relaxed text-slateMuted">Innovation hub mempertemukan mahasiswa, dosen, dan mitra untuk mengembangkan proyek serta gagasan baru.</p>
+              <ul class="mt-5 space-y-2.5 text-xs text-ink">
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 rounded-full bg-royal"></span>Meja kerja bersama untuk tim dan komunitas.</li>
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 rounded-full bg-royal"></span>Pendampingan proyek dan startup mahasiswa.</li>
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 rounded-full bg-royal"></span>Ruang prototyping dan presentasi karya.</li>
+              </ul>
+              <a href="detail-fasilitas.html?f=innovation-hub" class="mt-6 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-crimson hover:text-crimsonDark">
+                Lihat Detail Fasilitas →
+              </a>
+            </div>
+          </article>
         </div>
-        <a class="button" href="formulir-kunjungan.html">Atur kunjungan</a>
-      </aside>
+      </div>
+    </section>
+
+    <!-- Panduan & Dukungan -->
+    <section id="panduan" class="bg-ice py-20">
+      <div class="mx-auto max-w-7xl px-6">
+        <div class="rounded-md border border-slate-200 bg-white p-8 shadow-sm" data-reveal>
+          <span class="text-[11px] font-extrabold uppercase tracking-[0.16em] text-crimson">Panduan Singkat</span>
+          <h2 class="mt-2 font-serif-display text-3xl font-semibold text-ink">Tiga langkah sebelum datang.</h2>
+          <div class="mt-6 divide-y divide-slate-200">
+            <div class="flex flex-col gap-2 py-4 md:flex-row md:items-center md:gap-6">
+              <span class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-crimson text-xs font-extrabold text-white">01</span>
+              <p class="text-sm text-slateMuted"><strong class="text-ink">Tunjukkan KTM.</strong> Kartu mahasiswa menjadi akses utama ke perpustakaan, laboratorium, dan pusat olahraga.</p>
+            </div>
+            <div class="flex flex-col gap-2 py-4 md:flex-row md:items-center md:gap-6">
+              <span class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-royal text-xs font-extrabold text-white">02</span>
+              <p class="text-sm text-slateMuted"><strong class="text-ink">Pesan ruang lebih dulu.</strong> Ruang diskusi, studio, dan lapangan dapat dipesan melalui portal layanan kampus atau langsung kepada pengelola fasilitas.</p>
+            </div>
+            <div class="flex flex-col gap-2 py-4 md:flex-row md:items-center md:gap-6">
+              <span class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-navy text-xs font-extrabold text-white">03</span>
+              <p class="text-sm text-slateMuted"><strong class="text-ink">Jaga bersama.</strong> Ikuti aturan penggunaan, jaga kebersihan, dan laporkan kerusakan melalui layanan mahasiswa.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-16" data-reveal>
+          <span class="text-[11px] font-extrabold uppercase tracking-[0.16em] text-crimson">Fasilitas Untuk Semua</span>
+          <h2 class="mt-2 font-serif-display text-3xl font-semibold text-ink">Nyaman untuk setiap mahasiswa.</h2>
+          <div class="mt-8 grid grid-cols-1 gap-6 md:grid-cols-3">
+            <article class="rounded-md border border-slate-200 border-t-4 border-t-royal bg-white p-6 shadow-sm">
+              <span class="text-[11px] font-extrabold tracking-widest text-royal">01 · INKLUSIF</span>
+              <h3 class="mt-3 font-serif-display text-xl font-semibold text-ink">Aksesibilitas</h3>
+              <p class="mt-2 text-xs leading-relaxed text-slateMuted">Rampa, lift, toilet inklusif, dan jalur pemandu tersedia di gedung utama.</p>
+            </article>
+            <article class="rounded-md border border-slate-200 border-t-4 border-t-crimson bg-white p-6 shadow-sm">
+              <span class="text-[11px] font-extrabold tracking-widest text-crimson">02 · TERJAGA</span>
+              <h3 class="mt-3 font-serif-display text-xl font-semibold text-ink">Keamanan</h3>
+              <p class="mt-2 text-xs leading-relaxed text-slateMuted">Penerangan, kamera pemantau, dan tim keamanan menjaga area kampus setiap hari.</p>
+            </article>
+            <article class="rounded-md border border-slate-200 border-t-4 border-t-navy bg-white p-6 shadow-sm">
+              <span class="text-[11px] font-extrabold tracking-widest text-navy">03 · TERKONEKSI</span>
+              <h3 class="mt-3 font-serif-display text-xl font-semibold text-ink">Layanan digital</h3>
+              <p class="mt-2 text-xs leading-relaxed text-slateMuted">Wifi kampus, portal pemesanan ruang, dan koleksi online dapat diakses dari mana saja.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ + Kunjungan CTA -->
+    <section class="bg-white py-20" aria-labelledby="faq-title">
+      <div class="mx-auto max-w-5xl px-6">
+        <div data-reveal>
+          <span class="text-[11px] font-extrabold uppercase tracking-[0.16em] text-crimson">Pertanyaan Umum</span>
+          <h2 id="faq-title" class="mt-2 font-serif-display text-3xl font-semibold text-ink">Sebelum kamu datang.</h2>
+        </div>
+
+        <div class="mt-8 divide-y divide-slate-200 border-y border-slate-200">
+          <details class="group py-4" data-reveal>
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-sm font-bold text-ink">
+              Apakah fasilitas bisa digunakan alumni?
+              <span class="text-lg font-bold text-crimson group-open:rotate-45 transition-transform">+</span>
+            </summary>
+            <p class="mt-3 text-xs leading-relaxed text-slateMuted">Alumni dapat menggunakan perpustakaan dan menghadiri acara kampus dengan kartu alumni. Layanan tertentu mengikuti ketentuan pengelola fasilitas.</p>
+          </details>
+          <details class="group py-4" data-reveal>
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-sm font-bold text-ink">
+              Bagaimana cara memesan ruang diskusi atau lapangan?
+              <span class="text-lg font-bold text-crimson group-open:rotate-45 transition-transform">+</span>
+            </summary>
+            <p class="mt-3 text-xs leading-relaxed text-slateMuted">Gunakan portal layanan kampus atau hubungi pengelola fasilitas. Pemesanan sebaiknya dilakukan minimal satu hari sebelum kegiatan.</p>
+          </details>
+          <details class="group py-4" data-reveal>
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-sm font-bold text-ink">
+              Apakah tersedia fasilitas untuk mahasiswa disabilitas?
+              <span class="text-lg font-bold text-crimson group-open:rotate-45 transition-transform">+</span>
+            </summary>
+            <p class="mt-3 text-xs leading-relaxed text-slateMuted">Gedung utama dilengkapi rampa, lift, dan toilet inklusif. Tim layanan mahasiswa dapat membantu kebutuhan khusus selama kegiatan kampus.</p>
+          </details>
+          <details class="group py-4" data-reveal>
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-sm font-bold text-ink">
+              Bisakah masyarakat umum mengunjungi kampus?
+              <span class="text-lg font-bold text-crimson group-open:rotate-45 transition-transform">+</span>
+            </summary>
+            <p class="mt-3 text-xs leading-relaxed text-slateMuted">Kunjungan dapat dijadwalkan melalui humas. Untuk acara kelompok, ajukan permohonan kunjungan agar tim kami dapat menyiapkan pemandu. <a href="formulir-kunjungan.html" class="font-bold text-royal underline">Ajukan kunjungan kampus</a>.</p>
+          </details>
+        </div>
+
+        <aside id="kunjungan" class="mt-14 flex flex-col items-start justify-between gap-6 rounded-md bg-gradient-to-r from-royal via-[#0d4a8a] to-navy p-8 text-white shadow-lg md:flex-row md:items-center" data-reveal>
+          <div>
+            <span class="text-[10px] font-bold uppercase tracking-[0.16em] text-blue-200">Kunjungan Kampus</span>
+            <h2 class="mt-1.5 font-serif-display text-2xl font-semibold sm:text-3xl">Lihat sendiri ruang untuk bertumbuh.</h2>
+            <p class="mt-2 max-w-xl text-xs leading-relaxed text-blue-100">Jadwalkan kunjungan, temui pengelola fasilitas, dan rasakan suasana kampus Gunung Anyar.</p>
+          </div>
+          <div class="flex flex-wrap gap-3 shrink-0">
+            <a href="kunjungan-kampus.html" class="rounded bg-white px-5 py-3 text-xs font-bold uppercase tracking-wider text-navy hover:bg-ice transition-colors">Info Tur Kampus</a>
+            <a href="formulir-kunjungan.html" class="rounded bg-crimson px-5 py-3 text-xs font-bold uppercase tracking-wider text-white hover:bg-crimsonDark transition-colors">Atur Kunjungan →</a>
+          </div>
+        </aside>
+      </div>
     </section>
   </main>
 
+  <!-- Two-Tier Blue Footer -->
   <footer>
-    <a class="brand" href="index.html"><img src="logo-uga.png" alt="Logo Universitas Gunung Anyar"></a>
-    <span>Belajar. Bertumbuh. Berdampak.</span>
-    <a href="profil.html#kontak">Kontak</a>
-    <a href="berita.html">Berita</a>
-    <small>© 2026 Universitas Gunung Anyar</small>
+    <div class="bg-royal py-12 text-white">
+      <div class="mx-auto grid max-w-7xl grid-cols-2 gap-8 px-6 md:grid-cols-4">
+        <div>
+          <h3 class="text-xs font-extrabold uppercase tracking-widest text-blue-100">Tentang UGA</h3>
+          <ul class="mt-4 space-y-2.5 text-xs text-blue-100/90">
+            <li><a href="profil.html#sejarah" class="hover:text-white hover:underline">Sejarah Kampus</a></li>
+            <li><a href="profil.html#visi-misi" class="hover:text-white hover:underline">Visi &amp; Misi</a></li>
+            <li><a href="profil.html#nilai-utama" class="hover:text-white hover:underline">Nilai Utama</a></li>
+            <li><a href="profil.html#struktur-organisasi" class="hover:text-white hover:underline">Struktur Organisasi</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-xs font-extrabold uppercase tracking-widest text-blue-100">Akademik</h3>
+          <ul class="mt-4 space-y-2.5 text-xs text-blue-100/90">
+            <li><a href="fakultas.html" class="hover:text-white hover:underline">6 Fakultas UGA</a></li>
+            <li><a href="fakultas.html#daftar-fakultas" class="hover:text-white hover:underline">Program Sarjana (S1)</a></li>
+            <li><a href="fakultas.html#magister" class="hover:text-white hover:underline">Program Magister (S2)</a></li>
+            <li><a href="berita.html" class="hover:text-white hover:underline">Riset &amp; Prestasi</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-xs font-extrabold uppercase tracking-widest text-blue-100">Fasilitas</h3>
+          <ul class="mt-4 space-y-2.5 text-xs text-blue-100/90">
+            <li><a href="detail-fasilitas.html?f=perpustakaan" class="hover:text-white hover:underline">Perpustakaan 24/7</a></li>
+            <li><a href="detail-fasilitas.html?f=laboratorium" class="hover:text-white hover:underline">Laboratorium Terpadu</a></li>
+            <li><a href="detail-fasilitas.html?f=innovation-hub" class="hover:text-white hover:underline">Innovation Hub</a></li>
+            <li><a href="fasilitas.html" class="hover:text-white hover:underline">Semua 12 Fasilitas</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-xs font-extrabold uppercase tracking-widest text-blue-100">Penerimaan</h3>
+          <ul class="mt-4 space-y-2.5 text-xs text-blue-100/90">
+            <li><a href="pmb.html" class="hover:text-white hover:underline">Info PMB 2027/2028</a></li>
+            <li><a href="pmb.html#formulir" class="hover:text-white hover:underline">Formulir Pendaftaran</a></li>
+            <li><a href="kunjungan-kampus.html" class="hover:text-white hover:underline">Kunjungan Kampus</a></li>
+            <li><a href="profil.html#kontak" class="hover:text-white hover:underline">Hubungi Humas</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="bg-navy py-14 text-white">
+      <div class="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-6 md:grid-cols-12">
+        <div class="md:col-span-5">
+          <a href="index.html" class="inline-flex items-center gap-3">
+            <img src="logo-uga.png" alt="Logo Universitas Gunung Anyar" class="h-12 w-12 rounded-full object-cover ring-2 ring-white/20">
+            <div>
+              <span class="block font-serif-display text-lg font-semibold">Universitas Gunung Anyar</span>
+              <span class="block text-xs text-blue-200">Excellence in Learning Innovation</span>
+            </div>
+          </a>
+          <p class="mt-4 max-w-sm text-xs leading-relaxed text-slate-300">
+            Ruang belajar inklusif di Surabaya yang menghubungkan ilmu pengetahuan, inovasi teknologi, dan pengabdian masyarakat.
+          </p>
+        </div>
+        <div class="md:col-span-3 text-xs">
+          <h4 class="font-bold uppercase tracking-wider text-blue-200">Kontak Kampus</h4>
+          <p class="mt-3 leading-relaxed text-slate-300">
+            Jl. Raya Gunung Anyar, Surabaya<br>
+            Jawa Timur 60294
+          </p>
+          <p class="mt-3 text-slate-300">
+            Telp: <a href="tel:+6281273649051" class="text-white hover:underline">+62 812-7364-9051</a><br>
+            Email: <a href="mailto:humas@uga.ac.id" class="text-white hover:underline">humas@uga.ac.id</a>
+          </p>
+        </div>
+        <div class="md:col-span-4">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-blue-200">Info &amp; Kabar PMB</h4>
+          <p class="mt-2 text-xs text-slate-300">Masukkan email untuk menerima informasi jadwal pendaftaran mahasiswa baru UGA.</p>
+          <form id="footer-newsletter-form" class="mt-4 flex flex-col gap-2.5 sm:flex-row">
+            <label for="newsletter-email" class="sr-only">Alamat email</label>
+            <input id="newsletter-email" type="email" required placeholder="nama@email.com" class="w-full rounded bg-white px-3.5 py-2.5 text-xs text-ink placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-crimson">
+            <button type="submit" class="shrink-0 rounded bg-crimson px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-white hover:bg-crimsonDark transition-colors">Langganan</button>
+          </form>
+          <p id="newsletter-status" class="mt-2 text-[11px] text-blue-200" aria-live="polite"></p>
+        </div>
+      </div>
+      <div class="mx-auto mt-10 flex max-w-7xl flex-col items-center justify-between gap-4 border-t border-white/10 px-6 pt-6 text-[11px] text-slate-400 sm:flex-row">
+        <span>© 2026 Universitas Gunung Anyar. Belajar. Bertumbuh. Berdampak.</span>
+        <div class="flex items-center gap-5">
+          <a href="profil.html#kontak" class="hover:text-white">Kontak</a>
+          <a href="berita.html" class="hover:text-white">Berita</a>
+          <a href="pmb.html" class="hover:text-white">PMB</a>
+        </div>
+      </div>
+    </div>
   </footer>
+
+  <button id="back-to-top" type="button" aria-label="Kembali ke atas"
+          class="pointer-events-none fixed bottom-6 right-6 z-40 inline-flex h-11 w-11 translate-y-4 items-center justify-center rounded-full bg-crimson text-white opacity-0 shadow-lg transition-all duration-300 hover:bg-crimsonDark focus:outline-none focus:ring-2 focus:ring-navy">
+    <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m18 15-6-6-6 6"/></svg>
+  </button>
+
 </body>
 </html>

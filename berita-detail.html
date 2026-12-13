@@ -1,28 +1,229 @@
 ﻿<!doctype html>
 <html lang="id">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="Baca berita dan cerita terbaru dari Universitas Gunung Anyar.">
-  <title>Detail Berita — UGA</title>
-  <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="blue-theme.css">
-  <script defer src="script.js"></script>
+  <title>Detail Berita — Universitas Gunung Anyar</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: '#0B2A5B',
+            royal: '#0F62A4',
+            crimson: '#C9182B',
+            crimsonDark: '#A31222',
+            ice: '#F3F6FA',
+            ink: '#10203A',
+            slateMuted: '#5A6B82'
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            serif: ['"Playfair Display"', 'Georgia', 'serif']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="home.css">
+  <script defer src="home.js"></script>
 </head>
-<body>
-  <header>
-    <a class="brand" href="index.html"><img src="logo-uga.png" alt="Logo Universitas Gunung Anyar"></a>
-    <button class="menu" type="button">Menu</button>
-    <nav aria-label="Navigasi utama"><a href="index.html">Beranda</a><a href="fakultas.html">Fakultas dan Program Studi</a><a href="fasilitas.html">Fasilitas</a><a href="berita.html">Berita</a><a href="pmb.html">PMB</a><a href="profil.html">Profil dan Kontak</a></nav>
-    <a class="cta" href="pmb.html">Daftar sekarang</a>
+<body class="bg-white text-ink antialiased selection:bg-crimson selection:text-white">
+
+  <!-- Top Utility Bar -->
+  <div class="hidden md:block border-b border-slate-200 bg-white text-xs text-slateMuted">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-2">
+      <div class="flex items-center gap-6">
+        <a href="mailto:humas@uga.ac.id" class="inline-flex items-center gap-1.5 hover:text-navy transition-colors">
+          <svg class="h-3.5 w-3.5 text-crimson" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          humas@uga.ac.id
+        </a>
+        <a href="tel:+6281273649051" class="inline-flex items-center gap-1.5 hover:text-navy transition-colors">
+          <svg class="h-3.5 w-3.5 text-crimson" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          +62 812-7364-9051
+        </a>
+        <span class="inline-flex items-center gap-1.5">
+          <svg class="h-3.5 w-3.5 text-royal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          Jl. Raya Gunung Anyar, Surabaya
+        </span>
+      </div>
+      <div class="flex items-center gap-5 font-medium">
+        <a href="kunjungan-kampus.html" class="hover:text-navy transition-colors">Kunjungan Kampus</a>
+        <a href="profil.html#lokasi-kampus" class="hover:text-navy transition-colors">Peta Kampus</a>
+        <a href="pmb.html" class="text-crimson font-semibold hover:text-crimsonDark transition-colors">PMB 2027/2028</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Sticky Header -->
+  <header id="site-header" class="sticky top-0 z-40 border-b border-slate-200/80 bg-white/95 backdrop-blur transition-shadow duration-300">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-3.5">
+      <a href="index.html" class="flex items-center gap-3 group">
+        <img src="logo-uga.png" alt="Logo Universitas Gunung Anyar" class="h-11 w-11 rounded-full object-cover ring-1 ring-slate-200 transition-transform duration-300 group-hover:scale-105">
+        <div class="leading-tight">
+          <span class="block text-sm font-extrabold tracking-tight text-navy">Universitas Gunung Anyar</span>
+          <span class="block text-[10px] font-semibold uppercase tracking-widest text-royal">Est. 2020 · Surabaya</span>
+        </div>
+      </a>
+
+      <nav id="desktop-nav" class="hidden lg:flex items-center gap-7 text-sm font-semibold text-ink" aria-label="Navigasi utama">
+        <a href="index.html" class="hover:text-royal transition-colors">Beranda</a>
+        <a href="fakultas.html" class="hover:text-royal transition-colors">Fakultas &amp; Prodi</a>
+        <a href="fasilitas.html" class="hover:text-royal transition-colors">Fasilitas</a>
+        <a href="berita.html" class="text-crimson transition-colors" aria-current="page">Berita</a>
+        <a href="pmb.html" class="hover:text-royal transition-colors">PMB</a>
+        <a href="kunjungan-kampus.html" class="hover:text-royal transition-colors">Kunjungan</a>
+        <a href="profil.html" class="hover:text-royal transition-colors">Profil &amp; Kontak</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="pmb.html" class="hidden sm:inline-flex items-center gap-2 rounded bg-crimson px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-white shadow-sm hover:bg-crimsonDark transition-colors">
+          Daftar Sekarang
+          <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+        <button id="mobile-menu-btn" type="button" class="lg:hidden inline-flex h-10 w-10 items-center justify-center rounded border border-slate-200 text-navy hover:bg-ice transition-colors" aria-label="Buka menu navigasi" aria-expanded="false">
+          <svg id="menu-icon-open" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          <svg id="menu-icon-close" class="hidden h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-nav" class="hidden lg:hidden border-t border-slate-200 bg-white px-6 py-4 shadow-lg">
+      <nav class="flex flex-col gap-3 text-sm font-semibold text-ink" aria-label="Navigasi seluler">
+        <a href="index.html" class="py-1 hover:text-royal">Beranda</a>
+        <a href="fakultas.html" class="py-1 hover:text-royal">Fakultas &amp; Program Studi</a>
+        <a href="fasilitas.html" class="py-1 hover:text-royal">Fasilitas</a>
+        <a href="berita.html" class="text-crimson py-1">Berita</a>
+        <a href="pmb.html" class="py-1 hover:text-royal">Penerimaan Mahasiswa Baru</a>
+        <a href="kunjungan-kampus.html" class="py-1 hover:text-royal">Kunjungan Kampus</a>
+        <a href="profil.html" class="py-1 hover:text-royal">Profil &amp; Kontak</a>
+        <a href="pmb.html" class="mt-2 inline-flex justify-center rounded bg-crimson px-4 py-2.5 text-xs font-bold uppercase tracking-wider text-white">Daftar Sekarang</a>
+      </nav>
+    </div>
   </header>
-  <main class="article-page">
-    <div class="article-topline"><a href="berita.html">← Kembali ke berita</a><span>UNIVERSITAS GUNUNG ANYAR</span></div>
+
+  <main class="bg-white">
+    <div class="border-b border-slate-200 bg-ice">
+      <div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4 text-xs">
+        <a href="berita.html" class="font-bold text-royal hover:text-navy transition-colors">← Kembali ke berita</a>
+        <span class="text-[10px] font-extrabold uppercase tracking-[0.18em] text-slateMuted">Universitas Gunung Anyar</span>
+      </div>
+    </div>
+
     <article id="article-content" aria-live="polite"></article>
-    <section class="article-related" aria-labelledby="related-title">
-      <div class="article-related-heading"><div><small class="eyebrow">LANJUTKAN MEMBACA</small><h2 id="related-title">Cerita lain dari kampus</h2><p>Temukan kabar, gagasan, dan kegiatan terbaru dari UGA.</p></div><a class="article-related-all" href="berita.html">Semua berita <span aria-hidden="true">↗</span></a></div>
-      <div class="article-related-grid" id="related-stories"></div>
+
+    <section class="article-related border-t border-slate-200 bg-ice py-16" aria-labelledby="related-title">
+      <div class="mx-auto max-w-6xl px-6">
+        <div class="flex flex-col justify-between gap-4 md:flex-row md:items-end">
+          <div>
+            <span class="text-[11px] font-extrabold uppercase tracking-[0.16em] text-crimson">Lanjutkan Membaca</span>
+            <h2 id="related-title" class="mt-1.5 font-serif-display text-3xl font-semibold text-ink">Cerita lain dari kampus</h2>
+            <p class="mt-1 text-xs text-slateMuted">Temukan kabar, gagasan, dan kegiatan terbaru dari UGA.</p>
+          </div>
+          <a href="berita.html" class="text-xs font-bold uppercase tracking-wider text-royal hover:text-navy">Semua berita →</a>
+        </div>
+        <div class="mt-8 grid grid-cols-1 gap-6 md:grid-cols-3" id="related-stories"></div>
+      </div>
     </section>
   </main>
-  <footer><a class="brand" href="index.html"><img src="logo-uga.png" alt="Logo Universitas Gunung Anyar"></a><span>Belajar. Bertumbuh. Berdampak.</span><a href="profil.html">Kontak</a><small>© 2026 Universitas Gunung Anyar</small></footer>
+
+  <!-- Two-Tier Blue Footer -->
+  <footer>
+    <div class="bg-royal py-12 text-white">
+      <div class="mx-auto grid max-w-7xl grid-cols-2 gap-8 px-6 md:grid-cols-4">
+        <div>
+          <h3 class="text-xs font-extrabold uppercase tracking-widest text-blue-100">Tentang UGA</h3>
+          <ul class="mt-4 space-y-2.5 text-xs text-blue-100/90">
+            <li><a href="profil.html#sejarah" class="hover:text-white hover:underline">Sejarah Kampus</a></li>
+            <li><a href="profil.html#visi-misi" class="hover:text-white hover:underline">Visi &amp; Misi</a></li>
+            <li><a href="profil.html#nilai-utama" class="hover:text-white hover:underline">Nilai Utama</a></li>
+            <li><a href="profil.html#struktur-organisasi" class="hover:text-white hover:underline">Struktur Organisasi</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-xs font-extrabold uppercase tracking-widest text-blue-100">Akademik</h3>
+          <ul class="mt-4 space-y-2.5 text-xs text-blue-100/90">
+            <li><a href="fakultas.html" class="hover:text-white hover:underline">6 Fakultas UGA</a></li>
+            <li><a href="fakultas.html#daftar-fakultas" class="hover:text-white hover:underline">Program Sarjana (S1)</a></li>
+            <li><a href="fakultas.html#magister" class="hover:text-white hover:underline">Program Magister (S2)</a></li>
+            <li><a href="berita.html" class="hover:text-white hover:underline">Riset &amp; Prestasi</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-xs font-extrabold uppercase tracking-widest text-blue-100">Fasilitas</h3>
+          <ul class="mt-4 space-y-2.5 text-xs text-blue-100/90">
+            <li><a href="detail-fasilitas.html?f=perpustakaan" class="hover:text-white hover:underline">Perpustakaan 24/7</a></li>
+            <li><a href="detail-fasilitas.html?f=laboratorium" class="hover:text-white hover:underline">Laboratorium Terpadu</a></li>
+            <li><a href="detail-fasilitas.html?f=innovation-hub" class="hover:text-white hover:underline">Innovation Hub</a></li>
+            <li><a href="fasilitas.html" class="hover:text-white hover:underline">Semua 12 Fasilitas</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-xs font-extrabold uppercase tracking-widest text-blue-100">Penerimaan</h3>
+          <ul class="mt-4 space-y-2.5 text-xs text-blue-100/90">
+            <li><a href="pmb.html" class="hover:text-white hover:underline">Info PMB 2027/2028</a></li>
+            <li><a href="pmb.html#formulir" class="hover:text-white hover:underline">Formulir Pendaftaran</a></li>
+            <li><a href="kunjungan-kampus.html" class="hover:text-white hover:underline">Kunjungan Kampus</a></li>
+            <li><a href="profil.html#kontak" class="hover:text-white hover:underline">Hubungi Humas</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="bg-navy py-14 text-white">
+      <div class="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-6 md:grid-cols-12">
+        <div class="md:col-span-5">
+          <a href="index.html" class="inline-flex items-center gap-3">
+            <img src="logo-uga.png" alt="Logo Universitas Gunung Anyar" class="h-12 w-12 rounded-full object-cover ring-2 ring-white/20">
+            <div>
+              <span class="block font-serif-display text-lg font-semibold">Universitas Gunung Anyar</span>
+              <span class="block text-xs text-blue-200">Excellence in Learning Innovation</span>
+            </div>
+          </a>
+          <p class="mt-4 max-w-sm text-xs leading-relaxed text-slate-300">
+            Ruang belajar inklusif di Surabaya yang menghubungkan ilmu pengetahuan, inovasi teknologi, dan pengabdian masyarakat.
+          </p>
+        </div>
+        <div class="md:col-span-3 text-xs">
+          <h4 class="font-bold uppercase tracking-wider text-blue-200">Kontak Kampus</h4>
+          <p class="mt-3 leading-relaxed text-slate-300">
+            Jl. Raya Gunung Anyar, Surabaya<br>
+            Jawa Timur 60294
+          </p>
+          <p class="mt-3 text-slate-300">
+            Telp: <a href="tel:+6281273649051" class="text-white hover:underline">+62 812-7364-9051</a><br>
+            Email: <a href="mailto:humas@uga.ac.id" class="text-white hover:underline">humas@uga.ac.id</a>
+          </p>
+        </div>
+        <div class="md:col-span-4">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-blue-200">Info &amp; Kabar PMB</h4>
+          <p class="mt-2 text-xs text-slate-300">Masukkan email untuk menerima informasi jadwal pendaftaran mahasiswa baru UGA.</p>
+          <form id="footer-newsletter-form" class="mt-4 flex flex-col gap-2.5 sm:flex-row">
+            <label for="newsletter-email" class="sr-only">Alamat email</label>
+            <input id="newsletter-email" type="email" required placeholder="nama@email.com" class="w-full rounded bg-white px-3.5 py-2.5 text-xs text-ink placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-crimson">
+            <button type="submit" class="shrink-0 rounded bg-crimson px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-white hover:bg-crimsonDark transition-colors">Langganan</button>
+          </form>
+          <p id="newsletter-status" class="mt-2 text-[11px] text-blue-200" aria-live="polite"></p>
+        </div>
+      </div>
+      <div class="mx-auto mt-10 flex max-w-7xl flex-col items-center justify-between gap-4 border-t border-white/10 px-6 pt-6 text-[11px] text-slate-400 sm:flex-row">
+        <span>© 2026 Universitas Gunung Anyar. Belajar. Bertumbuh. Berdampak.</span>
+        <div class="flex items-center gap-5">
+          <a href="profil.html#kontak" class="hover:text-white">Kontak</a>
+          <a href="berita.html" class="hover:text-white">Berita</a>
+          <a href="pmb.html" class="hover:text-white">PMB</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button id="back-to-top" type="button" aria-label="Kembali ke atas"
+          class="pointer-events-none fixed bottom-6 right-6 z-40 inline-flex h-11 w-11 translate-y-4 items-center justify-center rounded-full bg-crimson text-white opacity-0 shadow-lg transition-all duration-300 hover:bg-crimsonDark focus:outline-none focus:ring-2 focus:ring-navy">
+    <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m18 15-6-6-6 6"/></svg>
+  </button>
+
   <script>
     const articles = {
       kolaborasi: {
@@ -66,7 +267,7 @@
       'mahasiswa-baru': {
         category:'Kehidupan Kampus', date:'01 Oktober 2026', title:'Mahasiswa baru mulai perjalanan dengan aksi untuk masyarakat',
         lead:'Program pengenalan kampus mengajak mahasiswa baru mengenal lingkungan sekitar sekaligus memulai kebiasaan berkontribusi melalui kegiatan bersama.',
-        hero:'news-campus-event.jpg', heroAlt:'Suasana kampus Universitas Gunung Anyar',
+        hero:'penerimaan-uinsa.jpg', heroAlt:'Suasana kampus Universitas Gunung Anyar',
         paragraphs:['Memulai kuliah bukan hanya tentang mengenal jadwal dan ruang kelas. Mahasiswa baru UGA juga diajak melihat hubungan antara kehidupan kampus dan masyarakat di sekitarnya.', 'Dalam kegiatan pengenalan, kelompok mahasiswa mengikuti aktivitas kebersamaan dan pengabdian sederhana. Mereka belajar bekerja sama, mengenali kebutuhan lingkungan, dan menyampaikan gagasan dengan saling menghargai.', 'Pengalaman awal ini menjadi pengingat bahwa proses belajar berlangsung di banyak tempat. UGA berharap semangat peduli dan kolaboratif dapat terus dibawa mahasiswa sepanjang perjalanan akademik mereka.'],
         photos:[['news-teamwork.jpg','Mahasiswa belajar dan bekerja sebagai tim'],['news-campus-event.jpg','Interaksi mahasiswa dalam acara kampus']]
       },
@@ -82,30 +283,62 @@
       'news-industry.jpg':'Homa Appliances / Unsplash', 'news-teamwork.jpg':'Denise Jans / Unsplash',
       'news-lecture.jpg':'Vitaly Gariev / Unsplash', 'news-graduates.jpg':'RUT MIIT / Unsplash',
       'news-library.jpg':'Zoshua Colah / Unsplash', 'news-compost.jpg':'Madeline Daley / Unsplash',
-      'news-campus-event.jpg':'Evan Marvell / Unsplash', 'news-mangrove.jpg':'Chris Grant / Unsplash'
+      'news-campus-event.jpg':'Evan Marvell / Unsplash', 'news-mangrove.jpg':'Chris Grant / Unsplash',
+      'penerimaan-uinsa.jpg':'UIN Sunan Ampel Surabaya'
     };
     const id = new URLSearchParams(location.search).get('id');
     const item = articles[id];
     const root = document.querySelector('#article-content');
     if (!item) {
-      document.title = 'Berita tidak ditemukan — UGA';
-      root.innerHTML = '<div class="article-not-found"><h1>Berita tidak ditemukan</h1><p>Silakan kembali ke daftar berita untuk memilih cerita lainnya.</p><a class="button" href="berita.html">Kembali ke berita</a></div>';
+      document.title = 'Berita tidak ditemukan — Universitas Gunung Anyar';
+      root.innerHTML = '<div class="mx-auto max-w-xl px-6 py-20 text-center"><span class="text-xs font-extrabold uppercase tracking-widest text-crimson">404</span><h1 class="mt-2 font-serif-display text-4xl font-semibold text-ink">Berita tidak ditemukan</h1><p class="mt-3 text-sm text-slateMuted">Silakan kembali ke daftar berita untuk memilih cerita lainnya.</p><a class="mt-6 inline-flex rounded bg-crimson px-6 py-3 text-xs font-bold uppercase tracking-wider text-white" href="berita.html">Kembali ke berita</a></div>';
+      document.querySelector('.article-related').hidden = true;
     } else {
       document.title = `${item.title} — Berita UGA`;
-      const paragraphs = item.paragraphs.map(text => `<p>${text}</p>`).join('');
-      const photos = item.photos.map(([src, alt]) => `<figure><img src="${src}" alt="${alt}" loading="lazy"><figcaption>${alt} · Foto: ${photoCredits[src] || ""}</figcaption></figure>`).join('');
-      root.innerHTML = `<div class="article-heading"><small class="eyebrow">${item.category.toLocaleUpperCase('id')} <span>•</span> ${item.date.toLocaleUpperCase('id')}</small><h1>${item.title}</h1><p class="article-lead">${item.lead}</p><div class="article-byline">Humas Universitas Gunung Anyar <span>•</span> 4 menit membaca</div></div><figure class="article-hero"><img src="${item.hero}" alt="${item.heroAlt}"><figcaption>${item.heroAlt} · Foto: ${photoCredits[item.hero] || ""}</figcaption></figure><div class="article-body"><div class="article-prose">${paragraphs}<h2>Belajar dan bertumbuh bersama</h2><p>UGA terus membuka ruang bagi sivitas akademika untuk belajar, bekerja sama, dan menghasilkan dampak bagi lingkungan. Ikuti kabar kampus lainnya melalui halaman berita.</p></div><aside class="article-sidebar"><small>UNIVERSITAS GUNUNG ANYAR</small><b>Belajar.<br>Bertumbuh.<br>Berdampak.</b><a href="profil.html">Tentang UGA →</a></aside></div><section class="article-gallery" aria-label="Foto pendukung"><div><small class="eyebrow">SUASANA KAMPUS</small><h2>Momen dan ruang untuk bertumbuh</h2></div><div class="article-gallery-grid">${photos}</div></section>`;
-    }
-    if (item) {
+      const paragraphs = item.paragraphs.map(text => `<p class="mb-5 text-sm leading-relaxed text-slateMuted sm:text-[15px]">${text}</p>`).join('');
+      const photos = item.photos.map(([src, alt]) => `<figure class="overflow-hidden rounded-md border border-slate-200 bg-white"><img src="${src}" alt="${alt}" loading="lazy" class="h-64 w-full object-cover"><figcaption class="p-3 text-[11px] text-slateMuted">${alt} · Foto: ${photoCredits[src] || ""}</figcaption></figure>`).join('');
+      root.innerHTML = `
+        <div class="mx-auto max-w-4xl px-6 pt-12 pb-8 text-center">
+          <small class="text-[11px] font-extrabold uppercase tracking-[0.16em] text-crimson">${item.category.toLocaleUpperCase('id')} <span class="mx-2 text-slate-300">•</span> ${item.date.toLocaleUpperCase('id')}</small>
+          <h1 class="mt-4 font-serif-display text-3xl font-semibold leading-tight text-ink sm:text-5xl">${item.title}</h1>
+          <p class="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-slateMuted">${item.lead}</p>
+          <div class="mt-5 text-xs font-semibold text-royal">Humas Universitas Gunung Anyar <span class="mx-2 text-slate-300">•</span> 4 menit membaca</div>
+        </div>
+        <figure class="mx-auto max-w-5xl px-6">
+          <img src="${item.hero}" alt="${item.heroAlt}" class="h-72 w-full rounded-md object-cover shadow-md sm:h-[460px]">
+          <figcaption class="mt-2.5 text-[11px] text-slateMuted">${item.heroAlt} · Foto: ${photoCredits[item.hero] || ""}</figcaption>
+        </figure>
+        <div class="mx-auto grid max-w-5xl grid-cols-1 gap-10 px-6 py-12 lg:grid-cols-12">
+          <div class="lg:col-span-8">
+            ${paragraphs}
+            <h2 class="mt-8 mb-3 font-serif-display text-2xl font-semibold text-ink">Belajar dan bertumbuh bersama</h2>
+            <p class="text-sm leading-relaxed text-slateMuted sm:text-[15px]">UGA terus membuka ruang bagi sivitas akademika untuk belajar, bekerja sama, dan menghasilkan dampak bagi lingkungan. Ikuti kabar kampus lainnya melalui halaman berita.</p>
+          </div>
+          <aside class="self-start rounded-md bg-navy p-7 text-white shadow-md lg:col-span-4">
+            <small class="text-[10px] font-bold uppercase tracking-[0.16em] text-blue-200">Universitas Gunung Anyar</small>
+            <b class="mt-3 block font-serif-display text-2xl leading-snug">Belajar.<br>Bertumbuh.<br>Berdampak.</b>
+            <a href="profil.html" class="mt-6 inline-flex items-center gap-1.5 rounded bg-crimson px-4 py-2.5 text-xs font-bold uppercase tracking-wider text-white hover:bg-crimsonDark">Tentang UGA →</a>
+          </aside>
+        </div>
+        <section class="mx-auto max-w-5xl px-6 pb-16" aria-label="Foto pendukung">
+          <span class="text-[11px] font-extrabold uppercase tracking-[0.16em] text-crimson">Suasana Kampus</span>
+          <h2 class="mt-1.5 font-serif-display text-2xl font-semibold text-ink">Momen dan ruang untuk bertumbuh</h2>
+          <div class="mt-6 grid grid-cols-1 gap-6 md:grid-cols-2">${photos}</div>
+        </section>`;
       const relatedStories = Object.entries(articles).filter(([storyId]) => storyId !== id).slice(0, 3);
-      document.querySelector('#related-stories').innerHTML = relatedStories.map(([storyId, story]) => `<a class="article-related-card" href="berita-detail.html?id=${storyId}"><span class="article-related-image"><img src="${story.hero}" alt="${story.heroAlt}" loading="lazy"><span>${story.category}</span></span><span class="article-related-copy"><small>${story.date.toLocaleUpperCase('id')}</small><b>${story.title}</b><span class="article-related-read">Baca cerita <span aria-hidden="true">→</span></span></span></a>`).join('');
-    } else {
-      document.querySelector('.article-related').hidden = true;
+      document.querySelector('#related-stories').innerHTML = relatedStories.map(([storyId, story]) => `
+        <a class="group flex flex-col overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition-all hover:-translate-y-1 hover:shadow-md" href="berita-detail.html?id=${storyId}">
+          <span class="relative h-44 overflow-hidden bg-navy">
+            <img src="${story.hero}" alt="${story.heroAlt}" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+            <span class="absolute bottom-3 left-3 rounded-sm bg-crimson px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-white">${story.category}</span>
+          </span>
+          <span class="flex flex-1 flex-col p-5">
+            <small class="text-[10px] font-bold uppercase tracking-wider text-slateMuted">${story.date.toLocaleUpperCase('id')}</small>
+            <b class="mt-2 font-serif-display text-lg font-semibold leading-snug text-ink group-hover:text-royal">${story.title}</b>
+            <span class="mt-auto pt-4 text-xs font-bold text-crimson">Baca cerita →</span>
+          </span>
+        </a>`).join('');
     }
   </script>
 </body>
 </html>
-
-
-
-

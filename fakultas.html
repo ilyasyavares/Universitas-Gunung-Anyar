@@ -3,58 +3,412 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Fakultas dan Program Studi — UGA</title>
-  <link rel="stylesheet" href="style.css">
-  <script defer src="script.js"></script>
-  <link rel="stylesheet" href="blue-theme.css">
+  <meta name="description" content="Daftar 6 Fakultas, 30 Program Studi Sarjana (S1), dan 5 Program Magister (S2) di Universitas Gunung Anyar.">
+  <title>Fakultas dan Program Studi — Universitas Gunung Anyar</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: '#0B2A5B',
+            royal: '#0F62A4',
+            crimson: '#C9182B',
+            crimsonDark: '#A31222',
+            ice: '#F3F6FA',
+            ink: '#10203A',
+            slateMuted: '#5A6B82'
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            serif: ['"Playfair Display"', 'Georgia', 'serif']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="home.css">
+  <script defer src="home.js"></script>
 </head>
-<body>
-<header>
-  <a class="brand" href="index.html"><img src="logo-uga.png" alt="Logo Universitas Gunung Anyar"></a>
-  <button class="menu" aria-label="Buka menu" aria-expanded="false">&#9776;</button>
-  <nav aria-label="Navigasi utama">
-    <a href="index.html">Beranda</a><a href="fakultas.html">Fakultas dan Program Studi</a>
-    <a href="fasilitas.html">Fasilitas</a><a href="berita.html">Berita</a>
-    <a href="pmb.html">PMB</a><a href="profil.html">Profil dan Kontak</a>
-  </nav>
-  <a class="cta" href="pmb.html">Daftar sekarang</a>
-</header>
-<main>
-  <section class="section">
-    <small class="eyebrow">6 FAKULTAS | 30 PROGRAM S1 | 5 PROGRAM S2</small>
-    <h2>Daftar Fakultas dan Program Studi</h2>
-    <div class="cards programs">
-      <article><small>PROGRAM SARJANA</small><h3>Fakultas Kedokteran</h3><ul>
-        <li>Pendidikan Dokter (S1)</li><li>Pendidikan Dokter Gigi (S1)</li><li>Ilmu Keperawatan (S1)</li><li>Farmasi (S1)</li><li>Kebidanan (S1)</li>
-      </ul></article>
-      <article><small>PROGRAM SARJANA</small><h3>Fakultas Teknik</h3><ul>
-        <li>Teknik Informatika / Ilmu Komputer (S1)</li><li>Teknik Sipil (S1)</li><li>Teknik Elektro (S1)</li><li>Teknik Mesin (S1)</li><li>Arsitektur (S1)</li>
-      </ul></article>
-      <article><small>PROGRAM SARJANA</small><h3>Fakultas Ekonomi dan Bisnis</h3><ul>
-        <li>Manajemen (S1)</li><li>Akuntansi (S1)</li><li>Ilmu Ekonomi / Ekonomi Pembangunan (S1)</li><li>Ekonomi Islam / Ekonomi Syariah (S1)</li><li>Bisnis Digital (S1)</li>
-      </ul></article>
-      <article><small>PROGRAM SARJANA</small><h3>Fakultas Hukum</h3><ul>
-        <li>Ilmu Hukum (S1)</li><li>Hukum Bisnis / Hukum Ekonomi (S1)</li><li>Hukum Pidana (S1)</li><li>Hukum Perdata (S1)</li><li>Hukum Internasional (S1)</li>
-      </ul></article>
-      <article><small>PROGRAM SARJANA</small><h3>Fakultas Bahasa dan Seni</h3><ul>
-        <li>Sastra Inggris (S1)</li><li>Sastra Indonesia (S1)</li><li>Pendidikan Bahasa Inggris (S1)</li><li>Desain Komunikasi Visual / DKV (S1)</li><li>Seni Musik / Seni Tari (S1)</li>
-      </ul></article>
-      <article><small>PROGRAM SARJANA</small><h3>Fakultas Ilmu Sosial dan Ilmu Politik</h3><ul>
-        <li>Ilmu Komunikasi (S1)</li><li>Hubungan Internasional (S1)</li><li>Ilmu Politik (S1)</li><li>Administrasi Publik / Administrasi Negara (S1)</li><li>Sosiologi (S1)</li>
-      </ul></article>
-      <article class="postgraduate"><small>PROGRAM PASCASARJANA</small><h3>Jenjang Magister (S2)</h3><ul>
-        <li>Magister Kesehatan Masyarakat <span>Perwakilan Fakultas Kedokteran</span></li>
-        <li>Magister Teknik Informatika <span>Perwakilan Fakultas Teknik</span></li>
-        <li>Magister Manajemen <span>Perwakilan Fakultas Ekonomi dan Bisnis</span></li>
-        <li>Magister Ilmu Hukum <span>Perwakilan Fakultas Hukum</span></li>
-        <li>Magister Ilmu Komunikasi / Kajian Budaya dan Media <span>Perwakilan Fakultas Ilmu Sosial dan Ilmu Politik serta Fakultas Bahasa dan Seni</span></li>
-      </ul></article>
+<body class="bg-white text-ink antialiased selection:bg-crimson selection:text-white">
+
+  <!-- Top Utility Bar -->
+  <div class="hidden md:block border-b border-slate-200 bg-white text-xs text-slateMuted">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-2">
+      <div class="flex items-center gap-6">
+        <a href="mailto:humas@uga.ac.id" class="inline-flex items-center gap-1.5 hover:text-navy transition-colors">
+          <svg class="h-3.5 w-3.5 text-crimson" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          humas@uga.ac.id
+        </a>
+        <a href="tel:+6281273649051" class="inline-flex items-center gap-1.5 hover:text-navy transition-colors">
+          <svg class="h-3.5 w-3.5 text-crimson" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          +62 812-7364-9051
+        </a>
+        <span class="inline-flex items-center gap-1.5">
+          <svg class="h-3.5 w-3.5 text-royal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          Jl. Raya Gunung Anyar, Surabaya
+        </span>
+      </div>
+      <div class="flex items-center gap-5 font-medium">
+        <a href="kunjungan-kampus.html" class="hover:text-navy transition-colors">Kunjungan Kampus</a>
+        <a href="profil.html#lokasi-kampus" class="hover:text-navy transition-colors">Peta Kampus</a>
+        <a href="pmb.html" class="text-crimson font-semibold hover:text-crimsonDark transition-colors">PMB 2027/2028</a>
+      </div>
     </div>
-    <aside class="banner faculty-banner"><h2>Awali Perjalanan Akademik Anda Bersama Universitas Gunung Anyar</h2><a class="button" href="pmb.html">Panduan Pendaftaran</a></aside>
-  </section>
-</main>
-<footer><a class="brand" href="index.html"><img src="logo-uga.png" alt="Logo Universitas Gunung Anyar"></a><span>Belajar. Bertumbuh. Berdampak.</span><a href="profil.html#kontak">Kontak</a><a href="berita.html">Berita</a><small>© 2026 Universitas Gunung Anyar</small></footer>
+  </div>
+
+  <!-- Main Sticky Header -->
+  <header id="site-header" class="sticky top-0 z-40 border-b border-slate-200/80 bg-white/95 backdrop-blur transition-shadow duration-300">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-3.5">
+      <a href="index.html" class="flex items-center gap-3 group">
+        <img src="logo-uga.png" alt="Logo Universitas Gunung Anyar" class="h-11 w-11 rounded-full object-cover ring-1 ring-slate-200 transition-transform duration-300 group-hover:scale-105">
+        <div class="leading-tight">
+          <span class="block text-sm font-extrabold tracking-tight text-navy">Universitas Gunung Anyar</span>
+          <span class="block text-[10px] font-semibold uppercase tracking-widest text-royal">Est. 2020 · Surabaya</span>
+        </div>
+      </a>
+
+      <nav id="desktop-nav" class="hidden lg:flex items-center gap-7 text-sm font-semibold text-ink" aria-label="Navigasi utama">
+        <a href="index.html" class="hover:text-royal transition-colors">Beranda</a>
+        <a href="fakultas.html" class="text-crimson transition-colors" aria-current="page">Fakultas &amp; Prodi</a>
+        <a href="fasilitas.html" class="hover:text-royal transition-colors">Fasilitas</a>
+        <a href="berita.html" class="hover:text-royal transition-colors">Berita</a>
+        <a href="pmb.html" class="hover:text-royal transition-colors">PMB</a>
+        <a href="kunjungan-kampus.html" class="hover:text-royal transition-colors">Kunjungan</a>
+        <a href="profil.html" class="hover:text-royal transition-colors">Profil &amp; Kontak</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="pmb.html" class="hidden sm:inline-flex items-center gap-2 rounded bg-crimson px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-white shadow-sm hover:bg-crimsonDark transition-colors">
+          Daftar Sekarang
+          <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+        <button id="mobile-menu-btn" type="button" class="lg:hidden inline-flex h-10 w-10 items-center justify-center rounded border border-slate-200 text-navy hover:bg-ice transition-colors" aria-label="Buka menu navigasi" aria-expanded="false">
+          <svg id="menu-icon-open" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          <svg id="menu-icon-close" class="hidden h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-nav" class="hidden lg:hidden border-t border-slate-200 bg-white px-6 py-4 shadow-lg">
+      <nav class="flex flex-col gap-3 text-sm font-semibold text-ink" aria-label="Navigasi seluler">
+        <a href="index.html" class="py-1 hover:text-royal">Beranda</a>
+        <a href="fakultas.html" class="text-crimson py-1">Fakultas &amp; Program Studi</a>
+        <a href="fasilitas.html" class="py-1 hover:text-royal">Fasilitas</a>
+        <a href="berita.html" class="py-1 hover:text-royal">Berita</a>
+        <a href="pmb.html" class="py-1 hover:text-royal">Penerimaan Mahasiswa Baru</a>
+        <a href="kunjungan-kampus.html" class="py-1 hover:text-royal">Kunjungan Kampus</a>
+        <a href="profil.html" class="py-1 hover:text-royal">Profil &amp; Kontak</a>
+        <a href="pmb.html" class="mt-2 inline-flex justify-center rounded bg-crimson px-4 py-2.5 text-xs font-bold uppercase tracking-wider text-white">Daftar Sekarang</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Hero -->
+    <section class="relative overflow-hidden bg-navy text-white">
+      <img src="https://uinsa.ac.id/wp-content/uploads/2023/01/83.jpg"
+           onerror="this.onerror=null;this.src='kampus-gunung-anyar.jpg';"
+           alt="Gedung perkuliahan Kampus Gunung Anyar Surabaya"
+           class="absolute inset-0 h-full w-full object-cover object-center opacity-30">
+      <div class="absolute inset-0 bg-gradient-to-r from-navy via-navy/90 to-royal/65"></div>
+
+      <div class="relative mx-auto max-w-7xl px-6 py-16 lg:py-24">
+        <div class="max-w-3xl" data-reveal="left">
+          <span class="inline-flex items-center gap-2 rounded-sm bg-crimson px-3 py-1 text-[10px] font-extrabold uppercase tracking-[0.18em] text-white">
+            6 Fakultas · 30 Program S1 · 5 Program S2
+          </span>
+          <h1 class="mt-5 font-serif-display text-4xl font-semibold leading-tight sm:text-5xl">
+            Fakultas dan <span class="italic text-blue-200">Program Studi</span>
+          </h1>
+          <p class="mt-4 max-w-2xl text-sm leading-relaxed text-slate-200 sm:text-base">
+            Pendidikan lintas bidang di Universitas Gunung Anyar dirancang untuk menghubungkan penguasaan ilmu pengetahuan dengan praktik nyata di dunia kerja dan masyarakat.
+          </p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="#daftar-fakultas" class="inline-flex items-center gap-2 rounded bg-crimson px-6 py-3 text-xs font-bold uppercase tracking-wider text-white hover:bg-crimsonDark transition-colors">
+              Lihat Program Sarjana (S1)
+            </a>
+            <a href="#magister" class="inline-flex items-center gap-2 rounded bg-white px-6 py-3 text-xs font-bold uppercase tracking-wider text-navy hover:bg-ice transition-colors">
+              Program Magister (S2)
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 Fakultas Grid -->
+    <section id="daftar-fakultas" class="bg-ice py-20 lg:py-24">
+      <div class="mx-auto max-w-7xl px-6">
+        <div class="flex flex-col justify-between gap-4 md:flex-row md:items-end" data-reveal>
+          <div>
+            <span class="text-[11px] font-extrabold uppercase tracking-[0.16em] text-crimson">Program Sarjana (S1)</span>
+            <h2 class="mt-2 font-serif-display text-3xl font-semibold text-ink sm:text-4xl">Daftar Fakultas dan Program Studi</h2>
+          </div>
+          <p class="max-w-md text-xs leading-relaxed text-slateMuted">
+            Pilih bidang studi yang sesuai minat dan rencana karier Anda dari enam fakultas unggulan UGA.
+          </p>
+        </div>
+
+        <div class="mt-12 grid grid-cols-1 gap-7 md:grid-cols-2 lg:grid-cols-3">
+          <!-- Fakultas Kedokteran -->
+          <article class="group flex flex-col overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg" data-reveal style="--reveal-delay: 0ms">
+            <div class="relative h-48 overflow-hidden bg-navy">
+              <img src="fasilitas-klinik.jpg" alt="Fakultas Kedokteran Universitas Gunung Anyar" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy">
+              <div class="absolute inset-0 bg-gradient-to-t from-navy/85 via-navy/25 to-transparent"></div>
+              <span class="absolute left-4 top-4 rounded-sm bg-crimson px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-white">Program Sarjana</span>
+              <h3 class="absolute bottom-4 left-4 right-4 font-serif-display text-xl font-semibold text-white">Fakultas Kedokteran</h3>
+            </div>
+            <div class="flex-1 p-6">
+              <ul class="space-y-2.5 text-xs font-medium text-ink">
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-crimson"></span>Pendidikan Dokter (S1)</li>
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-crimson"></span>Pendidikan Dokter Gigi (S1)</li>
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-crimson"></span>Ilmu Keperawatan (S1)</li>
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-crimson"></span>Farmasi (S1)</li>
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-crimson"></span>Kebidanan (S1)</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Fakultas Teknik -->
+          <article class="group flex flex-col overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg" data-reveal style="--reveal-delay: 70ms">
+            <div class="relative h-48 overflow-hidden bg-navy">
+              <img src="fasilitas-laboratorium.jpg" alt="Fakultas Teknik Universitas Gunung Anyar" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy">
+              <div class="absolute inset-0 bg-gradient-to-t from-navy/85 via-navy/25 to-transparent"></div>
+              <span class="absolute left-4 top-4 rounded-sm bg-royal px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-white">Program Sarjana</span>
+              <h3 class="absolute bottom-4 left-4 right-4 font-serif-display text-xl font-semibold text-white">Fakultas Teknik</h3>
+            </div>
+            <div class="flex-1 p-6">
+              <ul class="space-y-2.5 text-xs font-medium text-ink">
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-royal"></span>Teknik Informatika / Ilmu Komputer (S1)</li>
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-royal"></span>Teknik Sipil (S1)</li>
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-royal"></span>Teknik Elektro (S1)</li>
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-royal"></span>Teknik Mesin (S1)</li>
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-royal"></span>Arsitektur (S1)</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Fakultas Ekonomi dan Bisnis -->
+          <article class="group flex flex-col overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg" data-reveal style="--reveal-delay: 140ms">
+            <div class="relative h-48 overflow-hidden bg-navy">
+              <img src="fasilitas-inovasi.jpg" alt="Fakultas Ekonomi dan Bisnis Universitas Gunung Anyar" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy">
+              <div class="absolute inset-0 bg-gradient-to-t from-navy/85 via-navy/25 to-transparent"></div>
+              <span class="absolute left-4 top-4 rounded-sm bg-crimson px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-white">Program Sarjana</span>
+              <h3 class="absolute bottom-4 left-4 right-4 font-serif-display text-xl font-semibold text-white">Fakultas Ekonomi dan Bisnis</h3>
+            </div>
+            <div class="flex-1 p-6">
+              <ul class="space-y-2.5 text-xs font-medium text-ink">
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-crimson"></span>Manajemen (S1)</li>
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-crimson"></span>Akuntansi (S1)</li>
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-crimson"></span>Ilmu Ekonomi / Ekonomi Pembangunan (S1)</li>
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-crimson"></span>Ekonomi Islam / Ekonomi Syariah (S1)</li>
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-crimson"></span>Bisnis Digital (S1)</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Fakultas Hukum -->
+          <article class="group flex flex-col overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg" data-reveal style="--reveal-delay: 0ms">
+            <div class="relative h-48 overflow-hidden bg-navy">
+              <img src="fasilitas-auditorium.jpg" alt="Fakultas Hukum Universitas Gunung Anyar" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy">
+              <div class="absolute inset-0 bg-gradient-to-t from-navy/85 via-navy/25 to-transparent"></div>
+              <span class="absolute left-4 top-4 rounded-sm bg-royal px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-white">Program Sarjana</span>
+              <h3 class="absolute bottom-4 left-4 right-4 font-serif-display text-xl font-semibold text-white">Fakultas Hukum</h3>
+            </div>
+            <div class="flex-1 p-6">
+              <ul class="space-y-2.5 text-xs font-medium text-ink">
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-royal"></span>Ilmu Hukum (S1)</li>
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-royal"></span>Hukum Bisnis / Hukum Ekonomi (S1)</li>
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-royal"></span>Hukum Pidana (S1)</li>
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-royal"></span>Hukum Perdata (S1)</li>
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-royal"></span>Hukum Internasional (S1)</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Fakultas Bahasa dan Seni -->
+          <article class="group flex flex-col overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg" data-reveal style="--reveal-delay: 70ms">
+            <div class="relative h-48 overflow-hidden bg-navy">
+              <img src="fasilitas-musik.jpg" alt="Fakultas Bahasa dan Seni Universitas Gunung Anyar" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy">
+              <div class="absolute inset-0 bg-gradient-to-t from-navy/85 via-navy/25 to-transparent"></div>
+              <span class="absolute left-4 top-4 rounded-sm bg-crimson px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-white">Program Sarjana</span>
+              <h3 class="absolute bottom-4 left-4 right-4 font-serif-display text-xl font-semibold text-white">Fakultas Bahasa dan Seni</h3>
+            </div>
+            <div class="flex-1 p-6">
+              <ul class="space-y-2.5 text-xs font-medium text-ink">
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-crimson"></span>Sastra Inggris (S1)</li>
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-crimson"></span>Sastra Indonesia (S1)</li>
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-crimson"></span>Pendidikan Bahasa Inggris (S1)</li>
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-crimson"></span>Desain Komunikasi Visual / DKV (S1)</li>
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-crimson"></span>Seni Musik / Seni Tari (S1)</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Fakultas Ilmu Sosial dan Ilmu Politik -->
+          <article class="group flex flex-col overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg" data-reveal style="--reveal-delay: 140ms">
+            <div class="relative h-48 overflow-hidden bg-navy">
+              <img src="news-lecture.jpg" alt="Fakultas Ilmu Sosial dan Ilmu Politik Universitas Gunung Anyar" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy">
+              <div class="absolute inset-0 bg-gradient-to-t from-navy/85 via-navy/25 to-transparent"></div>
+              <span class="absolute left-4 top-4 rounded-sm bg-royal px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-white">Program Sarjana</span>
+              <h3 class="absolute bottom-4 left-4 right-4 font-serif-display text-xl font-semibold text-white">Fakultas Ilmu Sosial dan Ilmu Politik</h3>
+            </div>
+            <div class="flex-1 p-6">
+              <ul class="space-y-2.5 text-xs font-medium text-ink">
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-royal"></span>Ilmu Komunikasi (S1)</li>
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-royal"></span>Hubungan Internasional (S1)</li>
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-royal"></span>Ilmu Politik (S1)</li>
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-royal"></span>Administrasi Publik / Administrasi Negara (S1)</li>
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-royal"></span>Sosiologi (S1)</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <!-- Program Pascasarjana (S2) -->
+        <article id="magister" class="mt-10 overflow-hidden rounded-md border border-slate-200 border-t-4 border-t-crimson bg-white p-8 shadow-sm" data-reveal>
+          <div class="flex flex-col justify-between gap-4 border-b border-slate-200 pb-6 md:flex-row md:items-center">
+            <div>
+              <span class="text-[10px] font-extrabold uppercase tracking-[0.16em] text-crimson">Program Pascasarjana</span>
+              <h3 class="mt-1.5 font-serif-display text-2xl font-semibold text-ink sm:text-3xl">Jenjang Magister (S2)</h3>
+            </div>
+            <p class="max-w-md text-xs leading-relaxed text-slateMuted">
+              Lima program magister lintas fakultas yang dirancang untuk memperdalam riset, kepemimpinan, dan keahlian profesional.
+            </p>
+          </div>
+
+          <ul class="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
+            <li class="rounded border border-slate-200 bg-ice p-4">
+              <strong class="block text-sm font-bold text-navy">Magister Kesehatan Masyarakat</strong>
+              <span class="mt-1 block text-[11px] text-slateMuted">Perwakilan Fakultas Kedokteran</span>
+            </li>
+            <li class="rounded border border-slate-200 bg-ice p-4">
+              <strong class="block text-sm font-bold text-navy">Magister Teknik Informatika</strong>
+              <span class="mt-1 block text-[11px] text-slateMuted">Perwakilan Fakultas Teknik</span>
+            </li>
+            <li class="rounded border border-slate-200 bg-ice p-4">
+              <strong class="block text-sm font-bold text-navy">Magister Manajemen</strong>
+              <span class="mt-1 block text-[11px] text-slateMuted">Perwakilan Fakultas Ekonomi dan Bisnis</span>
+            </li>
+            <li class="rounded border border-slate-200 bg-ice p-4">
+              <strong class="block text-sm font-bold text-navy">Magister Ilmu Hukum</strong>
+              <span class="mt-1 block text-[11px] text-slateMuted">Perwakilan Fakultas Hukum</span>
+            </li>
+            <li class="rounded border border-slate-200 bg-ice p-4 md:col-span-2">
+              <strong class="block text-sm font-bold text-navy">Magister Ilmu Komunikasi / Kajian Budaya dan Media</strong>
+              <span class="mt-1 block text-[11px] text-slateMuted">Perwakilan Fakultas Ilmu Sosial dan Ilmu Politik serta Fakultas Bahasa dan Seni</span>
+            </li>
+          </ul>
+        </article>
+
+        <!-- CTA Banner -->
+        <aside class="mt-12 flex flex-col items-start justify-between gap-6 rounded-md bg-gradient-to-r from-royal via-[#0d4a8a] to-navy p-8 text-white shadow-lg md:flex-row md:items-center" data-reveal>
+          <div>
+            <span class="text-[10px] font-bold uppercase tracking-[0.16em] text-blue-200">Penerimaan Mahasiswa Baru</span>
+            <h2 class="mt-1.5 font-serif-display text-2xl font-semibold sm:text-3xl">Awali Perjalanan Akademik Anda Bersama Universitas Gunung Anyar</h2>
+          </div>
+          <a href="pmb.html" class="shrink-0 rounded bg-crimson px-6 py-3.5 text-xs font-bold uppercase tracking-wider text-white shadow hover:bg-crimsonDark transition-colors">
+            Panduan Pendaftaran →
+          </a>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- Two-Tier Blue Footer -->
+  <footer>
+    <div class="bg-royal py-12 text-white">
+      <div class="mx-auto grid max-w-7xl grid-cols-2 gap-8 px-6 md:grid-cols-4">
+        <div>
+          <h3 class="text-xs font-extrabold uppercase tracking-widest text-blue-100">Tentang UGA</h3>
+          <ul class="mt-4 space-y-2.5 text-xs text-blue-100/90">
+            <li><a href="profil.html#sejarah" class="hover:text-white hover:underline">Sejarah Kampus</a></li>
+            <li><a href="profil.html#visi-misi" class="hover:text-white hover:underline">Visi &amp; Misi</a></li>
+            <li><a href="profil.html#nilai-utama" class="hover:text-white hover:underline">Nilai Utama</a></li>
+            <li><a href="profil.html#struktur-organisasi" class="hover:text-white hover:underline">Struktur Organisasi</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-xs font-extrabold uppercase tracking-widest text-blue-100">Akademik</h3>
+          <ul class="mt-4 space-y-2.5 text-xs text-blue-100/90">
+            <li><a href="fakultas.html" class="hover:text-white hover:underline">6 Fakultas UGA</a></li>
+            <li><a href="fakultas.html#daftar-fakultas" class="hover:text-white hover:underline">Program Sarjana (S1)</a></li>
+            <li><a href="fakultas.html#magister" class="hover:text-white hover:underline">Program Magister (S2)</a></li>
+            <li><a href="berita.html" class="hover:text-white hover:underline">Riset &amp; Prestasi</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-xs font-extrabold uppercase tracking-widest text-blue-100">Fasilitas</h3>
+          <ul class="mt-4 space-y-2.5 text-xs text-blue-100/90">
+            <li><a href="detail-fasilitas.html?f=perpustakaan" class="hover:text-white hover:underline">Perpustakaan 24/7</a></li>
+            <li><a href="detail-fasilitas.html?f=laboratorium" class="hover:text-white hover:underline">Laboratorium Terpadu</a></li>
+            <li><a href="detail-fasilitas.html?f=innovation-hub" class="hover:text-white hover:underline">Innovation Hub</a></li>
+            <li><a href="fasilitas.html" class="hover:text-white hover:underline">Semua 12 Fasilitas</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-xs font-extrabold uppercase tracking-widest text-blue-100">Penerimaan</h3>
+          <ul class="mt-4 space-y-2.5 text-xs text-blue-100/90">
+            <li><a href="pmb.html" class="hover:text-white hover:underline">Info PMB 2027/2028</a></li>
+            <li><a href="pmb.html#formulir" class="hover:text-white hover:underline">Formulir Pendaftaran</a></li>
+            <li><a href="kunjungan-kampus.html" class="hover:text-white hover:underline">Kunjungan Kampus</a></li>
+            <li><a href="profil.html#kontak" class="hover:text-white hover:underline">Hubungi Humas</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="bg-navy py-14 text-white">
+      <div class="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-6 md:grid-cols-12">
+        <div class="md:col-span-5">
+          <a href="index.html" class="inline-flex items-center gap-3">
+            <img src="logo-uga.png" alt="Logo Universitas Gunung Anyar" class="h-12 w-12 rounded-full object-cover ring-2 ring-white/20">
+            <div>
+              <span class="block font-serif-display text-lg font-semibold">Universitas Gunung Anyar</span>
+              <span class="block text-xs text-blue-200">Excellence in Learning Innovation</span>
+            </div>
+          </a>
+          <p class="mt-4 max-w-sm text-xs leading-relaxed text-slate-300">
+            Ruang belajar inklusif di Surabaya yang menghubungkan ilmu pengetahuan, inovasi teknologi, dan pengabdian masyarakat.
+          </p>
+        </div>
+        <div class="md:col-span-3 text-xs">
+          <h4 class="font-bold uppercase tracking-wider text-blue-200">Kontak Kampus</h4>
+          <p class="mt-3 leading-relaxed text-slate-300">
+            Jl. Raya Gunung Anyar, Surabaya<br>
+            Jawa Timur 60294
+          </p>
+          <p class="mt-3 text-slate-300">
+            Telp: <a href="tel:+6281273649051" class="text-white hover:underline">+62 812-7364-9051</a><br>
+            Email: <a href="mailto:humas@uga.ac.id" class="text-white hover:underline">humas@uga.ac.id</a>
+          </p>
+        </div>
+        <div class="md:col-span-4">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-blue-200">Info &amp; Kabar PMB</h4>
+          <p class="mt-2 text-xs text-slate-300">Masukkan email untuk menerima informasi jadwal pendaftaran mahasiswa baru UGA.</p>
+          <form id="footer-newsletter-form" class="mt-4 flex flex-col gap-2.5 sm:flex-row">
+            <label for="newsletter-email" class="sr-only">Alamat email</label>
+            <input id="newsletter-email" type="email" required placeholder="nama@email.com" class="w-full rounded bg-white px-3.5 py-2.5 text-xs text-ink placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-crimson">
+            <button type="submit" class="shrink-0 rounded bg-crimson px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-white hover:bg-crimsonDark transition-colors">Langganan</button>
+          </form>
+          <p id="newsletter-status" class="mt-2 text-[11px] text-blue-200" aria-live="polite"></p>
+        </div>
+      </div>
+      <div class="mx-auto mt-10 flex max-w-7xl flex-col items-center justify-between gap-4 border-t border-white/10 px-6 pt-6 text-[11px] text-slate-400 sm:flex-row">
+        <span>© 2026 Universitas Gunung Anyar. Belajar. Bertumbuh. Berdampak.</span>
+        <div class="flex items-center gap-5">
+          <a href="profil.html#kontak" class="hover:text-white">Kontak</a>
+          <a href="berita.html" class="hover:text-white">Berita</a>
+          <a href="pmb.html" class="hover:text-white">PMB</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button id="back-to-top" type="button" aria-label="Kembali ke atas"
+          class="pointer-events-none fixed bottom-6 right-6 z-40 inline-flex h-11 w-11 translate-y-4 items-center justify-center rounded-full bg-crimson text-white opacity-0 shadow-lg transition-all duration-300 hover:bg-crimsonDark focus:outline-none focus:ring-2 focus:ring-navy">
+    <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m18 15-6-6-6 6"/></svg>
+  </button>
+
 </body>
 </html>
-
-
