@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Daftar sumber dan lisensi setiap foto yang dipakai di situs Universitas Gunung Anyar.">
+  <title>Kredit Foto — UGA</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="tailwind-config.js"></script>
+  <link rel="stylesheet" href="home.css">
+  <script defer src="home.js"></script>
+</head>
+<body class="bg-white text-ink antialiased selection:bg-crimson selection:text-white">
+
+  <!-- Top Utility Bar -->
+  <div class="hidden md:block border-b border-slate-200 bg-white text-xs text-slateMuted">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-2">
+      <div class="flex items-center gap-6">
+        <a href="mailto:humas@uga.ac.id" class="inline-flex items-center gap-1.5 hover:text-navy transition-colors">
+          <svg class="h-3.5 w-3.5 text-crimson" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          humas@uga.ac.id
+        </a>
+        <a href="tel:+6281273649051" class="inline-flex items-center gap-1.5 hover:text-navy transition-colors">
+          <svg class="h-3.5 w-3.5 text-crimson" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          +62 812-7364-9051
+        </a>
+        <span class="inline-flex items-center gap-1.5">
+          <svg class="h-3.5 w-3.5 text-royal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          Jl. Raya Gunung Anyar, Surabaya
+        </span>
+      </div>
+      <div class="flex items-center gap-5 font-medium">
+        <a href="kunjungan-kampus.html" class="text-navy font-semibold">Kunjungan Kampus</a>
+        <a href="profil.html#lokasi-kampus" class="hover:text-navy transition-colors">Peta Kampus</a>
+        <a href="pmb.html" class="text-crimson font-semibold hover:text-crimsonDark transition-colors">PMB 2027/2028</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Sticky Header -->
+  <header id="site-header" class="sticky top-0 z-40 border-b border-slate-200/80 bg-white/95 backdrop-blur transition-shadow duration-300">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-3.5">
+      <a href="index.html" class="flex items-center gap-3 group">
+        <img src="images/logo-uga.png" alt="Logo Universitas Gunung Anyar" class="h-11 w-11 rounded-full object-cover ring-1 ring-slate-200 transition-transform duration-300 group-hover:scale-105">
+        <div class="leading-tight">
+          <span class="block text-sm font-extrabold tracking-tight text-navy">Universitas Gunung Anyar</span>
+          <span class="block text-[10px] font-semibold uppercase tracking-widest text-royal">Est. 2020 · Surabaya</span>
+        </div>
+      </a>
+
+      <nav id="desktop-nav" class="hidden lg:flex items-center gap-7 text-sm font-semibold text-ink" aria-label="Navigasi utama">
+        <a href="index.html" class="hover:text-royal transition-colors">Beranda</a>
+        <a href="fakultas.html" class="hover:text-royal transition-colors">Fakultas &amp; Prodi</a>
+        <a href="fasilitas.html" class="hover:text-royal transition-colors">Fasilitas</a>
+        <a href="berita.html" class="hover:text-royal transition-colors">Berita</a>
+        <a href="pmb.html" class="hover:text-royal transition-colors">PMB</a>
+        <a href="kunjungan-kampus.html" class="text-crimson transition-colors" aria-current="page">Kunjungan</a>
+        <a href="profil.html" class="hover:text-royal transition-colors">Profil &amp; Kontak</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="pmb.html" class="hidden sm:inline-flex items-center gap-2 rounded bg-crimson px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-white shadow-sm hover:bg-crimsonDark transition-colors">
+          Daftar Sekarang
+          <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+        <button id="mobile-menu-btn" type="button" class="lg:hidden inline-flex h-10 w-10 items-center justify-center rounded border border-slate-200 text-navy hover:bg-ice transition-colors" aria-label="Buka menu navigasi" aria-expanded="false">
+          <svg id="menu-icon-open" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          <svg id="menu-icon-close" class="hidden h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-nav" class="hidden lg:hidden border-t border-slate-200 bg-white px-6 py-4 shadow-lg">
+      <nav class="flex flex-col gap-3 text-sm font-semibold text-ink" aria-label="Navigasi seluler">
+        <a href="index.html" class="py-1 hover:text-royal">Beranda</a>
+        <a href="fakultas.html" class="py-1 hover:text-royal">Fakultas &amp; Program Studi</a>
+        <a href="fasilitas.html" class="py-1 hover:text-royal">Fasilitas</a>
+        <a href="berita.html" class="py-1 hover:text-royal">Berita</a>
+        <a href="pmb.html" class="py-1 hover:text-royal">Penerimaan Mahasiswa Baru</a>
+        <a href="kunjungan-kampus.html" class="text-crimson py-1">Kunjungan Kampus</a>
+        <a href="profil.html" class="py-1 hover:text-royal">Profil &amp; Kontak</a>
+        <a href="pmb.html" class="mt-2 inline-flex justify-center rounded bg-crimson px-4 py-2.5 text-xs font-bold uppercase tracking-wider text-white">Daftar Sekarang</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+  <section class="border-b border-slate-200 bg-gradient-to-br from-white via-ice to-blue-50">
+    <div class="mx-auto max-w-7xl px-6 py-16 sm:py-20">
+      <span class="text-[11px] font-extrabold uppercase tracking-[0.18em] text-crimson">Kredit Foto</span>
+      <h1 class="mt-4 max-w-3xl font-serif-display text-4xl font-semibold leading-tight text-ink sm:text-5xl">Sumber setiap gambar yang dipasang di situs UGA.</h1>
+      <p class="mt-4 max-w-2xl text-sm leading-relaxed text-slateMuted">Semua foto kini tersimpan di folder <code class="rounded bg-white px-1.5 py-0.5 text-[12px] text-navy ring-1 ring-slate-200">images/</code>. Daftar ini mencatat dari mana setiap gambar berasal agar penggunaannya jelas dan dapat dipertanggungjawabkan.</p>
+    </div>
+  </section>
+  <section class="mx-auto max-w-5xl px-6 py-14">
+    <section class="mt-12 first:mt-0"><div class="flex items-baseline justify-between gap-4"><h2 class="font-serif-display text-2xl font-semibold text-ink">Foto Pexels</h2><span class="text-[11px] font-bold uppercase tracking-widest text-royal">16 gambar</span></div><p class="mt-2 max-w-3xl text-xs leading-relaxed text-slateMuted">Lisensi Pexels: bebas dipakai untuk keperluan pribadi maupun komersial tanpa biaya. Atribusi tidak diwajibkan, tetapi dicantumkan di sini sebagai bentuk apresiasi.</p><ul class="mt-4"><li class="flex flex-col gap-1 border-b border-slate-200 py-3 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6"><span class="min-w-0 break-words text-xs text-ink"><code class="text-[11px] text-navy">images/fasilitas-perpustakaan.jpg</code><span class="text-slateMuted"> · Perpustakaan dan ruang baca</span></span><a class="text-xs font-semibold text-royal hover:underline" href="https://www.pexels.com/photo/the-interior-of-a-library-6549346/" target="_blank" rel="noreferrer">Pexels ↗</a></li><li class="flex flex-col gap-1 border-b border-slate-200 py-3 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6"><span class="min-w-0 break-words text-xs text-ink"><code class="text-[11px] text-navy">images/fasilitas-laboratorium.jpg</code><span class="text-slateMuted"> · Laboratorium terpadu</span></span><a class="text-xs font-semibold text-royal hover:underline" href="https://www.pexels.com/photo/laboratory-interior-3735741/" target="_blank" rel="noreferrer">Pexels ↗</a></li><li class="flex flex-col gap-1 border-b border-slate-200 py-3 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6"><span class="min-w-0 break-words text-xs text-ink"><code class="text-[11px] text-navy">images/fasilitas-student-commons.jpg</code><span class="text-slateMuted"> · Student commons</span></span><a class="text-xs font-semibold text-royal hover:underline" href="https://www.pexels.com/photo/university-students-studying-in-campus-lounge-34594743/" target="_blank" rel="noreferrer">Pexels ↗</a></li><li class="flex flex-col gap-1 border-b border-slate-200 py-3 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6"><span class="min-w-0 break-words text-xs text-ink"><code class="text-[11px] text-navy">images/fasilitas-olahraga.jpg</code><span class="text-slateMuted"> · Pusat olahraga</span></span><a class="text-xs font-semibold text-royal hover:underline" href="https://www.pexels.com/photo/soccer-balls-on-futsal-court-3846652/" target="_blank" rel="noreferrer">Pexels ↗</a></li><li class="flex flex-col gap-1 border-b border-slate-200 py-3 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6"><span class="min-w-0 break-words text-xs text-ink"><code class="text-[11px] text-navy">images/fasilitas-taman.jpg</code><span class="text-slateMuted"> · Taman kampus</span></span><a class="text-xs font-semibold text-royal hover:underline" href="https://www.pexels.com/photo/university-campus-by-lake-in-coral-gables-31085774/" target="_blank" rel="noreferrer">Pexels ↗</a></li><li class="flex flex-col gap-1 border-b border-slate-200 py-3 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6"><span class="min-w-0 break-words text-xs text-ink"><code class="text-[11px] text-navy">images/fasilitas-klinik.jpg</code><span class="text-slateMuted"> · Klinik dan layanan mahasiswa</span></span><a class="text-xs font-semibold text-royal hover:underline" href="https://www.pexels.com/photo/examination-room-in-hospital-8460234/" target="_blank" rel="noreferrer">Pexels ↗</a></li><li class="flex flex-col gap-1 border-b border-slate-200 py-3 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6"><span class="min-w-0 break-words text-xs text-ink"><code class="text-[11px] text-navy">images/fasilitas-masjid.jpg</code><span class="text-slateMuted"> · Masjid dan ruang ibadah</span></span><a class="text-xs font-semibold text-royal hover:underline" href="https://www.pexels.com/photo/interior-of-mosque-13345417/" target="_blank" rel="noreferrer">Pexels ↗</a></li><li class="flex flex-col gap-1 border-b border-slate-200 py-3 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6"><span class="min-w-0 break-words text-xs text-ink"><code class="text-[11px] text-navy">images/fasilitas-auditorium.jpg</code><span class="text-slateMuted"> · Auditorium kampus</span></span><a class="text-xs font-semibold text-royal hover:underline" href="https://www.pexels.com/photo/seats-in-an-auditorium-18650746/" target="_blank" rel="noreferrer">Pexels ↗</a></li><li class="flex flex-col gap-1 border-b border-slate-200 py-3 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6"><span class="min-w-0 break-words text-xs text-ink"><code class="text-[11px] text-navy">images/fasilitas-kantin.jpg</code><span class="text-slateMuted"> · Kantin kampus</span></span><a class="text-xs font-semibold text-royal hover:underline" href="https://www.pexels.com/photo/interior-of-university-canteen-15586789/" target="_blank" rel="noreferrer">Pexels ↗</a></li><li class="flex flex-col gap-1 border-b border-slate-200 py-3 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6"><span class="min-w-0 break-words text-xs text-ink"><code class="text-[11px] text-navy">images/fasilitas-asrama.jpg</code><span class="text-slateMuted"> · Asrama mahasiswa</span></span><a class="text-xs font-semibold text-royal hover:underline" href="https://www.pexels.com/photo/white-and-brown-wooden-bunk-bed-5137986/" target="_blank" rel="noreferrer">Pexels ↗</a></li><li class="flex flex-col gap-1 border-b border-slate-200 py-3 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6"><span class="min-w-0 break-words text-xs text-ink"><code class="text-[11px] text-navy">images/fasilitas-inovasi.jpg</code><span class="text-slateMuted"> · Innovation hub</span></span><a class="text-xs font-semibold text-royal hover:underline" href="https://www.pexels.com/photo/modern-coworking-space-with-diverse-team-working-39190565/" target="_blank" rel="noreferrer">Pexels ↗</a></li><li class="flex flex-col gap-1 border-b border-slate-200 py-3 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6"><span class="min-w-0 break-words text-xs text-ink"><code class="text-[11px] text-navy">images/fasilitas-musik.jpg</code><span class="text-slateMuted"> · Studio seni dan musik</span></span><a class="text-xs font-semibold text-royal hover:underline" href="https://www.pexels.com/photo/recording-studio-interior-7098166/" target="_blank" rel="noreferrer">Pexels ↗</a></li><li class="flex flex-col gap-1 border-b border-slate-200 py-3 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6"><span class="min-w-0 break-words text-xs text-ink"><code class="text-[11px] text-navy">images/pexels-5538001.jpg</code><span class="text-slateMuted"> · Mahasiswa membawa laptop dan buku catatan (beranda)</span></span><a class="text-xs font-semibold text-royal hover:underline" href="https://www.pexels.com/photo/5538001/" target="_blank" rel="noreferrer">Pexels ↗</a></li><li class="flex flex-col gap-1 border-b border-slate-200 py-3 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6"><span class="min-w-0 break-words text-xs text-ink"><code class="text-[11px] text-navy">images/pexels-6549642.jpg</code><span class="text-slateMuted"> · Mahasiswa belajar bersama di perpustakaan (beranda)</span></span><a class="text-xs font-semibold text-royal hover:underline" href="https://www.pexels.com/photo/6549642/" target="_blank" rel="noreferrer">Pexels ↗</a></li><li class="flex flex-col gap-1 border-b border-slate-200 py-3 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6"><span class="min-w-0 break-words text-xs text-ink"><code class="text-[11px] text-navy">images/pexels-8199161.jpg</code><span class="text-slateMuted"> · Potret mahasiswa Fakultas Teknik (beranda)</span></span><a class="text-xs font-semibold text-royal hover:underline" href="https://www.pexels.com/photo/8199161/" target="_blank" rel="noreferrer">Pexels ↗</a></li><li class="flex flex-col gap-1 border-b border-slate-200 py-3 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6"><span class="min-w-0 break-words text-xs text-ink"><code class="text-[11px] text-navy">images/pexels-5538344.jpg</code><span class="text-slateMuted"> · Potret alumni Fakultas Ekonomi dan Bisnis (beranda)</span></span><a class="text-xs font-semibold text-royal hover:underline" href="https://www.pexels.com/photo/5538344/" target="_blank" rel="noreferrer">Pexels ↗</a></li></ul></section><section class="mt-12 first:mt-0"><div class="flex items-baseline justify-between gap-4"><h2 class="font-serif-display text-2xl font-semibold text-ink">Foto Unsplash</h2><span class="text-[11px] font-bold uppercase tracking-widest text-royal">10 gambar</span></div><p class="mt-2 max-w-3xl text-xs leading-relaxed text-slateMuted">Lisensi Unsplash: bebas dipakai tanpa biaya. Atribusi tidak diwajibkan, tetapi nama fotografer dicantumkan bila diketahui.</p><ul class="mt-4"><li class="flex flex-col gap-1 border-b border-slate-200 py-3 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6"><span class="min-w-0 break-words text-xs text-ink"><code class="text-[11px] text-navy">images/riset-inovasi-unsplash.jpg</code><span class="text-slateMuted"> · Kolaborasi riset dan inovasi (beranda)</span></span><a class="text-xs font-semibold text-royal hover:underline" href="https://unsplash.com/photos/a-large-machine-in-a-large-building-pWUyHVJgLhg" target="_blank" rel="noreferrer">Homa Appliances / Unsplash ↗</a></li><li class="flex flex-col gap-1 border-b border-slate-200 py-3 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6"><span class="min-w-0 break-words text-xs text-ink"><code class="text-[11px] text-navy">images/news-industry.jpg</code><span class="text-slateMuted"> · Berita kolaborasi riset bersama mitra industri</span></span><a class="text-xs font-semibold text-royal hover:underline" href="https://unsplash.com/photos/a-large-machine-in-a-large-building-pWUyHVJgLhg" target="_blank" rel="noreferrer">Homa Appliances / Unsplash ↗</a></li><li class="flex flex-col gap-1 border-b border-slate-200 py-3 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6"><span class="min-w-0 break-words text-xs text-ink"><code class="text-[11px] text-navy">images/prestasi-unsplash.jpg</code><span class="text-slateMuted"> · Prestasi mahasiswa (beranda)</span></span><a class="text-xs font-semibold text-royal hover:underline" href="https://unsplash.com/photos/collection-of-trophies-and-awards-on-a-table-8MKdlDUdfco" target="_blank" rel="noreferrer">Charles R / Unsplash ↗</a></li><li class="flex flex-col gap-1 border-b border-slate-200 py-3 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6"><span class="min-w-0 break-words text-xs text-ink"><code class="text-[11px] text-navy">images/news-teamwork.jpg</code><span class="text-slateMuted"> · Mahasiswa bekerja sama mengembangkan gagasan</span></span><span class="text-xs font-semibold text-slateMuted">Denise Jans / Unsplash</span></li><li class="flex flex-col gap-1 border-b border-slate-200 py-3 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6"><span class="min-w-0 break-words text-xs text-ink"><code class="text-[11px] text-navy">images/news-lecture.jpg</code><span class="text-slateMuted"> · Suasana belajar dan pengajaran di kampus</span></span><span class="text-xs font-semibold text-slateMuted">Vitaly Gariev / Unsplash</span></li><li class="flex flex-col gap-1 border-b border-slate-200 py-3 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6"><span class="min-w-0 break-words text-xs text-ink"><code class="text-[11px] text-navy">images/news-graduates.jpg</code><span class="text-slateMuted"> · Wisudawan merayakan kelulusan</span></span><span class="text-xs font-semibold text-slateMuted">RUT MIIT / Unsplash</span></li><li class="flex flex-col gap-1 border-b border-slate-200 py-3 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6"><span class="min-w-0 break-words text-xs text-ink"><code class="text-[11px] text-navy">images/news-library.jpg</code><span class="text-slateMuted"> · Mahasiswa berdiskusi di perpustakaan</span></span><span class="text-xs font-semibold text-slateMuted">Zoshua Colah / Unsplash</span></li><li class="flex flex-col gap-1 border-b border-slate-200 py-3 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6"><span class="min-w-0 break-words text-xs text-ink"><code class="text-[11px] text-navy">images/news-compost.jpg</code><span class="text-slateMuted"> · Pengolahan kompos di lingkungan kampus</span></span><span class="text-xs font-semibold text-slateMuted">Madeline Daley / Unsplash</span></li><li class="flex flex-col gap-1 border-b border-slate-200 py-3 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6"><span class="min-w-0 break-words text-xs text-ink"><code class="text-[11px] text-navy">images/news-campus-event.jpg</code><span class="text-slateMuted"> · Kegiatan mahasiswa di kampus</span></span><span class="text-xs font-semibold text-slateMuted">Evan Marvell / Unsplash</span></li><li class="flex flex-col gap-1 border-b border-slate-200 py-3 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6"><span class="min-w-0 break-words text-xs text-ink"><code class="text-[11px] text-navy">images/news-mangrove.jpg</code><span class="text-slateMuted"> · Ekosistem mangrove untuk riset pesisir</span></span><span class="text-xs font-semibold text-slateMuted">Chris Grant / Unsplash</span></li></ul></section><section class="mt-12 first:mt-0"><div class="flex items-baseline justify-between gap-4"><h2 class="font-serif-display text-2xl font-semibold text-ink">Foto UIN Sunan Ampel Surabaya</h2><span class="text-[11px] font-bold uppercase tracking-widest text-royal">3 gambar</span></div><p class="mt-2 max-w-3xl text-xs leading-relaxed text-slateMuted">Foto resmi dari situs UIN Sunan Ampel Surabaya (uinsa.ac.id), dipakai untuk keperluan tugas pendidikan dengan atribusi kepada pemiliknya.</p><ul class="mt-4"><li class="flex flex-col gap-1 border-b border-slate-200 py-3 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6"><span class="min-w-0 break-words text-xs text-ink"><code class="text-[11px] text-navy">images/kampus-gunung-anyar.jpg</code><span class="text-slateMuted"> · Gedung kawasan Kampus Gunung Anyar</span></span><a class="text-xs font-semibold text-royal hover:underline" href="https://uinsa.ac.id/soft-launching-kampus-gununganyar-uinsa-bertekad-jadi-yang-pertama-dari-10-kampus-terbaik-asia" target="_blank" rel="noreferrer">UINSA ↗</a></li><li class="flex flex-col gap-1 border-b border-slate-200 py-3 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6"><span class="min-w-0 break-words text-xs text-ink"><code class="text-[11px] text-navy">images/penerimaan-uinsa.jpg</code><span class="text-slateMuted"> · Pembekalan mahasiswa baru di aula</span></span><a class="text-xs font-semibold text-royal hover:underline" href="https://uinsa.ac.id/pbak-2024-uinsa-desain-pembekalan-tiga-kaki" target="_blank" rel="noreferrer">UINSA ↗</a></li><li class="flex flex-col gap-1 border-b border-slate-200 py-3 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6"><span class="min-w-0 break-words text-xs text-ink"><code class="text-[11px] text-navy">images/uinsa-83.jpg</code><span class="text-slateMuted"> · Gedung kawasan Kampus Gunung Anyar (halaman profil)</span></span><a class="text-xs font-semibold text-royal hover:underline" href="https://uinsa.ac.id/wp-content/uploads/2023/01/83.jpg" target="_blank" rel="noreferrer">UINSA ↗</a></li></ul></section>
+    <section class="mt-12"><div class="flex items-baseline justify-between gap-4"><h2 class="font-serif-display text-2xl font-semibold text-ink">Aset logo</h2><span class="text-[11px] font-bold uppercase tracking-widest text-royal">1 gambar</span></div><p class="mt-2 max-w-3xl text-xs leading-relaxed text-slateMuted">Logo Universitas Gunung Anyar adalah aset dari proyek tugas ini, bukan foto pihak ketiga.</p><ul class="mt-4"><li class="flex flex-col gap-1 border-b border-slate-200 py-3 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6"><span class="text-xs text-ink"><code class="text-[11px] text-navy">images/logo-uga.png</code><span class="text-slateMuted"> · Logo Universitas Gunung Anyar</span></span><span class="text-xs font-semibold text-slateMuted">Aset proyek UGA</span></li></ul></section>
+    <p class="mt-12 rounded-md border border-slate-200 bg-ice p-4 text-xs leading-relaxed text-slateMuted">Universitas Gunung Anyar adalah unit fiktif dalam proyek tugas mata kuliah Literasi Digital. Foto-foto di atas dipakai sebagai ilustrasi suasana kampus.</p>
+  </section>
+</main>
+
+  <!-- Two-Tier Blue Footer -->
+  <footer>
+    <div class="bg-royal py-12 text-white">
+      <div class="mx-auto grid max-w-7xl grid-cols-2 gap-8 px-6 md:grid-cols-4">
+        <div>
+          <h3 class="text-xs font-extrabold uppercase tracking-widest text-blue-100">Tentang UGA</h3>
+          <ul class="mt-4 space-y-2.5 text-xs text-blue-100/90">
+            <li><a href="profil.html#sejarah" class="hover:text-white hover:underline">Sejarah Kampus</a></li>
+            <li><a href="profil.html#visi-misi" class="hover:text-white hover:underline">Visi &amp; Misi</a></li>
+            <li><a href="profil.html#nilai-utama" class="hover:text-white hover:underline">Nilai Utama</a></li>
+            <li><a href="profil.html#struktur-organisasi" class="hover:text-white hover:underline">Struktur Organisasi</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-xs font-extrabold uppercase tracking-widest text-blue-100">Akademik</h3>
+          <ul class="mt-4 space-y-2.5 text-xs text-blue-100/90">
+            <li><a href="fakultas.html" class="hover:text-white hover:underline">6 Fakultas UGA</a></li>
+            <li><a href="fakultas.html#daftar-fakultas" class="hover:text-white hover:underline">Program Sarjana (S1)</a></li>
+            <li><a href="fakultas.html#magister" class="hover:text-white hover:underline">Program Magister (S2)</a></li>
+            <li><a href="berita.html" class="hover:text-white hover:underline">Riset &amp; Prestasi</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-xs font-extrabold uppercase tracking-widest text-blue-100">Fasilitas</h3>
+          <ul class="mt-4 space-y-2.5 text-xs text-blue-100/90">
+            <li><a href="detail-fasilitas.html?f=perpustakaan" class="hover:text-white hover:underline">Perpustakaan 24/7</a></li>
+            <li><a href="detail-fasilitas.html?f=laboratorium" class="hover:text-white hover:underline">Laboratorium Terpadu</a></li>
+            <li><a href="detail-fasilitas.html?f=innovation-hub" class="hover:text-white hover:underline">Innovation Hub</a></li>
+            <li><a href="fasilitas.html" class="hover:text-white hover:underline">Semua 12 Fasilitas</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-xs font-extrabold uppercase tracking-widest text-blue-100">Penerimaan</h3>
+          <ul class="mt-4 space-y-2.5 text-xs text-blue-100/90">
+            <li><a href="pmb.html" class="hover:text-white hover:underline">Info PMB 2027/2028</a></li>
+            <li><a href="pmb.html#formulir" class="hover:text-white hover:underline">Formulir Pendaftaran</a></li>
+            <li><a href="kunjungan-kampus.html" class="hover:text-white hover:underline">Kunjungan Kampus</a></li>
+            <li><a href="profil.html#kontak" class="hover:text-white hover:underline">Hubungi Humas</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="bg-navy py-14 text-white">
+      <div class="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-6 md:grid-cols-12">
+        <div class="md:col-span-5">
+          <a href="index.html" class="inline-flex items-center gap-3">
+            <img src="images/logo-uga.png" alt="Logo Universitas Gunung Anyar" class="h-12 w-12 rounded-full object-cover ring-2 ring-white/20">
+            <div>
+              <span class="block font-serif-display text-lg font-semibold">Universitas Gunung Anyar</span>
+              <span class="block text-xs text-blue-200">Excellence in Learning Innovation</span>
+            </div>
+          </a>
+          <p class="mt-4 max-w-sm text-xs leading-relaxed text-slate-300">
+            Ruang belajar inklusif di Surabaya yang menghubungkan ilmu pengetahuan, inovasi teknologi, dan pengabdian masyarakat.
+          </p>
+        </div>
+        <div class="md:col-span-3 text-xs">
+          <h4 class="font-bold uppercase tracking-wider text-blue-200">Kontak Kampus</h4>
+          <p class="mt-3 leading-relaxed text-slate-300">
+            Jl. Raya Gunung Anyar, Surabaya<br>
+            Jawa Timur 60294
+          </p>
+          <p class="mt-3 text-slate-300">
+            Telp: <a href="tel:+6281273649051" class="text-white hover:underline">+62 812-7364-9051</a><br>
+            Email: <a href="mailto:humas@uga.ac.id" class="text-white hover:underline">humas@uga.ac.id</a>
+          </p>
+        </div>
+        <div class="md:col-span-4">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-blue-200">Info &amp; Kabar PMB</h4>
+          <p class="mt-2 text-xs text-slate-300">Masukkan email untuk menerima informasi jadwal pendaftaran mahasiswa baru UGA.</p>
+          <form id="footer-newsletter-form" class="mt-4 flex flex-col gap-2.5 sm:flex-row">
+            <label for="newsletter-email" class="sr-only">Alamat email</label>
+            <input id="newsletter-email" type="email" required placeholder="nama@email.com" class="w-full rounded bg-white px-3.5 py-2.5 text-xs text-ink placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-crimson">
+            <button type="submit" class="shrink-0 rounded bg-crimson px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-white hover:bg-crimsonDark transition-colors">Langganan</button>
+          </form>
+          <p id="newsletter-status" class="mt-2 text-[11px] text-blue-200" aria-live="polite"></p>
+        </div>
+      </div>
+      <div class="mx-auto mt-10 flex max-w-7xl flex-col items-center justify-between gap-4 border-t border-white/10 px-6 pt-6 text-[11px] text-slate-400 sm:flex-row">
+        <span>© 2026 Universitas Gunung Anyar Unit fiktif:Dibuat untuk tugas mata kuliah Literasi Digital.</span>
+        <div class="flex items-center gap-5">
+          <a href="profil.html#kontak" class="hover:text-white">Kontak</a>
+          <a href="berita.html" class="hover:text-white">Berita</a>
+          <a href="pmb.html" class="hover:text-white">PMB</a><a href="kredit-foto.html" class="hover:text-white">Kredit foto</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button id="back-to-top" type="button" aria-label="Kembali ke atas"
+          class="pointer-events-none fixed bottom-6 right-6 z-40 inline-flex h-11 w-11 translate-y-4 items-center justify-center rounded-full bg-crimson text-white opacity-0 shadow-lg transition-all duration-300 hover:bg-crimsonDark focus:outline-none focus:ring-2 focus:ring-navy">
+    <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m18 15-6-6-6 6"/></svg>
+  </button>
+
+</body>
+</html>

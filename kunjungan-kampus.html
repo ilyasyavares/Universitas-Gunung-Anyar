@@ -1,4 +1,4 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="id">
 <head>
   <meta charset="utf-8">
@@ -6,27 +6,7 @@
   <meta name="description" content="Kunjungan kampus Universitas Gunung Anyar: ajukan tur fasilitas untuk sekolah, komunitas, keluarga, dan institusi. Lihat alur kunjungan, fasilitas yang bisa dilihat, dan formulir pengajuan.">
   <title>Kunjungan Kampus — Universitas Gunung Anyar</title>
   <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            navy: '#0B2A5B',
-            royal: '#0F62A4',
-            crimson: '#C9182B',
-            crimsonDark: '#A31222',
-            ice: '#F3F6FA',
-            ink: '#10203A',
-            slateMuted: '#5A6B82'
-          },
-          fontFamily: {
-            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
-            serif: ['"Playfair Display"', 'Georgia', 'serif']
-          }
-        }
-      }
-    };
-  </script>
+  <script src="tailwind-config.js"></script>
   <link rel="stylesheet" href="home.css">
   <script defer src="home.js"></script>
   <script defer src="kunjungan.js"></script>
@@ -62,7 +42,7 @@
   <header id="site-header" class="sticky top-0 z-40 border-b border-slate-200/80 bg-white/95 backdrop-blur transition-shadow duration-300">
     <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-3.5">
       <a href="index.html" class="flex items-center gap-3 group">
-        <img src="logo-uga.png" alt="Logo Universitas Gunung Anyar" class="h-11 w-11 rounded-full object-cover ring-1 ring-slate-200 transition-transform duration-300 group-hover:scale-105">
+        <img src="images/logo-uga.png" alt="Logo Universitas Gunung Anyar" class="h-11 w-11 rounded-full object-cover ring-1 ring-slate-200 transition-transform duration-300 group-hover:scale-105">
         <div class="leading-tight">
           <span class="block text-sm font-extrabold tracking-tight text-navy">Universitas Gunung Anyar</span>
           <span class="block text-[10px] font-semibold uppercase tracking-widest text-royal">Est. 2020 · Surabaya</span>
@@ -108,7 +88,7 @@
   <main>
     <!-- Hero -->
     <section class="relative overflow-hidden bg-navy text-white">
-      <img src="fasilitas-taman.jpg" alt="Taman dan gedung kampus tepi danau UGA" class="absolute inset-0 h-full w-full object-cover object-center opacity-30">
+      <img src="images/fasilitas-taman.jpg" alt="Taman dan gedung kampus tepi danau UGA" class="absolute inset-0 h-full w-full object-cover object-center opacity-30">
       <div class="absolute inset-0 bg-gradient-to-r from-navy via-navy/90 to-royal/65"></div>
 
       <div class="relative mx-auto max-w-7xl px-6 py-16 lg:py-24">
@@ -187,7 +167,7 @@
           <div class="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
             <a href="detail-fasilitas.html?f=perpustakaan" class="group overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm hover:-translate-y-1 transition-all">
               <div class="relative h-44 overflow-hidden">
-                <img src="fasilitas-perpustakaan.jpg" alt="Perpustakaan dan ruang baca" loading="lazy" class="h-full w-full object-cover group-hover:scale-105 transition-transform duration-500">
+                <img src="images/fasilitas-perpustakaan.jpg" alt="Perpustakaan dan ruang baca" loading="lazy" class="h-full w-full object-cover group-hover:scale-105 transition-transform duration-500">
                 <span class="absolute left-3 top-3 rounded-sm bg-crimson px-2 py-0.5 text-[10px] font-bold text-white">01</span>
               </div>
               <div class="p-4">
@@ -196,7 +176,7 @@
             </a>
             <a href="detail-fasilitas.html?f=taman-kampus" class="group overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm hover:-translate-y-1 transition-all">
               <div class="relative h-44 overflow-hidden">
-                <img src="fasilitas-taman.jpg" alt="Taman kampus" loading="lazy" class="h-full w-full object-cover group-hover:scale-105 transition-transform duration-500">
+                <img src="images/fasilitas-taman.jpg" alt="Taman kampus" loading="lazy" class="h-full w-full object-cover group-hover:scale-105 transition-transform duration-500">
                 <span class="absolute left-3 top-3 rounded-sm bg-royal px-2 py-0.5 text-[10px] font-bold text-white">05</span>
               </div>
               <div class="p-4">
@@ -205,7 +185,7 @@
             </a>
             <a href="detail-fasilitas.html?f=masjid" class="group overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm hover:-translate-y-1 transition-all">
               <div class="relative h-44 overflow-hidden">
-                <img src="fasilitas-masjid.jpg" alt="Masjid dan ruang ibadah" loading="lazy" class="h-full w-full object-cover group-hover:scale-105 transition-transform duration-500">
+                <img src="images/fasilitas-masjid.jpg" alt="Masjid dan ruang ibadah" loading="lazy" class="h-full w-full object-cover group-hover:scale-105 transition-transform duration-500">
                 <span class="absolute left-3 top-3 rounded-sm bg-crimson px-2 py-0.5 text-[10px] font-bold text-white">07</span>
               </div>
               <div class="p-4">
@@ -214,7 +194,7 @@
             </a>
             <a href="detail-fasilitas.html?f=innovation-hub" class="group overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm hover:-translate-y-1 transition-all">
               <div class="relative h-44 overflow-hidden">
-                <img src="fasilitas-inovasi.jpg" alt="Innovation hub" loading="lazy" class="h-full w-full object-cover group-hover:scale-105 transition-transform duration-500">
+                <img src="images/fasilitas-inovasi.jpg" alt="Innovation hub" loading="lazy" class="h-full w-full object-cover group-hover:scale-105 transition-transform duration-500">
                 <span class="absolute left-3 top-3 rounded-sm bg-royal px-2 py-0.5 text-[10px] font-bold text-white">11</span>
               </div>
               <div class="p-4">
@@ -406,7 +386,7 @@
       <div class="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-6 md:grid-cols-12">
         <div class="md:col-span-5">
           <a href="index.html" class="inline-flex items-center gap-3">
-            <img src="logo-uga.png" alt="Logo Universitas Gunung Anyar" class="h-12 w-12 rounded-full object-cover ring-2 ring-white/20">
+            <img src="images/logo-uga.png" alt="Logo Universitas Gunung Anyar" class="h-12 w-12 rounded-full object-cover ring-2 ring-white/20">
             <div>
               <span class="block font-serif-display text-lg font-semibold">Universitas Gunung Anyar</span>
               <span class="block text-xs text-blue-200">Excellence in Learning Innovation</span>
@@ -443,7 +423,7 @@
         <div class="flex items-center gap-5">
           <a href="profil.html#kontak" class="hover:text-white">Kontak</a>
           <a href="berita.html" class="hover:text-white">Berita</a>
-          <a href="pmb.html" class="hover:text-white">PMB</a>
+          <a href="pmb.html" class="hover:text-white">PMB</a><a href="kredit-foto.html" class="hover:text-white">Kredit foto</a>
         </div>
       </div>
     </div>

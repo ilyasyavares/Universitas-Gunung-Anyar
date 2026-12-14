@@ -20,7 +20,7 @@ const FACILITIES = {
     name: 'Perpustakaan dan ruang baca',
     label: 'AKADEMIK',
     tagline: 'Ruang tenang<br>untuk ide besar.',
-    image: 'fasilitas-perpustakaan.jpg',
+    image: 'images/fasilitas-perpustakaan.jpg',
     alt: 'Ruang baca perpustakaan dua lantai dengan meja belajar dan komputer',
     credit: 'https://www.pexels.com/photo/the-interior-of-a-library-6549346/',
     desc: [
@@ -41,7 +41,7 @@ const FACILITIES = {
     name: 'Laboratorium terpadu',
     label: 'AKADEMIK',
     tagline: 'Coba. Rangkai.<br>Temukan.',
-    image: 'fasilitas-laboratorium.jpg',
+    image: 'images/fasilitas-laboratorium.jpg',
     alt: 'Ruangan laboratorium dengan meja dan peralatan penelitian',
     credit: 'https://www.pexels.com/photo/laboratory-interior-3735741/',
     desc: [
@@ -62,7 +62,7 @@ const FACILITIES = {
     name: 'Student commons',
     label: 'KOMUNITAS',
     tagline: 'Bertemu ide,<br>bertemu teman.',
-    image: 'fasilitas-student-commons.jpg',
+    image: 'images/fasilitas-student-commons.jpg',
     alt: 'Mahasiswa belajar dan berkumpul di lounge student commons kampus',
     credit: 'https://www.pexels.com/photo/university-students-studying-in-campus-lounge-34594743/',
     desc: [
@@ -83,7 +83,7 @@ const FACILITIES = {
     name: 'Pusat olahraga',
     label: 'KESEHATAN',
     tagline: 'Seimbang<br>setiap hari.',
-    image: 'fasilitas-olahraga.jpg',
+    image: 'images/fasilitas-olahraga.jpg',
     alt: 'Bola futsal di lapangan indoor pusat olahraga',
     credit: 'https://www.pexels.com/photo/soccer-balls-on-futsal-court-3846652/',
     desc: [
@@ -104,7 +104,7 @@ const FACILITIES = {
     name: 'Taman kampus',
     label: 'KESEJAHTERAAN',
     tagline: 'Jeda sejenak,<br>isi ulang energi.',
-    image: 'fasilitas-taman.jpg',
+    image: 'images/fasilitas-taman.jpg',
     alt: 'Gedung kampus di tepi danau dengan pepohonan palem',
     credit: 'https://www.pexels.com/photo/university-campus-by-lake-in-coral-gables-31085774/',
     desc: [
@@ -125,7 +125,7 @@ const FACILITIES = {
     name: 'Klinik dan layanan mahasiswa',
     label: 'DUKUNGAN',
     tagline: 'Kampus yang<br>peduli.',
-    image: 'fasilitas-klinik.jpg',
+    image: 'images/fasilitas-klinik.jpg',
     alt: 'Ruang pemeriksaan klinik kampus dengan peralatan medis',
     credit: 'https://www.pexels.com/photo/examination-room-in-hospital-8460234/',
     desc: [
@@ -146,7 +146,7 @@ const FACILITIES = {
     name: 'Masjid dan ruang ibadah',
     label: 'IBADAH',
     tagline: 'Ruang untuk<br>hening dan dekat.',
-    image: 'fasilitas-masjid.jpg',
+    image: 'images/fasilitas-masjid.jpg',
     alt: 'Interior masjid kampus dengan cahaya alami',
     credit: 'https://www.pexels.com/photo/interior-of-mosque-13345417/',
     desc: [
@@ -167,7 +167,7 @@ const FACILITIES = {
     name: 'Auditorium kampus',
     label: 'ACARA',
     tagline: 'Berkumpul, belajar,<br>merayakan.',
-    image: 'fasilitas-auditorium.jpg',
+    image: 'images/fasilitas-auditorium.jpg',
     alt: 'Deretan kursi auditorium menghadap panggung',
     credit: 'https://www.pexels.com/photo/seats-in-an-auditorium-18650746/',
     desc: [
@@ -188,7 +188,7 @@ const FACILITIES = {
     name: 'Kantin kampus',
     label: 'KESEJAHTERAAN',
     tagline: 'Isi energi,<br>lanjutkan hari.',
-    image: 'fasilitas-kantin.jpg',
+    image: 'images/fasilitas-kantin.jpg',
     alt: 'Area kantin kampus dengan meja dan tempat makan',
     credit: 'https://www.pexels.com/photo/interior-of-university-canteen-15586789/',
     desc: [
@@ -209,7 +209,7 @@ const FACILITIES = {
     name: 'Asrama mahasiswa',
     label: 'HUNIAN',
     tagline: 'Rumah kedua<br>di kampus.',
-    image: 'fasilitas-asrama.jpg',
+    image: 'images/fasilitas-asrama.jpg',
     alt: 'Kamar asrama dengan tempat tidur bertingkat',
     credit: 'https://www.pexels.com/photo/white-and-brown-wooden-bunk-bed-5137986/',
     desc: [
@@ -230,7 +230,7 @@ const FACILITIES = {
     name: 'Innovation hub',
     label: 'INOVASI',
     tagline: 'Ubah ide<br>menjadi karya.',
-    image: 'fasilitas-inovasi.jpg',
+    image: 'images/fasilitas-inovasi.jpg',
     alt: 'Ruang kolaborasi dengan meja kerja dan laptop',
     credit: 'https://www.pexels.com/photo/modern-coworking-space-with-diverse-team-working-39190565/',
     desc: [
@@ -251,7 +251,7 @@ const FACILITIES = {
     name: 'Studio seni dan musik',
     label: 'SENI',
     tagline: 'Temukan<br>suaramu.',
-    image: 'fasilitas-musik.jpg',
+    image: 'images/fasilitas-musik.jpg',
     alt: 'Studio musik dengan mikrofon dan peralatan rekaman',
     credit: 'https://www.pexels.com/photo/recording-studio-interior-7098166/',
     desc: [

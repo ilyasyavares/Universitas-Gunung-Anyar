@@ -1,4 +1,4 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="id">
 <head>
   <meta charset="utf-8">
@@ -6,27 +6,7 @@
   <meta name="description" content="Profil, sejarah, visi misi, nilai utama, struktur organisasi, lokasi kampus, dan kontak resmi Universitas Gunung Anyar.">
   <title>Profil dan Kontak — Universitas Gunung Anyar</title>
   <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            navy: '#0B2A5B',
-            royal: '#0F62A4',
-            crimson: '#C9182B',
-            crimsonDark: '#A31222',
-            ice: '#F3F6FA',
-            ink: '#10203A',
-            slateMuted: '#5A6B82'
-          },
-          fontFamily: {
-            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
-            serif: ['"Playfair Display"', 'Georgia', 'serif']
-          }
-        }
-      }
-    };
-  </script>
+  <script src="tailwind-config.js"></script>
   <link rel="stylesheet" href="home.css">
   <style>
     .org-flowchart { max-width: 1050px; margin: 0 auto; text-align: center; color: #10203a; }
@@ -91,7 +71,7 @@
   <header id="site-header" class="sticky top-0 z-40 border-b border-slate-200/80 bg-white/95 backdrop-blur transition-shadow duration-300">
     <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-3.5">
       <a href="index.html" class="flex items-center gap-3 group">
-        <img src="logo-uga.png" alt="Logo Universitas Gunung Anyar" class="h-11 w-11 rounded-full object-cover ring-1 ring-slate-200 transition-transform duration-300 group-hover:scale-105">
+        <img src="images/logo-uga.png" alt="Logo Universitas Gunung Anyar" class="h-11 w-11 rounded-full object-cover ring-1 ring-slate-200 transition-transform duration-300 group-hover:scale-105">
         <div class="leading-tight">
           <span class="block text-sm font-extrabold tracking-tight text-navy">Universitas Gunung Anyar</span>
           <span class="block text-[10px] font-semibold uppercase tracking-widest text-royal">Est. 2020 · Surabaya</span>
@@ -137,7 +117,7 @@
   <main>
     <!-- Page Hero -->
     <section class="relative overflow-hidden bg-navy text-white">
-      <img src="kampus-gunung-anyar.jpg" alt="Gedung Kampus Universitas Gunung Anyar Surabaya" class="absolute inset-0 h-full w-full object-cover object-center opacity-25">
+      <img src="images/kampus-gunung-anyar.jpg" alt="Gedung Kampus Universitas Gunung Anyar Surabaya" class="absolute inset-0 h-full w-full object-cover object-center opacity-25">
       <div class="absolute inset-0 bg-gradient-to-r from-navy via-navy/90 to-royal/65"></div>
 
       <div class="relative mx-auto max-w-7xl px-6 py-16 lg:py-24">
@@ -178,8 +158,8 @@
 
         <div class="relative lg:col-span-5" data-reveal="right">
           <div class="absolute -bottom-4 -right-4 h-28 w-28 rounded-sm bg-crimson"></div>
-          <img src="https://uinsa.ac.id/wp-content/uploads/2023/01/83.jpg"
-               onerror="this.onerror=null;this.src='kampus-gunung-anyar.jpg';"
+          <img src="images/uinsa-83.jpg"
+               onerror="this.onerror=null;this.src='images/kampus-gunung-anyar.jpg';"
                alt="Gedung kawasan Kampus Gunung Anyar Surabaya"
                class="relative z-10 h-80 w-full rounded-md object-cover shadow-lg">
         </div>
@@ -458,7 +438,7 @@
       <div class="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-6 md:grid-cols-12">
         <div class="md:col-span-5">
           <a href="index.html" class="inline-flex items-center gap-3">
-            <img src="logo-uga.png" alt="Logo Universitas Gunung Anyar" class="h-12 w-12 rounded-full object-cover ring-2 ring-white/20">
+            <img src="images/logo-uga.png" alt="Logo Universitas Gunung Anyar" class="h-12 w-12 rounded-full object-cover ring-2 ring-white/20">
             <div>
               <span class="block font-serif-display text-lg font-semibold">Universitas Gunung Anyar</span>
               <span class="block text-xs text-blue-200">Excellence in Learning Innovation</span>
@@ -495,7 +475,7 @@
         <div class="flex items-center gap-5">
           <a href="profil.html#kontak" class="hover:text-white">Kontak</a>
           <a href="berita.html" class="hover:text-white">Berita</a>
-          <a href="pmb.html" class="hover:text-white">PMB</a>
+          <a href="pmb.html" class="hover:text-white">PMB</a><a href="kredit-foto.html" class="hover:text-white">Kredit foto</a>
         </div>
       </div>
     </div>

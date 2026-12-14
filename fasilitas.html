@@ -1,4 +1,4 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="id">
 <head>
   <meta charset="utf-8">
@@ -6,27 +6,7 @@
   <meta name="description" content="Fasilitas Universitas Gunung Anyar: perpustakaan, laboratorium, student commons, pusat olahraga, taman kampus, klinik, masjid, auditorium, kantin, asrama, innovation hub, dan studio seni.">
   <title>Fasilitas — Universitas Gunung Anyar</title>
   <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            navy: '#0B2A5B',
-            royal: '#0F62A4',
-            crimson: '#C9182B',
-            crimsonDark: '#A31222',
-            ice: '#F3F6FA',
-            ink: '#10203A',
-            slateMuted: '#5A6B82'
-          },
-          fontFamily: {
-            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
-            serif: ['"Playfair Display"', 'Georgia', 'serif']
-          }
-        }
-      }
-    };
-  </script>
+  <script src="tailwind-config.js"></script>
   <link rel="stylesheet" href="home.css">
   <script defer src="home.js"></script>
 </head>
@@ -61,7 +41,7 @@
   <header id="site-header" class="sticky top-0 z-40 border-b border-slate-200/80 bg-white/95 backdrop-blur transition-shadow duration-300">
     <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-3.5">
       <a href="index.html" class="flex items-center gap-3 group">
-        <img src="logo-uga.png" alt="Logo Universitas Gunung Anyar" class="h-11 w-11 rounded-full object-cover ring-1 ring-slate-200 transition-transform duration-300 group-hover:scale-105">
+        <img src="images/logo-uga.png" alt="Logo Universitas Gunung Anyar" class="h-11 w-11 rounded-full object-cover ring-1 ring-slate-200 transition-transform duration-300 group-hover:scale-105">
         <div class="leading-tight">
           <span class="block text-sm font-extrabold tracking-tight text-navy">Universitas Gunung Anyar</span>
           <span class="block text-[10px] font-semibold uppercase tracking-widest text-royal">Est. 2020 · Surabaya</span>
@@ -107,7 +87,7 @@
   <main>
     <!-- Hero -->
     <section class="relative overflow-hidden bg-navy text-white">
-      <img src="fasilitas-perpustakaan.jpg" alt="Perpustakaan dan ruang baca Universitas Gunung Anyar" class="absolute inset-0 h-full w-full object-cover object-center opacity-30">
+      <img src="images/fasilitas-perpustakaan.jpg" alt="Perpustakaan dan ruang baca Universitas Gunung Anyar" class="absolute inset-0 h-full w-full object-cover object-center opacity-30">
       <div class="absolute inset-0 bg-gradient-to-r from-navy via-navy/90 to-royal/65"></div>
 
       <div class="relative mx-auto max-w-7xl px-6 py-16 lg:py-24">
@@ -166,7 +146,7 @@
           <article class="group overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg" data-reveal>
             <a href="detail-fasilitas.html?f=perpustakaan" aria-label="Lihat detail Perpustakaan dan ruang baca" class="flex h-full flex-col">
               <div class="relative h-56 overflow-hidden bg-navy">
-                <img src="fasilitas-perpustakaan.jpg" alt="Ruang baca perpustakaan dua lantai dengan meja belajar dan komputer" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+                <img src="images/fasilitas-perpustakaan.jpg" alt="Ruang baca perpustakaan dua lantai dengan meja belajar dan komputer" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
                 <div class="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/35 to-transparent"></div>
                 <span class="absolute left-4 top-4 rounded-sm bg-crimson px-2 py-0.5 text-[10px] font-bold tracking-widest text-white">01 · AKADEMIK</span>
                 <span class="absolute right-3 top-4 text-[10px] text-white/80">Pexels</span>
@@ -188,7 +168,7 @@
           <article class="group overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg" data-reveal>
             <a href="detail-fasilitas.html?f=laboratorium" aria-label="Lihat detail Laboratorium terpadu" class="flex h-full flex-col">
               <div class="relative h-56 overflow-hidden bg-navy">
-                <img src="fasilitas-laboratorium.jpg" alt="Ruangan laboratorium dengan meja dan peralatan penelitian" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+                <img src="images/fasilitas-laboratorium.jpg" alt="Ruangan laboratorium dengan meja dan peralatan penelitian" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
                 <div class="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/35 to-transparent"></div>
                 <span class="absolute left-4 top-4 rounded-sm bg-royal px-2 py-0.5 text-[10px] font-bold tracking-widest text-white">02 · AKADEMIK</span>
                 <span class="absolute right-3 top-4 text-[10px] text-white/80">Pexels</span>
@@ -210,7 +190,7 @@
           <article class="group overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg" data-reveal>
             <a href="detail-fasilitas.html?f=student-commons" aria-label="Lihat detail Student commons" class="flex h-full flex-col">
               <div class="relative h-56 overflow-hidden bg-navy">
-                <img src="fasilitas-student-commons.jpg" alt="Mahasiswa belajar dan berkumpul di lounge student commons kampus" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+                <img src="images/fasilitas-student-commons.jpg" alt="Mahasiswa belajar dan berkumpul di lounge student commons kampus" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
                 <div class="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/35 to-transparent"></div>
                 <span class="absolute left-4 top-4 rounded-sm bg-crimson px-2 py-0.5 text-[10px] font-bold tracking-widest text-white">03 · KOMUNITAS</span>
                 <span class="absolute right-3 top-4 text-[10px] text-white/80">Pexels</span>
@@ -232,7 +212,7 @@
           <article class="group overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg" data-reveal>
             <a href="detail-fasilitas.html?f=pusat-olahraga" aria-label="Lihat detail Pusat olahraga" class="flex h-full flex-col">
               <div class="relative h-56 overflow-hidden bg-navy">
-                <img src="fasilitas-olahraga.jpg" alt="Bola futsal di lapangan indoor pusat olahraga" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+                <img src="images/fasilitas-olahraga.jpg" alt="Bola futsal di lapangan indoor pusat olahraga" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
                 <div class="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/35 to-transparent"></div>
                 <span class="absolute left-4 top-4 rounded-sm bg-royal px-2 py-0.5 text-[10px] font-bold tracking-widest text-white">04 · KESEHATAN</span>
                 <span class="absolute right-3 top-4 text-[10px] text-white/80">Pexels</span>
@@ -254,7 +234,7 @@
           <article class="group overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg" data-reveal>
             <a href="detail-fasilitas.html?f=taman-kampus" aria-label="Lihat detail Taman kampus" class="flex h-full flex-col">
               <div class="relative h-56 overflow-hidden bg-navy">
-                <img src="fasilitas-taman.jpg" alt="Gedung kampus di tepi danau dengan pepohonan palem" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+                <img src="images/fasilitas-taman.jpg" alt="Gedung kampus di tepi danau dengan pepohonan palem" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
                 <div class="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/35 to-transparent"></div>
                 <span class="absolute left-4 top-4 rounded-sm bg-crimson px-2 py-0.5 text-[10px] font-bold tracking-widest text-white">05 · KESEJAHTERAAN</span>
                 <span class="absolute right-3 top-4 text-[10px] text-white/80">Pexels</span>
@@ -276,7 +256,7 @@
           <article class="group overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg" data-reveal>
             <a href="detail-fasilitas.html?f=klinik" aria-label="Lihat detail Klinik dan layanan mahasiswa" class="flex h-full flex-col">
               <div class="relative h-56 overflow-hidden bg-navy">
-                <img src="fasilitas-klinik.jpg" alt="Ruang pemeriksaan klinik kampus" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+                <img src="images/fasilitas-klinik.jpg" alt="Ruang pemeriksaan klinik kampus" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
                 <div class="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/35 to-transparent"></div>
                 <span class="absolute left-4 top-4 rounded-sm bg-royal px-2 py-0.5 text-[10px] font-bold tracking-widest text-white">06 · DUKUNGAN</span>
                 <span class="absolute right-3 top-4 text-[10px] text-white/80">Pexels</span>
@@ -298,7 +278,7 @@
           <article class="group overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg" data-reveal>
             <a href="detail-fasilitas.html?f=masjid" aria-label="Lihat detail Masjid dan ruang ibadah" class="flex h-full flex-col">
               <div class="relative h-56 overflow-hidden bg-navy">
-                <img src="fasilitas-masjid.jpg" alt="Interior masjid kampus dengan cahaya alami" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+                <img src="images/fasilitas-masjid.jpg" alt="Interior masjid kampus dengan cahaya alami" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
                 <div class="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/35 to-transparent"></div>
                 <span class="absolute left-4 top-4 rounded-sm bg-crimson px-2 py-0.5 text-[10px] font-bold tracking-widest text-white">07 · IBADAH</span>
                 <span class="absolute right-3 top-4 text-[10px] text-white/80">Pexels</span>
@@ -320,7 +300,7 @@
           <article class="group overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg" data-reveal>
             <a href="detail-fasilitas.html?f=auditorium" aria-label="Lihat detail Auditorium kampus" class="flex h-full flex-col">
               <div class="relative h-56 overflow-hidden bg-navy">
-                <img src="fasilitas-auditorium.jpg" alt="Deretan kursi auditorium menghadap panggung" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+                <img src="images/fasilitas-auditorium.jpg" alt="Deretan kursi auditorium menghadap panggung" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
                 <div class="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/35 to-transparent"></div>
                 <span class="absolute left-4 top-4 rounded-sm bg-royal px-2 py-0.5 text-[10px] font-bold tracking-widest text-white">08 · ACARA</span>
                 <span class="absolute right-3 top-4 text-[10px] text-white/80">Pexels</span>
@@ -342,7 +322,7 @@
           <article class="group overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg" data-reveal>
             <a href="detail-fasilitas.html?f=kantin" aria-label="Lihat detail Kantin kampus" class="flex h-full flex-col">
               <div class="relative h-56 overflow-hidden bg-navy">
-                <img src="fasilitas-kantin.jpg" alt="Area kantin kampus dengan meja dan tempat makan" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+                <img src="images/fasilitas-kantin.jpg" alt="Area kantin kampus dengan meja dan tempat makan" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
                 <div class="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/35 to-transparent"></div>
                 <span class="absolute left-4 top-4 rounded-sm bg-crimson px-2 py-0.5 text-[10px] font-bold tracking-widest text-white">09 · KESEJAHTERAAN</span>
                 <span class="absolute right-3 top-4 text-[10px] text-white/80">Pexels</span>
@@ -364,7 +344,7 @@
           <article class="group overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg" data-reveal>
             <a href="detail-fasilitas.html?f=asrama" aria-label="Lihat detail Asrama mahasiswa" class="flex h-full flex-col">
               <div class="relative h-56 overflow-hidden bg-navy">
-                <img src="fasilitas-asrama.jpg" alt="Kamar asrama dengan tempat tidur bertingkat" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+                <img src="images/fasilitas-asrama.jpg" alt="Kamar asrama dengan tempat tidur bertingkat" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
                 <div class="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/35 to-transparent"></div>
                 <span class="absolute left-4 top-4 rounded-sm bg-royal px-2 py-0.5 text-[10px] font-bold tracking-widest text-white">10 · HUNIAN</span>
                 <span class="absolute right-3 top-4 text-[10px] text-white/80">Pexels</span>
@@ -386,7 +366,7 @@
           <article class="group overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg" data-reveal>
             <a href="detail-fasilitas.html?f=innovation-hub" aria-label="Lihat detail Innovation hub" class="flex h-full flex-col">
               <div class="relative h-56 overflow-hidden bg-navy">
-                <img src="fasilitas-inovasi.jpg" alt="Ruang kolaborasi dengan meja kerja dan laptop" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+                <img src="images/fasilitas-inovasi.jpg" alt="Ruang kolaborasi dengan meja kerja dan laptop" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
                 <div class="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/35 to-transparent"></div>
                 <span class="absolute left-4 top-4 rounded-sm bg-crimson px-2 py-0.5 text-[10px] font-bold tracking-widest text-white">11 · INOVASI</span>
                 <span class="absolute right-3 top-4 text-[10px] text-white/80">Pexels</span>
@@ -408,7 +388,7 @@
           <article class="group overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg" data-reveal>
             <a href="detail-fasilitas.html?f=studio-musik" aria-label="Lihat detail Studio seni dan musik" class="flex h-full flex-col">
               <div class="relative h-56 overflow-hidden bg-navy">
-                <img src="fasilitas-musik.jpg" alt="Studio musik dengan mikrofon dan peralatan rekaman" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+                <img src="images/fasilitas-musik.jpg" alt="Studio musik dengan mikrofon dan peralatan rekaman" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
                 <div class="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/35 to-transparent"></div>
                 <span class="absolute left-4 top-4 rounded-sm bg-royal px-2 py-0.5 text-[10px] font-bold tracking-widest text-white">12 · SENI</span>
                 <span class="absolute right-3 top-4 text-[10px] text-white/80">Pexels</span>
@@ -446,7 +426,7 @@
           <!-- Spotlight 1 -->
           <article class="grid grid-cols-1 items-center gap-8 lg:grid-cols-12" data-reveal>
             <div class="relative h-80 overflow-hidden rounded-md bg-navy shadow-md lg:col-span-6">
-              <img src="fasilitas-masjid.jpg" alt="Interior masjid kampus dengan cahaya alami" loading="lazy" decoding="async" class="h-full w-full object-cover">
+              <img src="images/fasilitas-masjid.jpg" alt="Interior masjid kampus dengan cahaya alami" loading="lazy" decoding="async" class="h-full w-full object-cover">
               <div class="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/30 to-transparent"></div>
               <div class="absolute inset-x-0 bottom-0 p-6 text-white">
                 <small class="text-[10px] font-bold uppercase tracking-widest text-blue-200">MASJID DAN RUANG IBADAH</small>
@@ -472,7 +452,7 @@
           <!-- Spotlight 2 -->
           <article class="grid grid-cols-1 items-center gap-8 lg:grid-cols-12" data-reveal>
             <div class="relative h-80 overflow-hidden rounded-md bg-navy shadow-md lg:order-2 lg:col-span-6">
-              <img src="fasilitas-auditorium.jpg" alt="Deretan kursi auditorium menghadap panggung" loading="lazy" decoding="async" class="h-full w-full object-cover">
+              <img src="images/fasilitas-auditorium.jpg" alt="Deretan kursi auditorium menghadap panggung" loading="lazy" decoding="async" class="h-full w-full object-cover">
               <div class="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/30 to-transparent"></div>
               <div class="absolute inset-x-0 bottom-0 p-6 text-white">
                 <small class="text-[10px] font-bold uppercase tracking-widest text-blue-200">AUDITORIUM KAMPUS</small>
@@ -498,7 +478,7 @@
           <!-- Spotlight 3 -->
           <article class="grid grid-cols-1 items-center gap-8 lg:grid-cols-12" data-reveal>
             <div class="relative h-80 overflow-hidden rounded-md bg-navy shadow-md lg:col-span-6">
-              <img src="fasilitas-inovasi.jpg" alt="Ruang kolaborasi dengan meja kerja dan laptop" loading="lazy" decoding="async" class="h-full w-full object-cover">
+              <img src="images/fasilitas-inovasi.jpg" alt="Ruang kolaborasi dengan meja kerja dan laptop" loading="lazy" decoding="async" class="h-full w-full object-cover">
               <div class="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/30 to-transparent"></div>
               <div class="absolute inset-x-0 bottom-0 p-6 text-white">
                 <small class="text-[10px] font-bold uppercase tracking-widest text-blue-200">INNOVATION HUB</small>
@@ -671,7 +651,7 @@
       <div class="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-6 md:grid-cols-12">
         <div class="md:col-span-5">
           <a href="index.html" class="inline-flex items-center gap-3">
-            <img src="logo-uga.png" alt="Logo Universitas Gunung Anyar" class="h-12 w-12 rounded-full object-cover ring-2 ring-white/20">
+            <img src="images/logo-uga.png" alt="Logo Universitas Gunung Anyar" class="h-12 w-12 rounded-full object-cover ring-2 ring-white/20">
             <div>
               <span class="block font-serif-display text-lg font-semibold">Universitas Gunung Anyar</span>
               <span class="block text-xs text-blue-200">Excellence in Learning Innovation</span>
@@ -708,7 +688,7 @@
         <div class="flex items-center gap-5">
           <a href="profil.html#kontak" class="hover:text-white">Kontak</a>
           <a href="berita.html" class="hover:text-white">Berita</a>
-          <a href="pmb.html" class="hover:text-white">PMB</a>
+          <a href="pmb.html" class="hover:text-white">PMB</a><a href="kredit-foto.html" class="hover:text-white">Kredit foto</a>
         </div>
       </div>
     </div>
